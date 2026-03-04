@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+  <!-- ══ UPLOAD SCREEN ══════════════════════════════════════════════════════ -->
+  <div id="upload-screen">
+    <div id="stars-bg"></div>
+    <div class="upload-center">
+      <div class="upload-star">✦</div>
+      <h1 class="app-logo" id="ul-title">Star Atlas</h1>
+      <p class="app-sub" id="ul-sub">Analisador de repositórios estrelados</p>
+      <div class="upload-card">
+        <div class="upload-tabs-row">
+          <button class="upload-tab active" data-tab="upload">Upload de arquivo</button>
+          <button class="upload-tab" data-tab="paste">Colar JSON</button>
+        </div>
+        <div class="upload-body">
+          <div id="panel-upload" class="upload-panel active">
+            <div class="dropzone" id="dropzone">
+              <div style="font-size:34px;margin-bottom:10px">📂</div>
+              <div class="drop-title" id="drop-title">Solte o JSON dos seus repos estrelados</div>
+              <div class="drop-sub" id="drop-sub">Exportado da API do GitHub · processado 100% localmente</div>
+              <button class="btn-accent" id="choose-file-btn">Escolher arquivo</button>
+              <input type="file" accept=".json" id="file-input" />
+            </div>
+          </div>
+          <div id="panel-paste" class="upload-panel">
+            <textarea id="paste-input" placeholder="Cole seu JSON aqui"></textarea>
+            <button class="btn-accent full" id="parse-btn">Analisar</button>
+          </div>
+          <div id="upload-error" class="upload-error"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ APP SCREEN ═════════════════════════════════════════════════════════ -->
+  <div id="app-screen" style="display:none">
+    <header id="main-header">
+      <span class="header-logo">✦ <span id="header-title">Star Atlas</span></span>
+      <span id="header-count" class="header-count"></span>
+      <span id="header-filter-badge" class="badge badge-danger" style="display:none"></span>
+      <div style="flex:1"></div>
+      <div class="header-actions">
+        <button class="btn-small" id="export-csv">↓ CSV</button>
+        <button class="btn-small" id="export-json">↓ JSON</button>
+        <button class="btn-small" id="export-md">↓ MD</button>
+        <button class="btn-small" id="lang-toggle">EN</button>
+        <button class="btn-small" id="theme-toggle">☀️</button>
+        <button class="btn-small" id="reset-btn">↺</button>
+      </div>
+    </header>
+
+    <nav id="main-tabs"></nav>
+
+    <div id="filter-bar">
+      <input type="text" id="filter-search" placeholder="Buscar por nome ou descrição…" />
+      <div class="filter-group" id="filter-status-group"></div>
+      <div id="filter-langs" class="filter-group flex-wrap"></div>
+      <div class="filter-group">
+        <span class="filter-label" id="lbl-stars">Stars:</span>
+        <input type="number" id="filter-min-stars" placeholder="min" class="filter-num" />
+        <span class="filter-label">–</span>
+        <input type="number" id="filter-max-stars" placeholder="max" class="filter-num wide" />
+      </div>
+      <div class="filter-group">
+        <span class="filter-label" id="lbl-date">Data:</span>
+        <input type="date" id="filter-date-from" class="filter-date" />
+        <span class="filter-label">–</span>
+        <input type="date" id="filter-date-to" class="filter-date" />
+      </div>
+      <div id="filter-active-pills" class="filter-group flex-wrap"></div>
+      <button class="btn-small" id="filter-reset-all">✕ Reset</button>
+    </div>
+
+    <div id="tab-panels">
+      <div id="panel-0" class="tab-panel active"></div>
+      <div id="panel-1" class="tab-panel"></div>
+      <div id="panel-2" class="tab-panel"></div>
+      <div id="panel-3" class="tab-panel"></div>
+      <div id="panel-4" class="tab-panel"></div>
+      <div id="panel-5" class="tab-panel"></div>
+      <div id="panel-6" class="tab-panel"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
