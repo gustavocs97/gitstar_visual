@@ -15,7 +15,7 @@ BASE_PATH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE_DIR = os.path.join(BASE_PATH, "results")
 OUTPUT_DIR = os.path.join(BASE_PATH, "results_compiled")
 OUTPUT_JSON = os.path.join(OUTPUT_DIR, "all_stars_compiled.json")
-OUTPUT_JS = os.path.join(OUTPUT_DIR, "all_stars_compiled.js")
+OUTPUT_JS = os.path.join(BASE_PATH, "docs", "all_stars_compiled.js")
 
 
 def compile_json():
