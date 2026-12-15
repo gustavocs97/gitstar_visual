@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1553,
+        "open_issues_count": 1552,
         "license": {
             "key": "other",
             "name": "Other",
@@ -119,7 +119,7 @@
         ],
         "visibility": "public",
         "forks": 4084,
-        "open_issues": 1553,
+        "open_issues": 1552,
         "watchers": 31327,
         "default_branch": "main",
         "permissions": {

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/grame-cncm/faust.git",
         "svn_url": "https://github.com/grame-cncm/faust",
         "homepage": "http://faust.grame.fr",
-        "size": 393689,
+        "size": 393806,
         "stargazers_count": 3247,
         "watchers_count": 3247,
         "language": "C++",

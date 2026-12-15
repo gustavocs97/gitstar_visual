@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/teableio/teable.git",
         "svn_url": "https://github.com/teableio/teable",
         "homepage": "https://teable.ai",
-        "size": 103515,
+        "size": 103522,
         "stargazers_count": 22098,
         "watchers_count": 22098,
         "language": "TypeScript",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 162,
+        "open_issues_count": 161,
         "license": {
             "key": "other",
             "name": "Other",
@@ -118,7 +118,7 @@
         ],
         "visibility": "public",
         "forks": 1373,
-        "open_issues": 162,
+        "open_issues": 161,
         "watchers": 22098,
         "default_branch": "develop",
         "permissions": {

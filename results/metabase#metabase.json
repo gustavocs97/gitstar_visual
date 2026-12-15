@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/metabase/metabase.git",
         "svn_url": "https://github.com/metabase/metabase",
         "homepage": "https://metabase.com",
-        "size": 2662267,
+        "size": 2662185,
         "stargazers_count": 50941,
         "watchers_count": 50941,
         "language": "Clojure",

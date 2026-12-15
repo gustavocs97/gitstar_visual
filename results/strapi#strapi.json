@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/strapi/strapi.git",
         "svn_url": "https://github.com/strapi/strapi",
         "homepage": "https://strapi.io",
-        "size": 883521,
+        "size": 883216,
         "stargazers_count": 73629,
         "watchers_count": 73629,
         "language": "TypeScript",

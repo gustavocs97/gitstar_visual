@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 5031,
+        "forks_count": 5032,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "yolo"
         ],
         "visibility": "public",
-        "forks": 5031,
+        "forks": 5032,
         "open_issues": 55,
         "watchers": 52051,
         "default_branch": "develop",

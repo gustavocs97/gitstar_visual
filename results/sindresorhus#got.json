@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1080,
+        "forks_count": 1079,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "npm-package"
         ],
         "visibility": "public",
-        "forks": 1080,
+        "forks": 1079,
         "open_issues": 1,
         "watchers": 14974,
         "default_branch": "main",

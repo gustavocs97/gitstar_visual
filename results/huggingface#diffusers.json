@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/huggingface/diffusers.git",
         "svn_url": "https://github.com/huggingface/diffusers",
         "homepage": "https://huggingface.co/docs/diffusers",
-        "size": 121373,
+        "size": 121415,
         "stargazers_count": 35106,
         "watchers_count": 35106,
         "language": "Python",

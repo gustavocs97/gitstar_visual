@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Tyrrrz/YoutubeDownloader/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Tyrrrz/YoutubeDownloader/deployments",
         "created_at": "2018-11-16T11:30:50Z",
-        "updated_at": "2026-12-14T23:40:30Z",
+        "updated_at": "2026-12-15T03:06:17Z",
         "pushed_at": "2026-12-03T14:19:43Z",
         "git_url": "git://github.com/Tyrrrz/YoutubeDownloader.git",
         "ssh_url": "git@github.com:Tyrrrz/YoutubeDownloader.git",

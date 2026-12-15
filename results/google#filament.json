@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/google/filament/deployments",
         "created_at": "2018-08-03T17:26:00Z",
         "updated_at": "2026-12-14T22:58:36Z",
-        "pushed_at": "2026-12-15T02:17:21Z",
+        "pushed_at": "2026-12-15T02:55:19Z",
         "git_url": "git://github.com/google/filament.git",
         "ssh_url": "git@github.com:google/filament.git",
         "clone_url": "https://github.com/google/filament.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 211,
+        "open_issues_count": 210,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -119,7 +119,7 @@
         ],
         "visibility": "public",
         "forks": 2332,
-        "open_issues": 211,
+        "open_issues": 210,
         "watchers": 20882,
         "default_branch": "main",
         "permissions": {

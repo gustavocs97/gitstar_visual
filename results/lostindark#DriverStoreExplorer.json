@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/lostindark/DriverStoreExplorer/deployments",
         "created_at": "2016-06-15T04:03:33Z",
         "updated_at": "2026-12-14T23:36:19Z",
-        "pushed_at": "2026-12-13T07:22:04Z",
+        "pushed_at": "2026-12-15T03:09:45Z",
         "git_url": "git://github.com/lostindark/DriverStoreExplorer.git",
         "ssh_url": "git@github.com:lostindark/DriverStoreExplorer.git",
         "clone_url": "https://github.com/lostindark/DriverStoreExplorer.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 21,
+        "open_issues_count": 20,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -109,7 +109,7 @@
         ],
         "visibility": "public",
         "forks": 574,
-        "open_issues": 21,
+        "open_issues": 20,
         "watchers": 12368,
         "default_branch": "master",
         "permissions": {

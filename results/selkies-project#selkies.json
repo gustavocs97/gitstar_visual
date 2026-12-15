@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/selkies-project/selkies.git",
         "svn_url": "https://github.com/selkies-project/selkies",
         "homepage": "https://docs.selkies.io/",
-        "size": 43926,
+        "size": 44112,
         "stargazers_count": 2776,
         "watchers_count": 2776,
         "language": "Rust",

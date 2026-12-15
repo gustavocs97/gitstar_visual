@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/penpot/penpot.git",
         "svn_url": "https://github.com/penpot/penpot",
         "homepage": "https://penpot.app",
-        "size": 451753,
+        "size": 451756,
         "stargazers_count": 63478,
         "watchers_count": 63478,
         "language": "Clojure",

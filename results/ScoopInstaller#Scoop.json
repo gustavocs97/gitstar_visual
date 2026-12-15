@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/ScoopInstaller/Scoop.git",
         "svn_url": "https://github.com/ScoopInstaller/Scoop",
         "homepage": "https://scoop.sh",
-        "size": 14743,
+        "size": 14773,
         "stargazers_count": 24894,
         "watchers_count": 24894,
         "language": "PowerShell",

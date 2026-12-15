@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1942,
+        "forks_count": 1941,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -120,7 +120,7 @@
             "ticketing"
         ],
         "visibility": "public",
-        "forks": 1942,
+        "forks": 1941,
         "open_issues": 482,
         "watchers": 6754,
         "default_branch": "12.0/bugfixes",

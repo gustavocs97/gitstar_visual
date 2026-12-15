@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 6768,
+        "forks_count": 6769,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "rag"
         ],
         "visibility": "public",
-        "forks": 6768,
+        "forks": 6769,
         "open_issues": 147,
         "watchers": 42392,
         "default_branch": "main",

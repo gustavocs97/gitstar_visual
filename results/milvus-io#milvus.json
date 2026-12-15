@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/milvus-io/milvus.git",
         "svn_url": "https://github.com/milvus-io/milvus",
         "homepage": "https://milvus.io",
-        "size": 407919,
+        "size": 408616,
         "stargazers_count": 46876,
         "watchers_count": 46876,
         "language": "Go",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1675,
+        "open_issues_count": 1680,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -124,7 +124,7 @@
         ],
         "visibility": "public",
         "forks": 4374,
-        "open_issues": 1675,
+        "open_issues": 1680,
         "watchers": 46876,
         "default_branch": "master",
         "permissions": {

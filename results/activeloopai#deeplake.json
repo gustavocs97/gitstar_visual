@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 723,
+        "forks_count": 722,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "vector-database"
         ],
         "visibility": "public",
-        "forks": 723,
+        "forks": 722,
         "open_issues": 63,
         "watchers": 9280,
         "default_branch": "main",

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/kubernetes/minikube.git",
         "svn_url": "https://github.com/kubernetes/minikube",
         "homepage": "https://minikube.sigs.k8s.io/",
-        "size": 305944,
+        "size": 305954,
         "stargazers_count": 32305,
         "watchers_count": 32305,
         "language": "Go",

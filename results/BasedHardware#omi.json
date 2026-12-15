@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/BasedHardware/omi/deployments",
         "created_at": "2024-03-22T18:12:25Z",
         "updated_at": "2026-12-15T01:00:44Z",
-        "pushed_at": "2026-12-15T02:51:41Z",
+        "pushed_at": "2026-12-15T03:09:30Z",
         "git_url": "git://github.com/BasedHardware/omi.git",
         "ssh_url": "git@github.com:BasedHardware/omi.git",
         "clone_url": "https://github.com/BasedHardware/omi.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1633,
+        "open_issues_count": 1634,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -122,7 +122,7 @@
         ],
         "visibility": "public",
         "forks": 2742,
-        "open_issues": 1633,
+        "open_issues": 1634,
         "watchers": 14181,
         "default_branch": "main",
         "permissions": {
