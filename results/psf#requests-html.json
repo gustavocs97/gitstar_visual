@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/psf/requests-html/releases{/id}",
         "deployments_url": "https://api.github.com/repos/psf/requests-html/deployments",
         "created_at": "2018-02-24T20:11:02Z",
-        "updated_at": "2026-03-02T09:39:31Z",
+        "updated_at": "2026-12-14T13:33:53Z",
         "pushed_at": "2024-04-16T18:50:38Z",
         "git_url": "git://github.com/psf/requests-html.git",
         "ssh_url": "git@github.com:psf/requests-html.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/psf/requests-html",
         "homepage": "http://html.python-requests.org",
         "size": 2981,
-        "stargazers_count": 13875,
-        "watchers_count": 13875,
+        "stargazers_count": 13792,
+        "watchers_count": 13792,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1004,
+        "forks_count": 993,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 240,
+        "open_issues_count": 242,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,16 +115,9 @@
             "scraping"
         ],
         "visibility": "public",
-        "forks": 1004,
-        "open_issues": 240,
-        "watchers": 13875,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 993,
+        "open_issues": 242,
+        "watchers": 13792,
+        "default_branch": "master"
     }
 }

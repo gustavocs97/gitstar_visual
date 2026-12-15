@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/perguto/Country-Flag-Emojis-for-Windows/releases{/id}",
         "deployments_url": "https://api.github.com/repos/perguto/Country-Flag-Emojis-for-Windows/deployments",
         "created_at": "2022-11-28T20:11:23Z",
-        "updated_at": "2026-02-25T13:55:37Z",
+        "updated_at": "2026-12-12T17:00:38Z",
         "pushed_at": "2023-10-19T11:26:29Z",
         "git_url": "git://github.com/perguto/Country-Flag-Emojis-for-Windows.git",
         "ssh_url": "git@github.com:perguto/Country-Flag-Emojis-for-Windows.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/perguto/Country-Flag-Emojis-for-Windows",
         "homepage": null,
         "size": 9487,
-        "stargazers_count": 117,
-        "watchers_count": 117,
+        "stargazers_count": 126,
+        "watchers_count": 126,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 7,
         "open_issues": 10,
-        "watchers": 117,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 126,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/brpapa/recursion-tree-visualizer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/brpapa/recursion-tree-visualizer/deployments",
         "created_at": "2020-08-26T02:10:22Z",
-        "updated_at": "2026-02-12T09:04:31Z",
+        "updated_at": "2026-12-02T14:23:21Z",
         "pushed_at": "2025-01-30T23:52:27Z",
         "git_url": "git://github.com/brpapa/recursion-tree-visualizer.git",
         "ssh_url": "git@github.com:brpapa/recursion-tree-visualizer.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/brpapa/recursion-tree-visualizer",
         "homepage": "https://recursion.vercel.app",
         "size": 2686,
-        "stargazers_count": 513,
-        "watchers_count": 513,
+        "stargazers_count": 521,
+        "watchers_count": 521,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
@@ -115,14 +115,7 @@
         "visibility": "public",
         "forks": 70,
         "open_issues": 9,
-        "watchers": 513,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 521,
+        "default_branch": "master"
     }
 }

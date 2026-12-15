@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/eaabak/instagram-auto-create-account/releases{/id}",
         "deployments_url": "https://api.github.com/repos/eaabak/instagram-auto-create-account/deployments",
         "created_at": "2018-08-11T13:53:19Z",
-        "updated_at": "2026-02-17T06:34:22Z",
+        "updated_at": "2026-11-23T14:05:34Z",
         "pushed_at": "2025-12-30T11:42:59Z",
         "git_url": "git://github.com/eaabak/instagram-auto-create-account.git",
         "ssh_url": "git@github.com:eaabak/instagram-auto-create-account.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/eaabak/instagram-auto-create-account",
         "homepage": "",
         "size": 10384,
-        "stargazers_count": 501,
-        "watchers_count": 501,
+        "stargazers_count": 523,
+        "watchers_count": 523,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 137,
+        "forks_count": 140,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -113,16 +113,9 @@
             "verification-code"
         ],
         "visibility": "public",
-        "forks": 137,
+        "forks": 140,
         "open_issues": 32,
-        "watchers": 501,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 523,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sarxos/webcam-capture/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sarxos/webcam-capture/deployments",
         "created_at": "2012-05-25T20:26:28Z",
-        "updated_at": "2026-02-26T11:22:05Z",
+        "updated_at": "2026-12-08T20:32:46Z",
         "pushed_at": "2025-11-08T18:52:08Z",
         "git_url": "git://github.com/sarxos/webcam-capture.git",
         "ssh_url": "git@github.com:sarxos/webcam-capture.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/sarxos/webcam-capture",
         "homepage": "http://webcam-capture.sarxos.pl",
         "size": 23947,
-        "stargazers_count": 2344,
-        "watchers_count": 2344,
+        "stargazers_count": 2349,
+        "watchers_count": 2349,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1109,
+        "forks_count": 1093,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 314,
+        "open_issues_count": 313,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,16 +108,9 @@
             "webcam-capture"
         ],
         "visibility": "public",
-        "forks": 1109,
-        "open_issues": 314,
-        "watchers": 2344,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1093,
+        "open_issues": 313,
+        "watchers": 2349,
+        "default_branch": "master"
     }
 }

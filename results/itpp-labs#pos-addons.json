@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/itpp-labs/pos-addons/releases{/id}",
         "deployments_url": "https://api.github.com/repos/itpp-labs/pos-addons/deployments",
         "created_at": "2014-05-17T04:12:37Z",
-        "updated_at": "2026-02-25T09:31:32Z",
+        "updated_at": "2026-11-08T10:52:46Z",
         "pushed_at": "2025-02-26T14:33:53Z",
         "git_url": "git://github.com/itpp-labs/pos-addons.git",
         "ssh_url": "git@github.com:itpp-labs/pos-addons.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/itpp-labs/pos-addons",
         "homepage": "https://itpp.dev",
         "size": 57540,
-        "stargazers_count": 394,
-        "watchers_count": 394,
+        "stargazers_count": 397,
+        "watchers_count": 397,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 588,
+        "forks_count": 590,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,16 +107,9 @@
             "odoo-addons"
         ],
         "visibility": "public",
-        "forks": 588,
+        "forks": 590,
         "open_issues": 111,
-        "watchers": 394,
-        "default_branch": "12.0",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 397,
+        "default_branch": "12.0"
     }
 }

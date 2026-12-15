@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tbhaxor/whatabomb/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tbhaxor/whatabomb/deployments",
         "created_at": "2018-06-22T19:46:22Z",
-        "updated_at": "2026-02-10T09:45:00Z",
+        "updated_at": "2026-10-29T08:54:06Z",
         "pushed_at": "2020-03-04T13:40:47Z",
         "git_url": "git://github.com/tbhaxor/whatabomb.git",
         "ssh_url": "git@github.com:tbhaxor/whatabomb.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/tbhaxor/whatabomb",
         "homepage": "https://tbhaxor.github.io/whatabomb/",
         "size": 226114,
-        "stargazers_count": 108,
-        "watchers_count": 108,
+        "stargazers_count": 107,
+        "watchers_count": 107,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 30,
+        "forks_count": 29,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -114,16 +114,9 @@
             "whatsapp-web"
         ],
         "visibility": "public",
-        "forks": 30,
+        "forks": 29,
         "open_issues": 0,
-        "watchers": 108,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 107,
+        "default_branch": "master"
     }
 }

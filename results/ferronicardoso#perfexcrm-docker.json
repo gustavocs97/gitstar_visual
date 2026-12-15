@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ferronicardoso/perfexcrm-docker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ferronicardoso/perfexcrm-docker/deployments",
         "created_at": "2018-09-29T14:05:07Z",
-        "updated_at": "2026-01-21T17:25:30Z",
+        "updated_at": "2026-09-08T16:58:07Z",
         "pushed_at": "2018-09-29T14:06:36Z",
         "git_url": "git://github.com/ferronicardoso/perfexcrm-docker.git",
         "ssh_url": "git@github.com:ferronicardoso/perfexcrm-docker.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/ferronicardoso/perfexcrm-docker",
         "homepage": "",
         "size": 150,
-        "stargazers_count": 21,
-        "watchers_count": 21,
+        "stargazers_count": 22,
+        "watchers_count": 22,
         "language": "Dockerfile",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -108,14 +108,7 @@
         "visibility": "public",
         "forks": 13,
         "open_issues": 2,
-        "watchers": 21,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 22,
+        "default_branch": "master"
     }
 }

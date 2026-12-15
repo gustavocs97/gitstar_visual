@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hacksysteam/HackSysExtremeVulnerableDriver/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hacksysteam/HackSysExtremeVulnerableDriver/deployments",
         "created_at": "2015-05-28T08:24:56Z",
-        "updated_at": "2026-03-02T16:17:41Z",
+        "updated_at": "2026-12-12T07:21:52Z",
         "pushed_at": "2025-02-24T12:19:16Z",
         "git_url": "git://github.com/hacksysteam/HackSysExtremeVulnerableDriver.git",
         "ssh_url": "git@github.com:hacksysteam/HackSysExtremeVulnerableDriver.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/hacksysteam/HackSysExtremeVulnerableDriver",
         "homepage": "https://hacksys.io",
         "size": 1883,
-        "stargazers_count": 2953,
-        "watchers_count": 2953,
+        "stargazers_count": 3135,
+        "watchers_count": 3135,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 578,
+        "forks_count": 584,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -118,16 +118,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 578,
+        "forks": 584,
         "open_issues": 14,
-        "watchers": 2953,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 3135,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Volcomix/virtual-background/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Volcomix/virtual-background/deployments",
         "created_at": "2021-01-07T08:53:48Z",
-        "updated_at": "2026-02-14T19:34:04Z",
+        "updated_at": "2026-12-03T17:16:07Z",
         "pushed_at": "2024-04-07T10:52:19Z",
         "git_url": "git://github.com/Volcomix/virtual-background.git",
         "ssh_url": "git@github.com:Volcomix/virtual-background.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Volcomix/virtual-background",
         "homepage": "https://volcomix.github.io/virtual-background",
         "size": 80843,
-        "stargazers_count": 515,
-        "watchers_count": 515,
+        "stargazers_count": 525,
+        "watchers_count": 525,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 125,
+        "forks_count": 127,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,16 +123,9 @@
             "webgl"
         ],
         "visibility": "public",
-        "forks": 125,
+        "forks": 127,
         "open_issues": 25,
-        "watchers": 515,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 525,
+        "default_branch": "main"
     }
 }

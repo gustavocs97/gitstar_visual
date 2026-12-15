@@ -81,7 +81,7 @@
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -109,13 +109,6 @@
         "forks": 3,
         "open_issues": 0,
         "watchers": 29,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tracer0tong/android-emulator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tracer0tong/android-emulator/deployments",
         "created_at": "2015-05-13T23:20:57Z",
-        "updated_at": "2026-01-10T14:32:29Z",
+        "updated_at": "2026-09-15T12:54:02Z",
         "pushed_at": "2021-10-11T11:25:56Z",
         "git_url": "git://github.com/tracer0tong/android-emulator.git",
         "ssh_url": "git@github.com:tracer0tong/android-emulator.git",
@@ -81,11 +81,11 @@
         "language": "Dockerfile",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 96,
+        "forks_count": 95,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -104,16 +104,9 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 96,
+        "forks": 95,
         "open_issues": 10,
         "watchers": 247,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

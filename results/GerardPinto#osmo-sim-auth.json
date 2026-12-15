@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/GerardPinto/osmo-sim-auth/releases{/id}",
         "deployments_url": "https://api.github.com/repos/GerardPinto/osmo-sim-auth/deployments",
         "created_at": "2017-05-11T21:11:52Z",
-        "updated_at": "2026-02-03T19:07:33Z",
+        "updated_at": "2026-12-07T07:33:13Z",
         "pushed_at": "2023-09-02T02:22:27Z",
         "git_url": "git://github.com/GerardPinto/osmo-sim-auth.git",
         "ssh_url": "git@github.com:GerardPinto/osmo-sim-auth.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/GerardPinto/osmo-sim-auth",
         "homepage": "",
         "size": 1807,
-        "stargazers_count": 75,
-        "watchers_count": 75,
+        "stargazers_count": 82,
+        "watchers_count": 82,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 13,
         "open_issues": 2,
-        "watchers": 75,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 82,
+        "default_branch": "master"
     }
 }

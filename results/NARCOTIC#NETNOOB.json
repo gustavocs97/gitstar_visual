@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NARCOTIC/NETNOOB/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NARCOTIC/NETNOOB/deployments",
         "created_at": "2019-12-04T03:17:24Z",
-        "updated_at": "2025-12-09T13:35:13Z",
+        "updated_at": "2026-10-12T21:14:55Z",
         "pushed_at": "2020-10-18T01:53:50Z",
         "git_url": "git://github.com/NARCOTIC/NETNOOB.git",
         "ssh_url": "git@github.com:NARCOTIC/NETNOOB.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/NARCOTIC/NETNOOB",
         "homepage": "",
         "size": 62,
-        "stargazers_count": 108,
-        "watchers_count": 108,
+        "stargazers_count": 110,
+        "watchers_count": 110,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -117,14 +117,7 @@
         "visibility": "public",
         "forks": 8,
         "open_issues": 0,
-        "watchers": 108,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 110,
+        "default_branch": "master"
     }
 }

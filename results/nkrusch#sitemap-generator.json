@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nkrusch/sitemap-generator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nkrusch/sitemap-generator/deployments",
         "created_at": "2018-03-07T13:23:29Z",
-        "updated_at": "2026-02-06T13:09:47Z",
+        "updated_at": "2026-08-02T15:57:44Z",
         "pushed_at": "2023-07-15T05:16:19Z",
         "git_url": "git://github.com/nkrusch/sitemap-generator.git",
         "ssh_url": "git@github.com:nkrusch/sitemap-generator.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/nkrusch/sitemap-generator",
         "homepage": "https://chrome.google.com/webstore/detail/hcnjemngcihnhncobgdgkkfkhmleapah",
         "size": 7906,
-        "stargazers_count": 45,
-        "watchers_count": 45,
+        "stargazers_count": 46,
+        "watchers_count": 46,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 13,
+        "forks_count": 12,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -104,21 +104,13 @@
         "pull_request_creation_policy": "all",
         "topics": [
             "chrome-extension",
-            "es6",
             "generating-sitemaps",
             "seo-tools"
         ],
         "visibility": "public",
-        "forks": 13,
+        "forks": 12,
         "open_issues": 23,
-        "watchers": 45,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 46,
+        "default_branch": "master"
     }
 }

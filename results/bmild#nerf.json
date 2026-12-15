@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/bmild/nerf/releases{/id}",
         "deployments_url": "https://api.github.com/repos/bmild/nerf/deployments",
         "created_at": "2020-03-19T01:24:18Z",
-        "updated_at": "2026-02-27T22:42:00Z",
+        "updated_at": "2026-12-13T14:14:27Z",
         "pushed_at": "2025-04-12T16:26:12Z",
         "git_url": "git://github.com/bmild/nerf.git",
         "ssh_url": "git@github.com:bmild/nerf.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/bmild/nerf",
         "homepage": "http://tancik.com/nerf",
         "size": 2941,
-        "stargazers_count": 10816,
-        "watchers_count": 10816,
+        "stargazers_count": 10959,
+        "watchers_count": 10959,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1445,
+        "forks_count": 1424,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 121,
+        "open_issues_count": 124,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,16 +107,9 @@
             "neural-radiance-fields"
         ],
         "visibility": "public",
-        "forks": 1445,
-        "open_issues": 121,
-        "watchers": 10816,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1424,
+        "open_issues": 124,
+        "watchers": 10959,
+        "default_branch": "master"
     }
 }

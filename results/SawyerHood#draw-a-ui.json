@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/SawyerHood/draw-a-ui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/SawyerHood/draw-a-ui/deployments",
         "created_at": "2023-11-07T05:47:49Z",
-        "updated_at": "2026-03-03T01:30:22Z",
+        "updated_at": "2026-12-14T16:09:40Z",
         "pushed_at": "2025-07-26T17:12:18Z",
         "git_url": "git://github.com/SawyerHood/draw-a-ui.git",
         "ssh_url": "git@github.com:SawyerHood/draw-a-ui.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/SawyerHood/draw-a-ui",
         "homepage": "https://draw-a-ui.com",
         "size": 999,
-        "stargazers_count": 13607,
-        "watchers_count": 13607,
+        "stargazers_count": 13561,
+        "watchers_count": 13561,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1639,
+        "forks_count": 1605,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 51,
+        "open_issues_count": 52,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,16 +110,9 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 1639,
-        "open_issues": 51,
-        "watchers": 13607,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1605,
+        "open_issues": 52,
+        "watchers": 13561,
+        "default_branch": "main"
     }
 }

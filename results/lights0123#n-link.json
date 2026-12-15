@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lights0123/n-link/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lights0123/n-link/deployments",
         "created_at": "2020-09-26T20:44:44Z",
-        "updated_at": "2026-03-03T01:07:30Z",
+        "updated_at": "2026-11-29T04:30:42Z",
         "pushed_at": "2024-02-12T06:17:14Z",
         "git_url": "git://github.com/lights0123/n-link.git",
         "ssh_url": "git@github.com:lights0123/n-link.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/lights0123/n-link",
         "homepage": "https://lights0123.com/n-link/",
         "size": 2739,
-        "stargazers_count": 175,
-        "watchers_count": 175,
+        "stargazers_count": 196,
+        "watchers_count": 196,
         "language": "Vue",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 14,
+        "forks_count": 27,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 18,
+        "open_issues_count": 19,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -115,16 +115,9 @@
             "webusb"
         ],
         "visibility": "public",
-        "forks": 14,
-        "open_issues": 18,
-        "watchers": 175,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 27,
+        "open_issues": 19,
+        "watchers": 196,
+        "default_branch": "main"
     }
 }

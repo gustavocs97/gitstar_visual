@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/LinkStackOrg/linkstack-blocks/releases{/id}",
         "deployments_url": "https://api.github.com/repos/LinkStackOrg/linkstack-blocks/deployments",
         "created_at": "2024-09-18T11:36:09Z",
-        "updated_at": "2024-11-28T15:12:12Z",
+        "updated_at": "2026-11-14T07:22:18Z",
         "pushed_at": "2024-11-28T15:12:09Z",
         "git_url": "git://github.com/LinkStackOrg/linkstack-blocks.git",
         "ssh_url": "git@github.com:LinkStackOrg/linkstack-blocks.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/LinkStackOrg/linkstack-blocks",
         "homepage": "",
         "size": 49,
-        "stargazers_count": 2,
-        "watchers_count": 2,
+        "stargazers_count": 3,
+        "watchers_count": 3,
         "language": null,
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 0,
         "open_issues": 0,
-        "watchers": 2,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 3,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/thedaviddias/Front-End-Design-Checklist/releases{/id}",
         "deployments_url": "https://api.github.com/repos/thedaviddias/Front-End-Design-Checklist/deployments",
         "created_at": "2018-04-03T13:11:44Z",
-        "updated_at": "2026-02-28T21:09:27Z",
+        "updated_at": "2026-12-14T21:52:07Z",
         "pushed_at": "2024-12-10T17:02:47Z",
         "git_url": "git://github.com/thedaviddias/Front-End-Design-Checklist.git",
         "ssh_url": "git@github.com:thedaviddias/Front-End-Design-Checklist.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/thedaviddias/Front-End-Design-Checklist",
         "homepage": "",
         "size": 155,
-        "stargazers_count": 5218,
-        "watchers_count": 5218,
+        "stargazers_count": 5402,
+        "watchers_count": 5402,
         "language": null,
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 399,
+        "forks_count": 405,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -114,16 +114,9 @@
             "web-development"
         ],
         "visibility": "public",
-        "forks": 399,
-        "open_issues": 2,
-        "watchers": 5218,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 405,
+        "open_issues": 3,
+        "watchers": 5402,
+        "default_branch": "master"
     }
 }

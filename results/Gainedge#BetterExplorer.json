@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Gainedge/BetterExplorer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Gainedge/BetterExplorer/deployments",
         "created_at": "2012-06-29T05:24:22Z",
-        "updated_at": "2026-02-26T18:35:24Z",
+        "updated_at": "2026-12-11T17:41:46Z",
         "pushed_at": "2025-05-30T14:21:33Z",
         "git_url": "git://github.com/Gainedge/BetterExplorer.git",
         "ssh_url": "git@github.com:Gainedge/BetterExplorer.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Gainedge/BetterExplorer",
         "homepage": "https://gainedge.org/better-explorer",
         "size": 223966,
-        "stargazers_count": 208,
-        "watchers_count": 208,
+        "stargazers_count": 213,
+        "watchers_count": 213,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 55,
+        "forks_count": 54,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "visual-studio"
         ],
         "visibility": "public",
-        "forks": 55,
+        "forks": 54,
         "open_issues": 19,
-        "watchers": 208,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 213,
+        "default_branch": "master"
     }
 }

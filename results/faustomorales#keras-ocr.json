@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/faustomorales/keras-ocr/releases{/id}",
         "deployments_url": "https://api.github.com/repos/faustomorales/keras-ocr/deployments",
         "created_at": "2019-09-20T23:08:50Z",
-        "updated_at": "2026-02-20T00:56:21Z",
+        "updated_at": "2026-12-13T04:35:12Z",
         "pushed_at": "2025-09-22T13:16:10Z",
         "git_url": "git://github.com/faustomorales/keras-ocr.git",
         "ssh_url": "git@github.com:faustomorales/keras-ocr.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/faustomorales/keras-ocr",
         "homepage": "https://keras-ocr.readthedocs.io/",
         "size": 1048,
-        "stargazers_count": 1475,
-        "watchers_count": 1475,
+        "stargazers_count": 1470,
+        "watchers_count": 1470,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 376,
+        "forks_count": 371,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 103,
+        "open_issues_count": 104,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "text-detection"
         ],
         "visibility": "public",
-        "forks": 376,
-        "open_issues": 103,
-        "watchers": 1475,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 371,
+        "open_issues": 104,
+        "watchers": 1470,
+        "default_branch": "master"
     }
 }

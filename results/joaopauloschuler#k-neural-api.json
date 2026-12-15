@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/joaopauloschuler/k-neural-api/releases{/id}",
         "deployments_url": "https://api.github.com/repos/joaopauloschuler/k-neural-api/deployments",
         "created_at": "2019-11-12T12:44:50Z",
-        "updated_at": "2025-11-19T11:20:40Z",
+        "updated_at": "2026-11-12T05:53:21Z",
         "pushed_at": "2024-08-16T19:06:32Z",
         "git_url": "git://github.com/joaopauloschuler/k-neural-api.git",
         "ssh_url": "git@github.com:joaopauloschuler/k-neural-api.git",
@@ -81,11 +81,11 @@
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 106,
+        "forks_count": 105,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,16 +124,9 @@
             "parameter-efficient-learning"
         ],
         "visibility": "public",
-        "forks": 106,
+        "forks": 105,
         "open_issues": 4,
         "watchers": 135,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

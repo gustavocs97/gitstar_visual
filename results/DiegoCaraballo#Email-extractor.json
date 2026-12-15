@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/DiegoCaraballo/Email-extractor/releases{/id}",
         "deployments_url": "https://api.github.com/repos/DiegoCaraballo/Email-extractor/deployments",
         "created_at": "2018-02-07T14:40:55Z",
-        "updated_at": "2026-02-02T02:05:50Z",
+        "updated_at": "2026-12-14T20:42:04Z",
         "pushed_at": "2025-02-21T14:24:25Z",
         "git_url": "git://github.com/DiegoCaraballo/Email-extractor.git",
         "ssh_url": "git@github.com:DiegoCaraballo/Email-extractor.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/DiegoCaraballo/Email-extractor",
         "homepage": "https://whitemonkey.io",
         "size": 116,
-        "stargazers_count": 195,
-        "watchers_count": 195,
+        "stargazers_count": 196,
+        "watchers_count": 196,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 78,
+        "forks_count": 74,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,16 +115,9 @@
             "stractor"
         ],
         "visibility": "public",
-        "forks": 78,
+        "forks": 74,
         "open_issues": 12,
-        "watchers": 195,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 196,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MTG/DeepConvSep/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MTG/DeepConvSep/deployments",
         "created_at": "2016-11-22T17:24:10Z",
-        "updated_at": "2026-02-03T23:22:25Z",
+        "updated_at": "2026-12-12T21:08:31Z",
         "pushed_at": "2020-01-31T13:45:23Z",
         "git_url": "git://github.com/MTG/DeepConvSep.git",
         "ssh_url": "git@github.com:MTG/DeepConvSep.git",
@@ -81,11 +81,11 @@
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 109,
+        "forks_count": 108,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,16 +115,9 @@
             "theano"
         ],
         "visibility": "public",
-        "forks": 109,
+        "forks": 108,
         "open_issues": 3,
         "watchers": 483,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

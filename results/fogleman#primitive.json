@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fogleman/primitive/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fogleman/primitive/deployments",
         "created_at": "2016-09-13T03:01:10Z",
-        "updated_at": "2026-03-02T18:27:20Z",
+        "updated_at": "2026-12-14T20:39:29Z",
         "pushed_at": "2024-07-22T10:53:48Z",
         "git_url": "git://github.com/fogleman/primitive.git",
         "ssh_url": "git@github.com:fogleman/primitive.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/fogleman/primitive",
         "homepage": "https://primitive.lol/",
         "size": 2348,
-        "stargazers_count": 13126,
-        "watchers_count": 13126,
+        "stargazers_count": 13639,
+        "watchers_count": 13639,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 648,
+        "forks_count": 675,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 55,
+        "open_issues_count": 54,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "primitives"
         ],
         "visibility": "public",
-        "forks": 648,
-        "open_issues": 55,
-        "watchers": 13126,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 675,
+        "open_issues": 54,
+        "watchers": 13639,
+        "default_branch": "master"
     }
 }

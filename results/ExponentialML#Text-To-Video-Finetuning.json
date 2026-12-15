@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ExponentialML/Text-To-Video-Finetuning/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ExponentialML/Text-To-Video-Finetuning/deployments",
         "created_at": "2023-03-23T05:39:12Z",
-        "updated_at": "2026-02-25T16:53:53Z",
+        "updated_at": "2026-12-08T02:55:25Z",
         "pushed_at": "2023-12-14T21:59:06Z",
         "git_url": "git://github.com/ExponentialML/Text-To-Video-Finetuning.git",
         "ssh_url": "git@github.com:ExponentialML/Text-To-Video-Finetuning.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/ExponentialML/Text-To-Video-Finetuning",
         "homepage": "",
         "size": 1904,
-        "stargazers_count": 695,
-        "watchers_count": 695,
+        "stargazers_count": 703,
+        "watchers_count": 703,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
@@ -115,14 +115,7 @@
         "visibility": "public",
         "forks": 111,
         "open_issues": 28,
-        "watchers": 695,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 703,
+        "default_branch": "main"
     }
 }

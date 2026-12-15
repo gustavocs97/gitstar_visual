@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/AMAI-GmbH/AI-Expert-Roadmap/releases{/id}",
         "deployments_url": "https://api.github.com/repos/AMAI-GmbH/AI-Expert-Roadmap/deployments",
         "created_at": "2020-10-24T21:49:40Z",
-        "updated_at": "2026-03-01T18:01:02Z",
+        "updated_at": "2026-12-14T17:24:53Z",
         "pushed_at": "2025-09-12T14:59:30Z",
         "git_url": "git://github.com/AMAI-GmbH/AI-Expert-Roadmap.git",
         "ssh_url": "git@github.com:AMAI-GmbH/AI-Expert-Roadmap.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap",
         "homepage": "https://i.am.ai/roadmap",
         "size": 414,
-        "stargazers_count": 30769,
-        "watchers_count": 30769,
+        "stargazers_count": 31394,
+        "watchers_count": 31394,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2569,
+        "forks_count": 2586,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 18,
+        "open_issues_count": 20,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,16 +115,9 @@
             "study-plan"
         ],
         "visibility": "public",
-        "forks": 2569,
-        "open_issues": 18,
-        "watchers": 30769,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 2586,
+        "open_issues": 20,
+        "watchers": 31394,
+        "default_branch": "main"
     }
 }

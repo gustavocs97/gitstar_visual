@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Cyb3rWard0g/HELK/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Cyb3rWard0g/HELK/deployments",
         "created_at": "2017-03-14T19:14:49Z",
-        "updated_at": "2026-03-01T12:35:52Z",
+        "updated_at": "2026-12-15T02:00:11Z",
         "pushed_at": "2024-06-01T14:05:15Z",
         "git_url": "git://github.com/Cyb3rWard0g/HELK.git",
         "ssh_url": "git@github.com:Cyb3rWard0g/HELK.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Cyb3rWard0g/HELK",
         "homepage": "",
         "size": 1221968,
-        "stargazers_count": 3912,
-        "watchers_count": 3912,
+        "stargazers_count": 3937,
+        "watchers_count": 3937,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 695,
+        "forks_count": 689,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 59,
+        "open_issues_count": 60,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -118,16 +118,9 @@
             "threat-hunting"
         ],
         "visibility": "public",
-        "forks": 695,
-        "open_issues": 59,
-        "watchers": 3912,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 689,
+        "open_issues": 60,
+        "watchers": 3937,
+        "default_branch": "master"
     }
 }

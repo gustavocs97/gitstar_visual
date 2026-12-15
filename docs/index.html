@@ -52,6 +52,7 @@
       <span id="header-filter-badge" class="badge badge-danger" style="display:none"></span>
       <div style="flex:1"></div>
       <div class="header-actions">
+        <button class="btn-small" id="random-btn">🎲 Aleatório</button>
         <button class="btn-small" id="export-csv">↓ CSV</button>
         <button class="btn-small" id="export-json">↓ JSON</button>
         <button class="btn-small" id="export-md">↓ MD</button>
@@ -91,9 +92,14 @@
       <div id="panel-4" class="tab-panel"></div>
       <div id="panel-5" class="tab-panel"></div>
       <div id="panel-6" class="tab-panel"></div>
+      <div id="panel-7" class="tab-panel"></div>
+      <div id="panel-8" class="tab-panel"></div>
     </div>
   </div>
 
+  <!-- Se existir (gerado pelo scripts/2_compile.py), carrega os dados locais sozinho.
+       Funciona aberto com duplo clique (file://). No GitHub Pages não existe -> ecrã de upload. -->
+  <script src="../results_compiled/all_stars_compiled.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

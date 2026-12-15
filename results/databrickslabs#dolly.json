@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/databrickslabs/dolly/releases{/id}",
         "deployments_url": "https://api.github.com/repos/databrickslabs/dolly/deployments",
         "created_at": "2023-03-24T16:15:53Z",
-        "updated_at": "2026-03-01T21:11:28Z",
+        "updated_at": "2026-12-14T19:48:17Z",
         "pushed_at": "2023-06-30T18:36:16Z",
         "git_url": "git://github.com/databrickslabs/dolly.git",
         "ssh_url": "git@github.com:databrickslabs/dolly.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/databrickslabs/dolly",
         "homepage": "https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html",
         "size": 99,
-        "stargazers_count": 10802,
-        "watchers_count": 10802,
+        "stargazers_count": 10799,
+        "watchers_count": 10799,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1144,
+        "forks_count": 1124,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "gpt"
         ],
         "visibility": "public",
-        "forks": 1144,
+        "forks": 1124,
         "open_issues": 5,
-        "watchers": 10802,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 10799,
+        "default_branch": "master"
     }
 }

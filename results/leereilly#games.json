@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/leereilly/games/releases{/id}",
         "deployments_url": "https://api.github.com/repos/leereilly/games/deployments",
         "created_at": "2012-01-05T19:48:55Z",
-        "updated_at": "2026-03-02T19:49:41Z",
+        "updated_at": "2026-12-14T08:21:39Z",
         "pushed_at": "2025-09-13T20:06:46Z",
         "git_url": "git://github.com/leereilly/games.git",
         "ssh_url": "git@github.com:leereilly/games.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/leereilly/games",
         "homepage": "",
         "size": 532,
-        "stargazers_count": 24555,
-        "watchers_count": 24555,
+        "stargazers_count": 25030,
+        "watchers_count": 25030,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3480,
+        "forks_count": 3614,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -105,16 +105,9 @@
             "html5-games"
         ],
         "visibility": "public",
-        "forks": 3480,
+        "forks": 3614,
         "open_issues": 1,
-        "watchers": 24555,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 25030,
+        "default_branch": "master"
     }
 }

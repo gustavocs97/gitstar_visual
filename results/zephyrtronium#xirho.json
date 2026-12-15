@@ -81,7 +81,7 @@
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
@@ -113,13 +113,6 @@
         "forks": 2,
         "open_issues": 0,
         "watchers": 27,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/miyakogi/pyppeteer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/miyakogi/pyppeteer/deployments",
         "created_at": "2017-08-28T16:39:17Z",
-        "updated_at": "2026-02-25T11:05:45Z",
+        "updated_at": "2026-12-12T18:21:45Z",
         "pushed_at": "2021-08-05T11:47:49Z",
         "git_url": "git://github.com/miyakogi/pyppeteer.git",
         "ssh_url": "git@github.com:miyakogi/pyppeteer.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/miyakogi/pyppeteer",
         "homepage": "",
         "size": 4541,
-        "stargazers_count": 3559,
-        "watchers_count": 3559,
+        "stargazers_count": 3544,
+        "watchers_count": 3544,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 370,
+        "forks_count": 366,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -108,16 +108,9 @@
             "puppeteer"
         ],
         "visibility": "public",
-        "forks": 370,
+        "forks": 366,
         "open_issues": 153,
-        "watchers": 3559,
-        "default_branch": "dev",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 3544,
+        "default_branch": "dev"
     }
 }

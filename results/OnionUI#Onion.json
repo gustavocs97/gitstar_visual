@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OnionUI/Onion/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OnionUI/Onion/deployments",
         "created_at": "2022-06-20T22:16:51Z",
-        "updated_at": "2026-03-02T15:06:58Z",
+        "updated_at": "2026-12-13T20:24:35Z",
         "pushed_at": "2026-02-07T05:06:44Z",
         "git_url": "git://github.com/OnionUI/Onion.git",
         "ssh_url": "git@github.com:OnionUI/Onion.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/OnionUI/Onion",
         "homepage": "https://onionui.github.io",
         "size": 966461,
-        "stargazers_count": 4099,
-        "watchers_count": 4099,
+        "stargazers_count": 4324,
+        "watchers_count": 4324,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 327,
+        "forks_count": 402,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 121,
+        "open_issues_count": 157,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -109,16 +109,9 @@
             "retroarch"
         ],
         "visibility": "public",
-        "forks": 327,
-        "open_issues": 121,
-        "watchers": 4099,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 402,
+        "open_issues": 157,
+        "watchers": 4324,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lucasjacks0n/EggShell/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lucasjacks0n/EggShell/deployments",
         "created_at": "2015-07-02T16:58:30Z",
-        "updated_at": "2026-03-02T12:13:52Z",
+        "updated_at": "2026-12-12T17:16:28Z",
         "pushed_at": "2021-03-25T22:04:52Z",
         "git_url": "git://github.com/lucasjacks0n/EggShell.git",
         "ssh_url": "git@github.com:lucasjacks0n/EggShell.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/lucasjacks0n/EggShell",
         "homepage": "",
         "size": 8963,
-        "stargazers_count": 1742,
-        "watchers_count": 1742,
+        "stargazers_count": 1781,
+        "watchers_count": 1781,
         "language": "Objective-C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 387,
+        "forks_count": 382,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,16 +116,9 @@
             "reverse-shell"
         ],
         "visibility": "public",
-        "forks": 387,
+        "forks": 382,
         "open_issues": 56,
-        "watchers": 1742,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1781,
+        "default_branch": "master"
     }
 }

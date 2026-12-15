@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fr0gger/Awesome-GPT-Agents/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fr0gger/Awesome-GPT-Agents/deployments",
         "created_at": "2023-11-11T02:30:01Z",
-        "updated_at": "2026-03-02T21:13:55Z",
+        "updated_at": "2026-12-14T11:44:12Z",
         "pushed_at": "2024-07-21T17:56:50Z",
         "git_url": "git://github.com/fr0gger/Awesome-GPT-Agents.git",
         "ssh_url": "git@github.com:fr0gger/Awesome-GPT-Agents.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/fr0gger/Awesome-GPT-Agents",
         "homepage": "",
         "size": 142,
-        "stargazers_count": 6459,
-        "watchers_count": 6459,
+        "stargazers_count": 6614,
+        "watchers_count": 6614,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 719,
+        "forks_count": 735,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 11,
+        "open_issues_count": 27,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -109,16 +109,9 @@
             "llm"
         ],
         "visibility": "public",
-        "forks": 719,
-        "open_issues": 11,
-        "watchers": 6459,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 735,
+        "open_issues": 27,
+        "watchers": 6614,
+        "default_branch": "main"
     }
 }

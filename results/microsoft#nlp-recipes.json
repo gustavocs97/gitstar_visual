@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/microsoft/nlp-recipes/releases{/id}",
         "deployments_url": "https://api.github.com/repos/microsoft/nlp-recipes/deployments",
         "created_at": "2019-04-05T17:42:41Z",
-        "updated_at": "2026-03-02T17:02:20Z",
+        "updated_at": "2026-12-12T00:30:19Z",
         "pushed_at": "2022-08-30T19:12:12Z",
         "git_url": "git://github.com/microsoft/nlp-recipes.git",
         "ssh_url": "git@github.com:microsoft/nlp-recipes.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/microsoft/nlp-recipes",
         "homepage": null,
         "size": 48731,
-        "stargazers_count": 6447,
-        "watchers_count": 6447,
+        "stargazers_count": 6425,
+        "watchers_count": 6425,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 915,
+        "forks_count": 912,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -122,16 +122,9 @@
             "transfomer"
         ],
         "visibility": "public",
-        "forks": 915,
+        "forks": 912,
         "open_issues": 66,
-        "watchers": 6447,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 6425,
+        "default_branch": "master"
     }
 }

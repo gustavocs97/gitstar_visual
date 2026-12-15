@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/machine1337/zipcrack/releases{/id}",
         "deployments_url": "https://api.github.com/repos/machine1337/zipcrack/deployments",
         "created_at": "2021-08-20T07:50:45Z",
-        "updated_at": "2026-02-24T20:06:42Z",
+        "updated_at": "2026-12-14T11:09:02Z",
         "pushed_at": "2025-09-17T03:23:56Z",
         "git_url": "git://github.com/machine1337/zipcrack.git",
         "ssh_url": "git@github.com:machine1337/zipcrack.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/machine1337/zipcrack",
         "homepage": "",
         "size": 18,
-        "stargazers_count": 111,
-        "watchers_count": 111,
+        "stargazers_count": 117,
+        "watchers_count": 117,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 21,
+        "forks_count": 23,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,16 +115,9 @@
             "zipcracking"
         ],
         "visibility": "public",
-        "forks": 21,
+        "forks": 23,
         "open_issues": 3,
-        "watchers": 111,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 117,
+        "default_branch": "main"
     }
 }

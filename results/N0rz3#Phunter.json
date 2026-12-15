@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/N0rz3/Phunter/releases{/id}",
         "deployments_url": "https://api.github.com/repos/N0rz3/Phunter/deployments",
         "created_at": "2023-12-30T13:21:14Z",
-        "updated_at": "2026-02-27T19:03:05Z",
+        "updated_at": "2026-12-12T16:01:22Z",
         "pushed_at": "2024-04-06T12:00:36Z",
         "git_url": "git://github.com/N0rz3/Phunter.git",
         "ssh_url": "git@github.com:N0rz3/Phunter.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/N0rz3/Phunter",
         "homepage": "",
         "size": 84,
-        "stargazers_count": 985,
-        "watchers_count": 985,
+        "stargazers_count": 1266,
+        "watchers_count": 1266,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 120,
+        "forks_count": 168,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 10,
+        "open_issues_count": 15,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -110,16 +110,9 @@
             "tool"
         ],
         "visibility": "public",
-        "forks": 120,
-        "open_issues": 10,
-        "watchers": 985,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 168,
+        "open_issues": 15,
+        "watchers": 1266,
+        "default_branch": "master"
     }
 }

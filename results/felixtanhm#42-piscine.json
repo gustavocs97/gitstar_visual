@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/felixtanhm/42-piscine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/felixtanhm/42-piscine/deployments",
         "created_at": "2024-02-29T15:18:37Z",
-        "updated_at": "2026-02-16T17:45:31Z",
+        "updated_at": "2026-10-22T05:11:43Z",
         "pushed_at": "2024-04-02T02:50:54Z",
         "git_url": "git://github.com/felixtanhm/42-piscine.git",
         "ssh_url": "git@github.com:felixtanhm/42-piscine.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/felixtanhm/42-piscine",
         "homepage": "",
         "size": 18083,
-        "stargazers_count": 72,
-        "watchers_count": 72,
+        "stargazers_count": 78,
+        "watchers_count": 78,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 10,
+        "forks_count": 12,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -118,16 +118,9 @@
             "sutd"
         ],
         "visibility": "public",
-        "forks": 10,
+        "forks": 12,
         "open_issues": 0,
-        "watchers": 72,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 78,
+        "default_branch": "main"
     }
 }

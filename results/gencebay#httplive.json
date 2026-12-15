@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/gencebay/httplive/releases{/id}",
         "deployments_url": "https://api.github.com/repos/gencebay/httplive/deployments",
         "created_at": "2017-10-29T20:25:52Z",
-        "updated_at": "2026-02-17T16:10:19Z",
+        "updated_at": "2026-10-30T09:37:01Z",
         "pushed_at": "2022-01-09T11:39:11Z",
         "git_url": "git://github.com/gencebay/httplive.git",
         "ssh_url": "git@github.com:gencebay/httplive.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/gencebay/httplive",
         "homepage": "",
         "size": 9720,
-        "stargazers_count": 1143,
-        "watchers_count": 1143,
+        "stargazers_count": 1134,
+        "watchers_count": 1134,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 57,
+        "forks_count": 55,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,16 +113,9 @@
             "tooling"
         ],
         "visibility": "public",
-        "forks": 57,
+        "forks": 55,
         "open_issues": 5,
-        "watchers": 1143,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1134,
+        "default_branch": "master"
     }
 }

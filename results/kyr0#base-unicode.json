@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kyr0/base-unicode/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kyr0/base-unicode/deployments",
         "created_at": "2022-05-29T02:22:24Z",
-        "updated_at": "2026-02-01T05:19:05Z",
+        "updated_at": "2026-05-07T16:26:08Z",
         "pushed_at": "2022-06-09T11:20:34Z",
         "git_url": "git://github.com/kyr0/base-unicode.git",
         "ssh_url": "git@github.com:kyr0/base-unicode.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/kyr0/base-unicode",
         "homepage": "",
         "size": 919,
-        "stargazers_count": 12,
-        "watchers_count": 12,
+        "stargazers_count": 13,
+        "watchers_count": 13,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -116,14 +116,7 @@
         "visibility": "public",
         "forks": 0,
         "open_issues": 0,
-        "watchers": 12,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 13,
+        "default_branch": "main"
     }
 }

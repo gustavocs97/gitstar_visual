@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ThoughtfulDev/EagleEye/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ThoughtfulDev/EagleEye/deployments",
         "created_at": "2018-02-17T13:58:57Z",
-        "updated_at": "2026-03-02T21:21:22Z",
+        "updated_at": "2026-12-13T19:28:13Z",
         "pushed_at": "2024-04-25T16:20:23Z",
         "git_url": "git://github.com/ThoughtfulDev/EagleEye.git",
         "ssh_url": "git@github.com:ThoughtfulDev/EagleEye.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/ThoughtfulDev/EagleEye",
         "homepage": "",
         "size": 173,
-        "stargazers_count": 5023,
-        "watchers_count": 5023,
+        "stargazers_count": 5311,
+        "watchers_count": 5311,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 673,
+        "forks_count": 702,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 40,
+        "open_issues_count": 41,
         "license": {
             "key": "wtfpl",
             "name": "Do What The F*ck You Want To Public License",
@@ -110,16 +110,9 @@
             "stalking"
         ],
         "visibility": "public",
-        "forks": 673,
-        "open_issues": 40,
-        "watchers": 5023,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 702,
+        "open_issues": 41,
+        "watchers": 5311,
+        "default_branch": "master"
     }
 }

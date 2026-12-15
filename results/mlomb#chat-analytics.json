@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mlomb/chat-analytics/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mlomb/chat-analytics/deployments",
         "created_at": "2021-07-26T00:41:27Z",
-        "updated_at": "2026-03-02T07:25:09Z",
+        "updated_at": "2026-12-14T08:47:59Z",
         "pushed_at": "2025-10-19T22:34:20Z",
         "git_url": "git://github.com/mlomb/chat-analytics.git",
         "ssh_url": "git@github.com:mlomb/chat-analytics.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/mlomb/chat-analytics",
         "homepage": "https://chatanalytics.app",
         "size": 21084,
-        "stargazers_count": 1070,
-        "watchers_count": 1070,
+        "stargazers_count": 1203,
+        "watchers_count": 1203,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 77,
+        "forks_count": 81,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 27,
+        "open_issues_count": 31,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -117,16 +117,9 @@
             "whatsapp"
         ],
         "visibility": "public",
-        "forks": 77,
-        "open_issues": 27,
-        "watchers": 1070,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 81,
+        "open_issues": 31,
+        "watchers": 1203,
+        "default_branch": "main"
     }
 }

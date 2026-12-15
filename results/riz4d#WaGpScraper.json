@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/riz4d/WaGpScraper/releases{/id}",
         "deployments_url": "https://api.github.com/repos/riz4d/WaGpScraper/deployments",
         "created_at": "2021-11-20T16:28:19Z",
-        "updated_at": "2026-02-20T07:06:46Z",
+        "updated_at": "2026-10-12T16:13:25Z",
         "pushed_at": "2021-11-22T11:28:31Z",
         "git_url": "git://github.com/riz4d/WaGpScraper.git",
         "ssh_url": "git@github.com:riz4d/WaGpScraper.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/riz4d/WaGpScraper",
         "homepage": "",
         "size": 15,
-        "stargazers_count": 43,
-        "watchers_count": 43,
+        "stargazers_count": 46,
+        "watchers_count": 46,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 7,
+        "forks_count": 6,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "whatsapp"
         ],
         "visibility": "public",
-        "forks": 7,
+        "forks": 6,
         "open_issues": 0,
-        "watchers": 43,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 46,
+        "default_branch": "main"
     }
 }

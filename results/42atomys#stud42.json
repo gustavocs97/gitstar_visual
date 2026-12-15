@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/42atomys/stud42/releases{/id}",
         "deployments_url": "https://api.github.com/repos/42atomys/stud42/deployments",
         "created_at": "2022-02-23T18:45:24Z",
-        "updated_at": "2026-02-09T02:31:12Z",
+        "updated_at": "2026-12-05T00:57:09Z",
         "pushed_at": "2025-10-25T15:02:33Z",
         "git_url": "git://github.com/42atomys/stud42.git",
         "ssh_url": "git@github.com:42atomys/stud42.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/42atomys/stud42",
         "homepage": "https://s42.app",
         "size": 4326,
-        "stargazers_count": 865,
-        "watchers_count": 865,
+        "stargazers_count": 857,
+        "watchers_count": 857,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
@@ -116,14 +116,7 @@
         "visibility": "public",
         "forks": 30,
         "open_issues": 43,
-        "watchers": 865,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 857,
+        "default_branch": "main"
     }
 }

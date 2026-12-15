@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ttt30ga/awesome-product-design/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ttt30ga/awesome-product-design/deployments",
         "created_at": "2017-06-13T10:32:26Z",
-        "updated_at": "2026-03-02T12:01:43Z",
+        "updated_at": "2026-12-14T13:14:42Z",
         "pushed_at": "2025-09-22T15:36:35Z",
         "git_url": "git://github.com/ttt30ga/awesome-product-design.git",
         "ssh_url": "git@github.com:ttt30ga/awesome-product-design.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/ttt30ga/awesome-product-design",
         "homepage": "",
         "size": 3382,
-        "stargazers_count": 2540,
-        "watchers_count": 2540,
+        "stargazers_count": 2785,
+        "watchers_count": 2785,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 160,
+        "forks_count": 192,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 3,
+        "open_issues_count": 32,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -119,16 +119,9 @@
             "ux"
         ],
         "visibility": "public",
-        "forks": 160,
-        "open_issues": 3,
-        "watchers": 2540,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 192,
+        "open_issues": 32,
+        "watchers": 2785,
+        "default_branch": "main"
     }
 }

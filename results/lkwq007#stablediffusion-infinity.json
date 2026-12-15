@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lkwq007/stablediffusion-infinity/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lkwq007/stablediffusion-infinity/deployments",
         "created_at": "2022-09-02T05:07:50Z",
-        "updated_at": "2026-03-02T21:11:03Z",
+        "updated_at": "2026-12-05T00:33:06Z",
         "pushed_at": "2023-05-16T12:20:16Z",
         "git_url": "git://github.com/lkwq007/stablediffusion-infinity.git",
         "ssh_url": "git@github.com:lkwq007/stablediffusion-infinity.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/lkwq007/stablediffusion-infinity",
         "homepage": "",
         "size": 17463,
-        "stargazers_count": 3885,
-        "watchers_count": 3885,
+        "stargazers_count": 3886,
+        "watchers_count": 3886,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 299,
+        "forks_count": 289,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,16 +110,9 @@
             "stablediffusion"
         ],
         "visibility": "public",
-        "forks": 299,
+        "forks": 289,
         "open_issues": 95,
-        "watchers": 3885,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 3886,
+        "default_branch": "master"
     }
 }

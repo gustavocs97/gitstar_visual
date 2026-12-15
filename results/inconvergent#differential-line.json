@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/inconvergent/differential-line/releases{/id}",
         "deployments_url": "https://api.github.com/repos/inconvergent/differential-line/deployments",
         "created_at": "2015-07-23T23:44:31Z",
-        "updated_at": "2026-02-24T16:04:26Z",
+        "updated_at": "2026-12-10T02:45:36Z",
         "pushed_at": "2018-05-23T10:55:28Z",
         "git_url": "git://github.com/inconvergent/differential-line.git",
         "ssh_url": "git@github.com:inconvergent/differential-line.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/inconvergent/differential-line",
         "homepage": "https://inconvergent.net/generative/differential-line/",
         "size": 7515,
-        "stargazers_count": 696,
-        "watchers_count": 696,
+        "stargazers_count": 706,
+        "watchers_count": 706,
         "language": "Python",
         "has_issues": false,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 51,
+        "forks_count": 58,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -110,16 +110,9 @@
             "growth"
         ],
         "visibility": "public",
-        "forks": 51,
+        "forks": 58,
         "open_issues": 0,
-        "watchers": 696,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 706,
+        "default_branch": "master"
     }
 }

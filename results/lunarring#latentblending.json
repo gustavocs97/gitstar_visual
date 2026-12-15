@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lunarring/latentblending/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lunarring/latentblending/deployments",
         "created_at": "2022-11-19T18:40:57Z",
-        "updated_at": "2026-01-05T13:52:46Z",
+        "updated_at": "2026-09-19T19:43:01Z",
         "pushed_at": "2024-03-29T14:44:28Z",
         "git_url": "git://github.com/lunarring/latentblending.git",
         "ssh_url": "git@github.com:lunarring/latentblending.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/lunarring/latentblending",
         "homepage": "",
         "size": 9135,
-        "stargazers_count": 366,
-        "watchers_count": 366,
+        "stargazers_count": 364,
+        "watchers_count": 364,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -110,14 +110,7 @@
         "visibility": "public",
         "forks": 29,
         "open_issues": 6,
-        "watchers": 366,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 364,
+        "default_branch": "main"
     }
 }

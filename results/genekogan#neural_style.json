@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/genekogan/neural_style/releases{/id}",
         "deployments_url": "https://api.github.com/repos/genekogan/neural_style/deployments",
         "created_at": "2019-10-31T00:29:03Z",
-        "updated_at": "2024-12-09T13:12:42Z",
+        "updated_at": "2026-03-04T14:19:08Z",
         "pushed_at": "2021-07-02T17:05:18Z",
         "git_url": "git://github.com/genekogan/neural_style.git",
         "ssh_url": "git@github.com:genekogan/neural_style.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/genekogan/neural_style",
         "homepage": "",
         "size": 79206,
-        "stargazers_count": 55,
-        "watchers_count": 55,
+        "stargazers_count": 56,
+        "watchers_count": 56,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 8,
         "open_issues": 1,
-        "watchers": 55,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 56,
+        "default_branch": "master"
     }
 }

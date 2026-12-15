@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/bitcoin/bitcoin/releases{/id}",
         "deployments_url": "https://api.github.com/repos/bitcoin/bitcoin/deployments",
         "created_at": "2010-12-19T15:16:43Z",
-        "updated_at": "2026-03-03T03:15:40Z",
-        "pushed_at": "2026-03-02T21:02:14Z",
+        "updated_at": "2026-12-15T01:56:46Z",
+        "pushed_at": "2026-12-15T01:37:48Z",
         "git_url": "git://github.com/bitcoin/bitcoin.git",
         "ssh_url": "git@github.com:bitcoin/bitcoin.git",
         "clone_url": "https://github.com/bitcoin/bitcoin.git",
         "svn_url": "https://github.com/bitcoin/bitcoin",
         "homepage": "https://bitcoincore.org/en/download",
-        "size": 306120,
-        "stargazers_count": 88320,
-        "watchers_count": 88320,
+        "size": 335321,
+        "stargazers_count": 92435,
+        "watchers_count": 92435,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 38785,
+        "forks_count": 39718,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 718,
+        "open_issues_count": 882,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,16 +110,9 @@
             "p2p"
         ],
         "visibility": "public",
-        "forks": 38785,
-        "open_issues": 718,
-        "watchers": 88320,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 39718,
+        "open_issues": 882,
+        "watchers": 92435,
+        "default_branch": "master"
     }
 }

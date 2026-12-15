@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/romellfudi/VoIpUSSD/releases{/id}",
         "deployments_url": "https://api.github.com/repos/romellfudi/VoIpUSSD/deployments",
         "created_at": "2018-07-29T21:57:39Z",
-        "updated_at": "2026-02-11T21:48:38Z",
+        "updated_at": "2026-10-10T20:12:53Z",
         "pushed_at": "2025-12-01T17:07:49Z",
         "git_url": "git://github.com/romellfudi/VoIpUSSD.git",
         "ssh_url": "git@github.com:romellfudi/VoIpUSSD.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/romellfudi/VoIpUSSD",
         "homepage": "https://romellfudi.github.io/VoIpUSSD/",
         "size": 9606,
-        "stargazers_count": 195,
-        "watchers_count": 195,
+        "stargazers_count": 196,
+        "watchers_count": 196,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 115,
+        "forks_count": 114,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -120,16 +120,9 @@
             "ussd"
         ],
         "visibility": "public",
-        "forks": 115,
+        "forks": 114,
         "open_issues": 5,
-        "watchers": 195,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 196,
+        "default_branch": "main"
     }
 }

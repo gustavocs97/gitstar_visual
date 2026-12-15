@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/midas-research/audino/releases{/id}",
         "deployments_url": "https://api.github.com/repos/midas-research/audino/deployments",
         "created_at": "2019-10-03T10:20:15Z",
-        "updated_at": "2026-02-03T14:12:16Z",
+        "updated_at": "2026-12-07T03:25:27Z",
         "pushed_at": "2026-02-03T14:08:58Z",
         "git_url": "git://github.com/midas-research/audino.git",
         "ssh_url": "git@github.com:midas-research/audino.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/midas-research/audino",
         "homepage": "",
         "size": 93582,
-        "stargazers_count": 1130,
-        "watchers_count": 1130,
+        "stargazers_count": 1150,
+        "watchers_count": 1150,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 141,
+        "forks_count": 140,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,16 +112,9 @@
             "speech-processing"
         ],
         "visibility": "public",
-        "forks": 141,
+        "forks": 140,
         "open_issues": 58,
-        "watchers": 1130,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1150,
+        "default_branch": "main"
     }
 }

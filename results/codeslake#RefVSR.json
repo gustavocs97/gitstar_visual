@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/codeslake/RefVSR/releases{/id}",
         "deployments_url": "https://api.github.com/repos/codeslake/RefVSR/deployments",
         "created_at": "2022-01-31T12:58:59Z",
-        "updated_at": "2026-02-26T13:42:48Z",
+        "updated_at": "2026-10-27T08:32:49Z",
         "pushed_at": "2024-04-02T21:59:57Z",
         "git_url": "git://github.com/codeslake/RefVSR.git",
         "ssh_url": "git@github.com:codeslake/RefVSR.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/codeslake/RefVSR",
         "homepage": "",
         "size": 87511,
-        "stargazers_count": 220,
-        "watchers_count": 220,
+        "stargazers_count": 232,
+        "watchers_count": 232,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -111,14 +111,7 @@
         "visibility": "public",
         "forks": 20,
         "open_issues": 3,
-        "watchers": 220,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 232,
+        "default_branch": "main"
     }
 }

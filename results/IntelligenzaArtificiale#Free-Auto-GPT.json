@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/IntelligenzaArtificiale/Free-Auto-GPT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/IntelligenzaArtificiale/Free-Auto-GPT/deployments",
         "created_at": "2023-04-19T07:12:11Z",
-        "updated_at": "2026-03-01T16:54:54Z",
+        "updated_at": "2026-12-14T23:40:31Z",
         "pushed_at": "2024-06-19T00:18:00Z",
         "git_url": "git://github.com/IntelligenzaArtificiale/Free-Auto-GPT.git",
         "ssh_url": "git@github.com:IntelligenzaArtificiale/Free-Auto-GPT.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/IntelligenzaArtificiale/Free-Auto-GPT",
         "homepage": "",
         "size": 36267,
-        "stargazers_count": 2535,
-        "watchers_count": 2535,
+        "stargazers_count": 2521,
+        "watchers_count": 2521,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 405,
+        "forks_count": 388,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,16 +122,9 @@
             "reverse-engineering"
         ],
         "visibility": "public",
-        "forks": 405,
+        "forks": 388,
         "open_issues": 33,
-        "watchers": 2535,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2521,
+        "default_branch": "main"
     }
 }

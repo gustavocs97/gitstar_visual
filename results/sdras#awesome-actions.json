@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sdras/awesome-actions/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sdras/awesome-actions/deployments",
         "created_at": "2018-10-17T17:53:45Z",
-        "updated_at": "2026-03-02T19:50:08Z",
+        "updated_at": "2026-12-14T22:02:30Z",
         "pushed_at": "2024-09-01T20:32:39Z",
         "git_url": "git://github.com/sdras/awesome-actions.git",
         "ssh_url": "git@github.com:sdras/awesome-actions.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/sdras/awesome-actions",
         "homepage": "",
         "size": 1097,
-        "stargazers_count": 27511,
-        "watchers_count": 27511,
+        "stargazers_count": 28520,
+        "watchers_count": 28520,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1603,
+        "forks_count": 1926,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 128,
+        "open_issues_count": 438,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -113,16 +113,9 @@
             "github-actions"
         ],
         "visibility": "public",
-        "forks": 1603,
-        "open_issues": 128,
-        "watchers": 27511,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1926,
+        "open_issues": 438,
+        "watchers": 28520,
+        "default_branch": "main"
     }
 }

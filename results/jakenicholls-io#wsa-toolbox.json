@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jakenicholls-io/wsa-toolbox/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jakenicholls-io/wsa-toolbox/deployments",
         "created_at": "2021-10-24T06:42:41Z",
-        "updated_at": "2026-03-01T07:15:46Z",
+        "updated_at": "2026-11-30T19:49:56Z",
         "pushed_at": "2022-07-24T06:16:10Z",
         "git_url": "git://github.com/jakenicholls-io/wsa-toolbox.git",
         "ssh_url": "git@github.com:jakenicholls-io/wsa-toolbox.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/jakenicholls-io/wsa-toolbox",
         "homepage": "",
         "size": 9280,
-        "stargazers_count": 678,
-        "watchers_count": 678,
+        "stargazers_count": 684,
+        "watchers_count": 684,
         "language": "Batchfile",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 236,
+        "forks_count": 233,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -116,16 +116,9 @@
             "wsa"
         ],
         "visibility": "public",
-        "forks": 236,
+        "forks": 233,
         "open_issues": 0,
-        "watchers": 678,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 684,
+        "default_branch": "main"
     }
 }

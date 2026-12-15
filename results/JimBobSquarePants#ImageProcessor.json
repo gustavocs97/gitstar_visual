@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/JimBobSquarePants/ImageProcessor/releases{/id}",
         "deployments_url": "https://api.github.com/repos/JimBobSquarePants/ImageProcessor/deployments",
         "created_at": "2012-05-28T14:11:35Z",
-        "updated_at": "2026-02-26T11:23:10Z",
+        "updated_at": "2026-12-13T12:40:19Z",
         "pushed_at": "2023-09-06T04:52:51Z",
         "git_url": "git://github.com/JimBobSquarePants/ImageProcessor.git",
         "ssh_url": "git@github.com:JimBobSquarePants/ImageProcessor.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/JimBobSquarePants/ImageProcessor",
         "homepage": "https://jimbobsquarepants.github.io/ImageProcessor/",
         "size": 209823,
-        "stargazers_count": 2501,
-        "watchers_count": 2501,
+        "stargazers_count": 2485,
+        "watchers_count": 2485,
         "language": "C#",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 496,
+        "forks_count": 487,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -114,16 +114,9 @@
             "webp"
         ],
         "visibility": "public",
-        "forks": 496,
+        "forks": 487,
         "open_issues": 3,
-        "watchers": 2501,
-        "default_branch": "release/3.0.0",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2485,
+        "default_branch": "release/3.0.0"
     }
 }

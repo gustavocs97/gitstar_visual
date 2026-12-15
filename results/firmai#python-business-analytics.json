@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/firmai/python-business-analytics/releases{/id}",
         "deployments_url": "https://api.github.com/repos/firmai/python-business-analytics/deployments",
         "created_at": "2019-07-20T16:39:11Z",
-        "updated_at": "2026-02-26T12:04:30Z",
+        "updated_at": "2026-12-11T10:43:11Z",
         "pushed_at": "2024-10-04T12:56:41Z",
         "git_url": "git://github.com/firmai/python-business-analytics.git",
         "ssh_url": "git@github.com:firmai/python-business-analytics.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/firmai/python-business-analytics",
         "homepage": "https://www.sov.ai/",
         "size": 20035,
-        "stargazers_count": 521,
-        "watchers_count": 521,
+        "stargazers_count": 540,
+        "watchers_count": 540,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 185,
+        "forks_count": 193,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,16 +107,9 @@
             "python-for-business"
         ],
         "visibility": "public",
-        "forks": 185,
+        "forks": 193,
         "open_issues": 0,
-        "watchers": 521,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 540,
+        "default_branch": "master"
     }
 }

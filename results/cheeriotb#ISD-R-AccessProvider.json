@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/cheeriotb/ISD-R-AccessProvider/releases{/id}",
         "deployments_url": "https://api.github.com/repos/cheeriotb/ISD-R-AccessProvider/deployments",
         "created_at": "2021-01-25T13:02:50Z",
-        "updated_at": "2025-11-23T06:09:07Z",
+        "updated_at": "2026-08-22T16:16:45Z",
         "pushed_at": "2021-01-26T14:42:53Z",
         "git_url": "git://github.com/cheeriotb/ISD-R-AccessProvider.git",
         "ssh_url": "git@github.com:cheeriotb/ISD-R-AccessProvider.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/cheeriotb/ISD-R-AccessProvider",
         "homepage": null,
         "size": 143,
-        "stargazers_count": 19,
-        "watchers_count": 19,
+        "stargazers_count": 21,
+        "watchers_count": 21,
         "language": "Kotlin",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 5,
         "open_issues": 1,
-        "watchers": 19,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 21,
+        "default_branch": "main"
     }
 }

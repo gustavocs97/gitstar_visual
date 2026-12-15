@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hackerxphantom/WA_CRASHER/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hackerxphantom/WA_CRASHER/deployments",
         "created_at": "2022-05-22T09:56:14Z",
-        "updated_at": "2026-02-25T08:45:29Z",
+        "updated_at": "2026-12-14T09:47:07Z",
         "pushed_at": "2024-06-05T06:39:33Z",
         "git_url": "git://github.com/hackerxphantom/WA_CRASHER.git",
         "ssh_url": "git@github.com:hackerxphantom/WA_CRASHER.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/hackerxphantom/WA_CRASHER",
         "homepage": "",
         "size": 24,
-        "stargazers_count": 685,
-        "watchers_count": 685,
+        "stargazers_count": 775,
+        "watchers_count": 775,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 206,
+        "forks_count": 225,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 34,
+        "open_issues_count": 36,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -118,16 +118,9 @@
             "xph4n70m"
         ],
         "visibility": "public",
-        "forks": 206,
-        "open_issues": 34,
-        "watchers": 685,
-        "default_branch": "Master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 225,
+        "open_issues": 36,
+        "watchers": 775,
+        "default_branch": "Master"
     }
 }

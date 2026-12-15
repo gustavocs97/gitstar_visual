@@ -81,11 +81,11 @@
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 26,
+        "forks_count": 27,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "selenium-python"
         ],
         "visibility": "public",
-        "forks": 26,
+        "forks": 27,
         "open_issues": 0,
         "watchers": 84,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "main"
     }
 }

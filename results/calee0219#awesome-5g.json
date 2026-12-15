@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/calee0219/awesome-5g/releases{/id}",
         "deployments_url": "https://api.github.com/repos/calee0219/awesome-5g/deployments",
         "created_at": "2020-07-15T05:52:47Z",
-        "updated_at": "2026-02-25T08:19:19Z",
+        "updated_at": "2026-12-14T10:19:02Z",
         "pushed_at": "2026-02-03T11:09:03Z",
         "git_url": "git://github.com/calee0219/awesome-5g.git",
         "ssh_url": "git@github.com:calee0219/awesome-5g.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/calee0219/awesome-5g",
         "homepage": "",
         "size": 173,
-        "stargazers_count": 872,
-        "watchers_count": 872,
+        "stargazers_count": 921,
+        "watchers_count": 921,
         "language": "Shell",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 157,
+        "forks_count": 164,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 4,
+        "open_issues_count": 12,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -109,16 +109,9 @@
             "resources"
         ],
         "visibility": "public",
-        "forks": 157,
-        "open_issues": 4,
-        "watchers": 872,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 164,
+        "open_issues": 12,
+        "watchers": 921,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/corkami/pics/releases{/id}",
         "deployments_url": "https://api.github.com/repos/corkami/pics/deployments",
         "created_at": "2015-03-26T16:38:29Z",
-        "updated_at": "2026-03-01T18:35:52Z",
+        "updated_at": "2026-12-14T20:47:01Z",
         "pushed_at": "2024-02-18T13:37:21Z",
         "git_url": "git://github.com/corkami/pics.git",
         "ssh_url": "git@github.com:corkami/pics.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/corkami/pics",
         "homepage": "",
         "size": 111553,
-        "stargazers_count": 11412,
-        "watchers_count": 11412,
+        "stargazers_count": 11527,
+        "watchers_count": 11527,
         "language": "Assembly",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 797,
+        "forks_count": 793,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,16 +103,9 @@
             "poster"
         ],
         "visibility": "public",
-        "forks": 797,
+        "forks": 793,
         "open_issues": 5,
-        "watchers": 11412,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 11527,
+        "default_branch": "master"
     }
 }

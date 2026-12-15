@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/rizky/42-corrections/releases{/id}",
         "deployments_url": "https://api.github.com/repos/rizky/42-corrections/deployments",
         "created_at": "2018-05-11T21:01:38Z",
-        "updated_at": "2026-02-09T06:12:15Z",
+        "updated_at": "2026-12-02T10:40:18Z",
         "pushed_at": "2020-09-27T14:30:55Z",
         "git_url": "git://github.com/rizky/42-corrections.git",
         "ssh_url": "git@github.com:rizky/42-corrections.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/rizky/42-corrections",
         "homepage": "",
         "size": 4170,
-        "stargazers_count": 139,
-        "watchers_count": 139,
+        "stargazers_count": 140,
+        "watchers_count": 140,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -104,14 +104,7 @@
         "visibility": "public",
         "forks": 22,
         "open_issues": 0,
-        "watchers": 139,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 140,
+        "default_branch": "master"
     }
 }

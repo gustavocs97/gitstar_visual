@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MrS0m30n3/youtube-dl-gui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MrS0m30n3/youtube-dl-gui/deployments",
         "created_at": "2014-03-01T17:11:10Z",
-        "updated_at": "2026-03-02T03:20:29Z",
+        "updated_at": "2026-12-12T13:56:10Z",
         "pushed_at": "2022-12-06T17:12:44Z",
         "git_url": "git://github.com/MrS0m30n3/youtube-dl-gui.git",
         "ssh_url": "git@github.com:MrS0m30n3/youtube-dl-gui.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/MrS0m30n3/youtube-dl-gui",
         "homepage": "",
         "size": 2329,
-        "stargazers_count": 9447,
-        "watchers_count": 9447,
+        "stargazers_count": 9433,
+        "watchers_count": 9433,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1594,
+        "forks_count": 1571,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 198,
+        "open_issues_count": 199,
         "license": {
             "key": "unlicense",
             "name": "The Unlicense",
@@ -119,16 +119,9 @@
             "youtube-dlg"
         ],
         "visibility": "public",
-        "forks": 1594,
-        "open_issues": 198,
-        "watchers": 9447,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1571,
+        "open_issues": 199,
+        "watchers": 9433,
+        "default_branch": "master"
     }
 }

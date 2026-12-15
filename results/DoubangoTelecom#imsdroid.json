@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/DoubangoTelecom/imsdroid/releases{/id}",
         "deployments_url": "https://api.github.com/repos/DoubangoTelecom/imsdroid/deployments",
         "created_at": "2015-08-19T21:12:29Z",
-        "updated_at": "2025-11-30T20:22:49Z",
+        "updated_at": "2026-12-08T22:10:16Z",
         "pushed_at": "2019-10-24T11:51:13Z",
         "git_url": "git://github.com/DoubangoTelecom/imsdroid.git",
         "ssh_url": "git@github.com:DoubangoTelecom/imsdroid.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/DoubangoTelecom/imsdroid",
         "homepage": "https://doubango.org",
         "size": 338004,
-        "stargazers_count": 307,
-        "watchers_count": 307,
+        "stargazers_count": 303,
+        "watchers_count": 303,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 173,
+        "forks_count": 171,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -104,16 +104,9 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 173,
+        "forks": 171,
         "open_issues": 280,
-        "watchers": 307,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 303,
+        "default_branch": "master"
     }
 }

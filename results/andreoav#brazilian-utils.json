@@ -81,7 +81,7 @@
         "language": "TypeScript",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -107,13 +107,6 @@
         "forks": 1,
         "open_issues": 0,
         "watchers": 2,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

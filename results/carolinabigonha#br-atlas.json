@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/carolinabigonha/br-atlas/releases{/id}",
         "deployments_url": "https://api.github.com/repos/carolinabigonha/br-atlas/deployments",
         "created_at": "2013-10-04T18:35:19Z",
-        "updated_at": "2025-12-30T23:59:06Z",
+        "updated_at": "2026-10-30T20:01:26Z",
         "pushed_at": "2022-04-05T17:03:04Z",
         "git_url": "git://github.com/carolinabigonha/br-atlas.git",
         "ssh_url": "git@github.com:carolinabigonha/br-atlas.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/carolinabigonha/br-atlas",
         "homepage": "",
         "size": 15,
-        "stargazers_count": 136,
-        "watchers_count": 136,
+        "stargazers_count": 139,
+        "watchers_count": 139,
         "language": "Makefile",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 36,
         "open_issues": 1,
-        "watchers": 136,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 139,
+        "default_branch": "master"
     }
 }

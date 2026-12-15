@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/surmon-china/vue-awesome-swiper/releases{/id}",
         "deployments_url": "https://api.github.com/repos/surmon-china/vue-awesome-swiper/deployments",
         "created_at": "2016-10-05T17:15:44Z",
-        "updated_at": "2026-02-28T12:30:12Z",
+        "updated_at": "2026-12-14T13:24:14Z",
         "pushed_at": "2022-12-21T15:10:44Z",
         "git_url": "git://github.com/surmon-china/vue-awesome-swiper.git",
         "ssh_url": "git@github.com:surmon-china/vue-awesome-swiper.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/surmon-china/vue-awesome-swiper",
         "homepage": "https://github.surmon.me/vue-awesome-swiper",
         "size": 1196,
-        "stargazers_count": 12829,
-        "watchers_count": 12829,
+        "stargazers_count": 12742,
+        "watchers_count": 12742,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1940,
+        "forks_count": 1916,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -121,16 +121,9 @@
             "vuejs2"
         ],
         "visibility": "public",
-        "forks": 1940,
+        "forks": 1916,
         "open_issues": 307,
-        "watchers": 12829,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 12742,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/XavierXiao/Dreambooth-Stable-Diffusion/releases{/id}",
         "deployments_url": "https://api.github.com/repos/XavierXiao/Dreambooth-Stable-Diffusion/deployments",
         "created_at": "2022-09-06T06:57:40Z",
-        "updated_at": "2026-02-28T22:20:06Z",
+        "updated_at": "2026-12-11T18:37:17Z",
         "pushed_at": "2022-12-08T02:19:03Z",
         "git_url": "git://github.com/XavierXiao/Dreambooth-Stable-Diffusion.git",
         "ssh_url": "git@github.com:XavierXiao/Dreambooth-Stable-Diffusion.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/XavierXiao/Dreambooth-Stable-Diffusion",
         "homepage": "",
         "size": 5985,
-        "stargazers_count": 7751,
-        "watchers_count": 7751,
+        "stargazers_count": 7720,
+        "watchers_count": 7720,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 803,
+        "forks_count": 789,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "text-to-image"
         ],
         "visibility": "public",
-        "forks": 803,
+        "forks": 789,
         "open_issues": 138,
-        "watchers": 7751,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 7720,
+        "default_branch": "main"
     }
 }

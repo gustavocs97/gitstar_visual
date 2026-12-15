@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/liamcain/obsidian-calendar-plugin/releases{/id}",
         "deployments_url": "https://api.github.com/repos/liamcain/obsidian-calendar-plugin/deployments",
         "created_at": "2020-08-20T01:58:31Z",
-        "updated_at": "2026-03-03T03:11:08Z",
+        "updated_at": "2026-12-13T12:59:55Z",
         "pushed_at": "2024-06-22T12:57:09Z",
         "git_url": "git://github.com/liamcain/obsidian-calendar-plugin.git",
         "ssh_url": "git@github.com:liamcain/obsidian-calendar-plugin.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/liamcain/obsidian-calendar-plugin",
         "homepage": "",
         "size": 36835,
-        "stargazers_count": 2079,
-        "watchers_count": 2079,
+        "stargazers_count": 2306,
+        "watchers_count": 2306,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 212,
+        "forks_count": 270,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 177,
+        "open_issues_count": 191,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,16 +107,9 @@
             "obsidian-plugin"
         ],
         "visibility": "public",
-        "forks": 212,
-        "open_issues": 177,
-        "watchers": 2079,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 270,
+        "open_issues": 191,
+        "watchers": 2306,
+        "default_branch": "master"
     }
 }

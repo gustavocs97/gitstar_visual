@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OhShINT/ohshint.gitbook.io/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OhShINT/ohshint.gitbook.io/deployments",
         "created_at": "2021-10-25T21:35:53Z",
-        "updated_at": "2026-03-02T12:15:38Z",
+        "updated_at": "2026-12-14T23:03:56Z",
         "pushed_at": "2024-08-01T23:54:57Z",
         "git_url": "git://github.com/OhShINT/ohshint.gitbook.io.git",
         "ssh_url": "git@github.com:OhShINT/ohshint.gitbook.io.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/OhShINT/ohshint.gitbook.io",
         "homepage": "https://ohshint.gitbook.io/",
         "size": 74615,
-        "stargazers_count": 900,
-        "watchers_count": 900,
+        "stargazers_count": 990,
+        "watchers_count": 990,
         "language": "HTML",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 94,
+        "forks_count": 102,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 6,
+        "open_issues_count": 17,
         "license": {
             "key": "other",
             "name": "Other",
@@ -125,16 +125,9 @@
             "vatint"
         ],
         "visibility": "public",
-        "forks": 94,
-        "open_issues": 6,
-        "watchers": 900,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 102,
+        "open_issues": 17,
+        "watchers": 990,
+        "default_branch": "main"
     }
 }

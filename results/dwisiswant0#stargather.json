@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dwisiswant0/stargather/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dwisiswant0/stargather/deployments",
         "created_at": "2021-03-02T02:04:19Z",
-        "updated_at": "2025-12-09T13:43:52Z",
+        "updated_at": "2026-08-24T09:54:01Z",
         "pushed_at": "2022-03-02T15:39:09Z",
         "git_url": "git://github.com/dwisiswant0/stargather.git",
         "ssh_url": "git@github.com:dwisiswant0/stargather.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/dwisiswant0/stargather",
         "homepage": "",
         "size": 9,
-        "stargazers_count": 72,
-        "watchers_count": 72,
+        "stargazers_count": 71,
+        "watchers_count": 71,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -118,14 +118,7 @@
         "visibility": "public",
         "forks": 6,
         "open_issues": 0,
-        "watchers": 72,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 71,
+        "default_branch": "master"
     }
 }

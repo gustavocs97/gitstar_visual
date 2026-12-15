@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/FiloSottile/mkcert/releases{/id}",
         "deployments_url": "https://api.github.com/repos/FiloSottile/mkcert/deployments",
         "created_at": "2018-06-25T05:33:03Z",
-        "updated_at": "2026-03-03T01:45:15Z",
+        "updated_at": "2026-12-15T01:18:40Z",
         "pushed_at": "2024-08-13T13:37:46Z",
         "git_url": "git://github.com/FiloSottile/mkcert.git",
         "ssh_url": "git@github.com:FiloSottile/mkcert.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/FiloSottile/mkcert",
         "homepage": "https://mkcert.dev",
         "size": 1799,
-        "stargazers_count": 58200,
-        "watchers_count": 58200,
+        "stargazers_count": 60063,
+        "watchers_count": 60063,
         "language": "Go",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 3044,
+        "forks_count": 3198,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 165,
+        "open_issues_count": 184,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -117,16 +117,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 3044,
-        "open_issues": 165,
-        "watchers": 58200,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 3198,
+        "open_issues": 184,
+        "watchers": 60063,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vpdn/MMLayershots/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vpdn/MMLayershots/deployments",
         "created_at": "2014-05-18T13:07:46Z",
-        "updated_at": "2026-03-02T13:12:57Z",
+        "updated_at": "2026-11-28T22:05:03Z",
         "pushed_at": "2024-07-30T07:26:17Z",
         "git_url": "git://github.com/vpdn/MMLayershots.git",
         "ssh_url": "git@github.com:vpdn/MMLayershots.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/vpdn/MMLayershots",
         "homepage": "",
         "size": 163,
-        "stargazers_count": 996,
-        "watchers_count": 996,
+        "stargazers_count": 994,
+        "watchers_count": 994,
         "language": "Objective-C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 59,
         "open_issues": 9,
-        "watchers": 996,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 994,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sundowndev/hacker-roadmap/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sundowndev/hacker-roadmap/deployments",
         "created_at": "2018-04-02T12:20:28Z",
-        "updated_at": "2026-03-03T00:47:48Z",
+        "updated_at": "2026-12-14T14:07:25Z",
         "pushed_at": "2023-10-16T11:21:45Z",
         "git_url": "git://github.com/sundowndev/hacker-roadmap.git",
         "ssh_url": "git@github.com:sundowndev/hacker-roadmap.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/sundowndev/hacker-roadmap",
         "homepage": "",
         "size": 148,
-        "stargazers_count": 15109,
-        "watchers_count": 15109,
+        "stargazers_count": 15762,
+        "watchers_count": 15762,
         "language": null,
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1698,
+        "forks_count": 1729,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -118,16 +118,9 @@
             "web-hacking"
         ],
         "visibility": "public",
-        "forks": 1698,
+        "forks": 1729,
         "open_issues": 3,
-        "watchers": 15109,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 15762,
+        "default_branch": "master"
     }
 }

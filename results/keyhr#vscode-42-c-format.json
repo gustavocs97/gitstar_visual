@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/keyhr/vscode-42-c-format/releases{/id}",
         "deployments_url": "https://api.github.com/repos/keyhr/vscode-42-c-format/deployments",
         "created_at": "2022-02-04T14:54:41Z",
-        "updated_at": "2026-02-09T06:01:12Z",
+        "updated_at": "2026-08-07T21:32:49Z",
         "pushed_at": "2026-02-01T07:24:26Z",
         "git_url": "git://github.com/keyhr/vscode-42-c-format.git",
         "ssh_url": "git@github.com:keyhr/vscode-42-c-format.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/keyhr/vscode-42-c-format",
         "homepage": "https://marketplace.visualstudio.com/items?itemName=keyhr.42-c-format",
         "size": 746,
-        "stargazers_count": 13,
-        "watchers_count": 13,
+        "stargazers_count": 14,
+        "watchers_count": 14,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -112,14 +112,7 @@
         "visibility": "public",
         "forks": 2,
         "open_issues": 0,
-        "watchers": 13,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 14,
+        "default_branch": "main"
     }
 }

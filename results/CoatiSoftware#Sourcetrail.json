@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/CoatiSoftware/Sourcetrail/releases{/id}",
         "deployments_url": "https://api.github.com/repos/CoatiSoftware/Sourcetrail/deployments",
         "created_at": "2015-12-09T12:32:11Z",
-        "updated_at": "2026-03-02T17:10:14Z",
+        "updated_at": "2026-12-14T13:00:12Z",
         "pushed_at": "2021-12-13T18:24:17Z",
         "git_url": "git://github.com/CoatiSoftware/Sourcetrail.git",
         "ssh_url": "git@github.com:CoatiSoftware/Sourcetrail.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/CoatiSoftware/Sourcetrail",
         "homepage": "https://www.sourcetrail.com/",
         "size": 296908,
-        "stargazers_count": 16410,
-        "watchers_count": 16410,
+        "stargazers_count": 16446,
+        "watchers_count": 16446,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1649,
+        "forks_count": 1686,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,16 +109,9 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 1649,
+        "forks": 1686,
         "open_issues": 355,
-        "watchers": 16410,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 16446,
+        "default_branch": "master"
     }
 }

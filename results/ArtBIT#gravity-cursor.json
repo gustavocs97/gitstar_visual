@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ArtBIT/gravity-cursor/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ArtBIT/gravity-cursor/deployments",
         "created_at": "2017-04-29T18:24:33Z",
-        "updated_at": "2025-05-10T02:58:32Z",
+        "updated_at": "2026-04-15T04:41:42Z",
         "pushed_at": "2017-09-14T19:01:39Z",
         "git_url": "git://github.com/ArtBIT/gravity-cursor.git",
         "ssh_url": "git@github.com:ArtBIT/gravity-cursor.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/ArtBIT/gravity-cursor",
         "homepage": "",
         "size": 353,
-        "stargazers_count": 16,
-        "watchers_count": 16,
+        "stargazers_count": 17,
+        "watchers_count": 17,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
@@ -115,14 +115,7 @@
         "visibility": "public",
         "forks": 0,
         "open_issues": 0,
-        "watchers": 16,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 17,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Klingefjord/chatgpt-telegram/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Klingefjord/chatgpt-telegram/deployments",
         "created_at": "2022-12-04T20:51:22Z",
-        "updated_at": "2025-08-09T00:52:32Z",
+        "updated_at": "2026-11-21T06:36:04Z",
         "pushed_at": "2023-05-29T12:45:40Z",
         "git_url": "git://github.com/Klingefjord/chatgpt-telegram.git",
         "ssh_url": "git@github.com:Klingefjord/chatgpt-telegram.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/Klingefjord/chatgpt-telegram",
         "homepage": null,
         "size": 59,
-        "stargazers_count": 159,
-        "watchers_count": 159,
+        "stargazers_count": 158,
+        "watchers_count": 158,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 13,
         "open_issues": 2,
-        "watchers": 159,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 158,
+        "default_branch": "main"
     }
 }

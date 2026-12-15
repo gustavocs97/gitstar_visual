@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Ulterius/server/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Ulterius/server/deployments",
         "created_at": "2015-12-02T05:49:22Z",
-        "updated_at": "2026-01-14T03:13:16Z",
+        "updated_at": "2026-12-11T17:49:24Z",
         "pushed_at": "2017-11-06T16:58:11Z",
         "git_url": "git://github.com/Ulterius/server.git",
         "ssh_url": "git@github.com:Ulterius/server.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/Ulterius/server",
         "homepage": "https://ulterius.io/",
         "size": 3659,
-        "stargazers_count": 593,
-        "watchers_count": 593,
+        "stargazers_count": 590,
+        "watchers_count": 590,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -111,14 +111,7 @@
         "visibility": "public",
         "forks": 75,
         "open_issues": 29,
-        "watchers": 593,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 590,
+        "default_branch": "master"
     }
 }

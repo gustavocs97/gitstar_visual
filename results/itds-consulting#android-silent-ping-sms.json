@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/itds-consulting/android-silent-ping-sms/releases{/id}",
         "deployments_url": "https://api.github.com/repos/itds-consulting/android-silent-ping-sms/deployments",
         "created_at": "2016-03-31T09:23:50Z",
-        "updated_at": "2026-01-13T11:17:56Z",
+        "updated_at": "2026-12-08T12:16:47Z",
         "pushed_at": "2020-03-07T09:55:33Z",
         "git_url": "git://github.com/itds-consulting/android-silent-ping-sms.git",
         "ssh_url": "git@github.com:itds-consulting/android-silent-ping-sms.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/itds-consulting/android-silent-ping-sms",
         "homepage": "",
         "size": 202,
-        "stargazers_count": 302,
-        "watchers_count": 302,
+        "stargazers_count": 304,
+        "watchers_count": 304,
         "language": "Java",
         "has_issues": false,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 125,
+        "forks_count": 135,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -107,16 +107,9 @@
             "sms"
         ],
         "visibility": "public",
-        "forks": 125,
+        "forks": 135,
         "open_issues": 0,
-        "watchers": 302,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 304,
+        "default_branch": "master"
     }
 }

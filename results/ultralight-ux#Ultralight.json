@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ultralight-ux/Ultralight/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ultralight-ux/Ultralight/deployments",
         "created_at": "2018-08-08T05:00:13Z",
-        "updated_at": "2026-03-02T05:21:53Z",
+        "updated_at": "2026-12-12T23:59:12Z",
         "pushed_at": "2024-04-22T20:46:31Z",
         "git_url": "git://github.com/ultralight-ux/Ultralight.git",
         "ssh_url": "git@github.com:ultralight-ux/Ultralight.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/ultralight-ux/Ultralight",
         "homepage": "https://ultralig.ht",
         "size": 4354,
-        "stargazers_count": 4936,
-        "watchers_count": 4936,
+        "stargazers_count": 5042,
+        "watchers_count": 5042,
         "language": "CMake",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 275,
+        "open_issues_count": 281,
         "license": null,
         "allow_forking": true,
         "is_template": false,
@@ -115,15 +115,8 @@
         ],
         "visibility": "public",
         "forks": 205,
-        "open_issues": 275,
-        "watchers": 4936,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "open_issues": 281,
+        "watchers": 5042,
+        "default_branch": "master"
     }
 }

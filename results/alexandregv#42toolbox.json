@@ -68,20 +68,20 @@
         "releases_url": "https://api.github.com/repos/alexandregv/42toolbox/releases{/id}",
         "deployments_url": "https://api.github.com/repos/alexandregv/42toolbox/deployments",
         "created_at": "2019-11-21T18:32:05Z",
-        "updated_at": "2026-02-09T07:03:10Z",
-        "pushed_at": "2024-05-10T21:28:12Z",
+        "updated_at": "2026-11-02T16:47:30Z",
+        "pushed_at": "2026-12-09T03:04:50Z",
         "git_url": "git://github.com/alexandregv/42toolbox.git",
         "ssh_url": "git@github.com:alexandregv/42toolbox.git",
         "clone_url": "https://github.com/alexandregv/42toolbox.git",
         "svn_url": "https://github.com/alexandregv/42toolbox",
         "homepage": "",
-        "size": 44,
-        "stargazers_count": 294,
-        "watchers_count": 294,
+        "size": 46,
+        "stargazers_count": 295,
+        "watchers_count": 295,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 26,
         "open_issues": 2,
-        "watchers": 294,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 295,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/agoda-com/android-farm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/agoda-com/android-farm/deployments",
         "created_at": "2018-02-12T06:31:57Z",
-        "updated_at": "2025-10-27T18:01:31Z",
+        "updated_at": "2026-11-25T02:18:49Z",
         "pushed_at": "2020-05-03T11:21:50Z",
         "git_url": "git://github.com/agoda-com/android-farm.git",
         "ssh_url": "git@github.com:agoda-com/android-farm.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/agoda-com/android-farm",
         "homepage": "https://medium.com/@Malinskiy/android-ci-with-kubernetes-684713a83eec",
         "size": 33,
-        "stargazers_count": 173,
-        "watchers_count": 173,
+        "stargazers_count": 180,
+        "watchers_count": 180,
         "language": "Smarty",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 21,
+        "forks_count": 20,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,16 +112,9 @@
             "openstf"
         ],
         "visibility": "public",
-        "forks": 21,
+        "forks": 20,
         "open_issues": 2,
-        "watchers": 173,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 180,
+        "default_branch": "master"
     }
 }

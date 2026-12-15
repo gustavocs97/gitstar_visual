@@ -68,20 +68,20 @@
         "releases_url": "https://api.github.com/repos/abb128/owoTrackVRSyncMobile/releases{/id}",
         "deployments_url": "https://api.github.com/repos/abb128/owoTrackVRSyncMobile/deployments",
         "created_at": "2020-11-28T03:43:42Z",
-        "updated_at": "2025-12-12T04:29:36Z",
-        "pushed_at": "2023-12-06T20:58:23Z",
+        "updated_at": "2026-11-12T18:00:17Z",
+        "pushed_at": "2026-10-11T23:53:20Z",
         "git_url": "git://github.com/abb128/owoTrackVRSyncMobile.git",
         "ssh_url": "git@github.com:abb128/owoTrackVRSyncMobile.git",
         "clone_url": "https://github.com/abb128/owoTrackVRSyncMobile.git",
         "svn_url": "https://github.com/abb128/owoTrackVRSyncMobile",
         "homepage": null,
-        "size": 419,
-        "stargazers_count": 92,
-        "watchers_count": 92,
+        "size": 460,
+        "stargazers_count": 93,
+        "watchers_count": 93,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 9,
         "open_issues": 1,
-        "watchers": 92,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 93,
+        "default_branch": "main"
     }
 }

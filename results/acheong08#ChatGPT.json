@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/acheong08/ChatGPT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/acheong08/ChatGPT/deployments",
         "created_at": "2022-12-03T14:35:24Z",
-        "updated_at": "2026-03-02T10:02:31Z",
+        "updated_at": "2026-12-15T01:37:32Z",
         "pushed_at": "2023-08-02T06:02:10Z",
         "git_url": "git://github.com/acheong08/ChatGPT.git",
         "ssh_url": "git@github.com:acheong08/ChatGPT.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/acheong08/ChatGPT",
         "homepage": "",
         "size": 1935,
-        "stargazers_count": 27975,
-        "watchers_count": 27975,
+        "stargazers_count": 28045,
+        "watchers_count": 28045,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4420,
+        "forks_count": 4361,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,16 +112,9 @@
             "revchatgpt"
         ],
         "visibility": "public",
-        "forks": 4420,
+        "forks": 4361,
         "open_issues": 11,
-        "watchers": 27975,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 28045,
+        "default_branch": "main"
     }
 }

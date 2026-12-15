@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/unstabl3/recce/releases{/id}",
         "deployments_url": "https://api.github.com/repos/unstabl3/recce/deployments",
         "created_at": "2019-08-09T08:16:17Z",
-        "updated_at": "2025-01-03T14:41:36Z",
+        "updated_at": "2026-11-19T14:21:27Z",
         "pushed_at": "2021-03-07T07:03:54Z",
         "git_url": "git://github.com/unstabl3/recce.git",
         "ssh_url": "git@github.com:unstabl3/recce.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/unstabl3/recce",
         "homepage": "",
         "size": 43,
-        "stargazers_count": 39,
-        "watchers_count": 39,
+        "stargazers_count": 38,
+        "watchers_count": 38,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
@@ -113,14 +113,7 @@
         "visibility": "public",
         "forks": 9,
         "open_issues": 1,
-        "watchers": 39,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 38,
+        "default_branch": "master"
     }
 }

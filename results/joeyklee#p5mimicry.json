@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/joeyklee/p5mimicry/releases{/id}",
         "deployments_url": "https://api.github.com/repos/joeyklee/p5mimicry/deployments",
         "created_at": "2019-08-05T13:44:21Z",
-        "updated_at": "2025-02-20T10:17:53Z",
+        "updated_at": "2026-07-13T00:57:01Z",
         "pushed_at": "2022-12-30T18:22:13Z",
         "git_url": "git://github.com/joeyklee/p5mimicry.git",
         "ssh_url": "git@github.com:joeyklee/p5mimicry.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/joeyklee/p5mimicry",
         "homepage": "https://joeyklee.github.io/p5mimicry",
         "size": 4917,
-        "stargazers_count": 30,
-        "watchers_count": 30,
+        "stargazers_count": 29,
+        "watchers_count": 29,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 1,
         "open_issues": 21,
-        "watchers": 30,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 29,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/clauderic/react-sortable-hoc/releases{/id}",
         "deployments_url": "https://api.github.com/repos/clauderic/react-sortable-hoc/deployments",
         "created_at": "2016-06-08T03:11:35Z",
-        "updated_at": "2026-03-01T09:28:31Z",
+        "updated_at": "2026-12-14T13:24:10Z",
         "pushed_at": "2023-09-13T09:49:18Z",
         "git_url": "git://github.com/clauderic/react-sortable-hoc.git",
         "ssh_url": "git@github.com:clauderic/react-sortable-hoc.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/clauderic/react-sortable-hoc",
         "homepage": "https://clauderic.github.io/react-sortable-hoc/",
         "size": 22350,
-        "stargazers_count": 10900,
-        "watchers_count": 10900,
+        "stargazers_count": 10873,
+        "watchers_count": 10873,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 970,
+        "forks_count": 953,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 291,
+        "open_issues_count": 289,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -114,16 +114,9 @@
             "sorting"
         ],
         "visibility": "public",
-        "forks": 970,
-        "open_issues": 291,
-        "watchers": 10900,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 953,
+        "open_issues": 289,
+        "watchers": 10873,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mattnotmax/cyberchef-recipes/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mattnotmax/cyberchef-recipes/deployments",
         "created_at": "2019-01-04T02:38:27Z",
-        "updated_at": "2026-03-01T12:31:06Z",
+        "updated_at": "2026-12-10T22:20:29Z",
         "pushed_at": "2024-06-14T09:36:52Z",
         "git_url": "git://github.com/mattnotmax/cyberchef-recipes.git",
         "ssh_url": "git@github.com:mattnotmax/cyberchef-recipes.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/mattnotmax/cyberchef-recipes",
         "homepage": "",
         "size": 27188,
-        "stargazers_count": 2187,
-        "watchers_count": 2187,
+        "stargazers_count": 2234,
+        "watchers_count": 2234,
         "language": null,
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 275,
+        "forks_count": 277,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,16 +106,9 @@
             "regular-expression"
         ],
         "visibility": "public",
-        "forks": 275,
+        "forks": 277,
         "open_issues": 2,
-        "watchers": 2187,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2234,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/declare-lab/tango/releases{/id}",
         "deployments_url": "https://api.github.com/repos/declare-lab/tango/deployments",
         "created_at": "2023-04-10T06:10:19Z",
-        "updated_at": "2026-02-28T08:13:19Z",
+        "updated_at": "2026-11-21T20:55:37Z",
         "pushed_at": "2025-07-29T02:13:29Z",
         "git_url": "git://github.com/declare-lab/tango.git",
         "ssh_url": "git@github.com:declare-lab/tango.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/declare-lab/tango",
         "homepage": "https://tango2-web.github.io/",
         "size": 20247,
-        "stargazers_count": 1232,
-        "watchers_count": 1232,
+        "stargazers_count": 1243,
+        "watchers_count": 1243,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 108,
+        "forks_count": 103,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 26,
+        "open_issues_count": 28,
         "license": {
             "key": "other",
             "name": "Other",
@@ -111,16 +111,9 @@
             "text-to-audio"
         ],
         "visibility": "public",
-        "forks": 108,
-        "open_issues": 26,
-        "watchers": 1232,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 103,
+        "open_issues": 28,
+        "watchers": 1243,
+        "default_branch": "master"
     }
 }

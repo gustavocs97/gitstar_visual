@@ -81,11 +81,11 @@
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 5,
+        "forks_count": 4,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -98,16 +98,9 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 5,
+        "forks": 4,
         "open_issues": 1,
         "watchers": 44,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

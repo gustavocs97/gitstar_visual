@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/openai/chatgpt-retrieval-plugin/releases{/id}",
         "deployments_url": "https://api.github.com/repos/openai/chatgpt-retrieval-plugin/deployments",
         "created_at": "2023-03-23T06:06:22Z",
-        "updated_at": "2026-03-02T10:20:33Z",
+        "updated_at": "2026-12-14T22:13:30Z",
         "pushed_at": "2024-07-04T22:00:16Z",
         "git_url": "git://github.com/openai/chatgpt-retrieval-plugin.git",
         "ssh_url": "org-14957082@github.com:openai/chatgpt-retrieval-plugin.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/openai/chatgpt-retrieval-plugin",
         "homepage": "",
         "size": 1595,
-        "stargazers_count": 21223,
-        "watchers_count": 21223,
+        "stargazers_count": 21289,
+        "watchers_count": 21289,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3658,
+        "forks_count": 3567,
         "mirror_url": null,
-        "archived": false,
+        "archived": true,
         "disabled": false,
-        "open_issues_count": 266,
+        "open_issues_count": 276,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,16 +107,9 @@
             "chatgpt-plugins"
         ],
         "visibility": "public",
-        "forks": 3658,
-        "open_issues": 266,
-        "watchers": 21223,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 3567,
+        "open_issues": 276,
+        "watchers": 21289,
+        "default_branch": "main"
     }
 }

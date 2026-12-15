@@ -1,1 +1,8 @@
-TOKEN = 'ghp_oj.....................'
+# Copia este ficheiro para .env e preenche.
+
+# Utilizador do GitHub (usado quando não há TOKEN: só repos públicos, 60 pedidos/hora)
+GITHUB_USER=gustavocs97
+
+# Opcional: com token inclui repos privados e o limite sobe para 5000 pedidos/hora.
+# Classic token com scopes public_repo + read:user. Deixa vazio para usar sem login.
+TOKEN=

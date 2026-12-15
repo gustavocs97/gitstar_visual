@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/evgenkarlson/COMPLETED_PISCINE_C/releases{/id}",
         "deployments_url": "https://api.github.com/repos/evgenkarlson/COMPLETED_PISCINE_C/deployments",
         "created_at": "2020-02-02T16:28:47Z",
-        "updated_at": "2026-03-02T14:46:19Z",
+        "updated_at": "2026-12-03T23:51:22Z",
         "pushed_at": "2022-05-19T11:39:51Z",
         "git_url": "git://github.com/evgenkarlson/COMPLETED_PISCINE_C.git",
         "ssh_url": "git@github.com:evgenkarlson/COMPLETED_PISCINE_C.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/evgenkarlson/COMPLETED_PISCINE_C",
         "homepage": "",
         "size": 51647,
-        "stargazers_count": 360,
-        "watchers_count": 360,
+        "stargazers_count": 356,
+        "watchers_count": 356,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -127,14 +127,7 @@
         "visibility": "public",
         "forks": 71,
         "open_issues": 0,
-        "watchers": 360,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 356,
+        "default_branch": "master"
     }
 }

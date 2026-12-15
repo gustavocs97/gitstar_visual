@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hujiulong/vue-3d-model/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hujiulong/vue-3d-model/deployments",
         "created_at": "2017-04-22T07:52:26Z",
-        "updated_at": "2026-02-23T06:58:07Z",
+        "updated_at": "2026-12-11T17:51:44Z",
         "pushed_at": "2023-05-30T21:55:20Z",
         "git_url": "git://github.com/hujiulong/vue-3d-model.git",
         "ssh_url": "git@github.com:hujiulong/vue-3d-model.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/hujiulong/vue-3d-model",
         "homepage": "https://vue-3d-model.netlify.app",
         "size": 26943,
-        "stargazers_count": 2519,
-        "watchers_count": 2519,
+        "stargazers_count": 2523,
+        "watchers_count": 2523,
         "language": "Vue",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 480,
+        "forks_count": 472,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,16 +110,9 @@
             "webgl"
         ],
         "visibility": "public",
-        "forks": 480,
+        "forks": 472,
         "open_issues": 118,
-        "watchers": 2519,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2523,
+        "default_branch": "master"
     }
 }

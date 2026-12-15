@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/gemartin99/Push-Swap-Tester/releases{/id}",
         "deployments_url": "https://api.github.com/repos/gemartin99/Push-Swap-Tester/deployments",
         "created_at": "2022-10-06T01:29:20Z",
-        "updated_at": "2026-02-25T12:44:36Z",
+        "updated_at": "2026-12-14T15:07:46Z",
         "pushed_at": "2024-12-09T02:37:46Z",
         "git_url": "git://github.com/gemartin99/Push-Swap-Tester.git",
         "ssh_url": "git@github.com:gemartin99/Push-Swap-Tester.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/gemartin99/Push-Swap-Tester",
         "homepage": "",
         "size": 235,
-        "stargazers_count": 119,
-        "watchers_count": 119,
+        "stargazers_count": 124,
+        "watchers_count": 124,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 9,
+        "forks_count": 10,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,16 +110,9 @@
             "tester"
         ],
         "visibility": "public",
-        "forks": 9,
+        "forks": 10,
         "open_issues": 0,
-        "watchers": 119,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 124,
+        "default_branch": "master"
     }
 }

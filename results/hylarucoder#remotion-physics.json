@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hylarucoder/remotion-physics/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hylarucoder/remotion-physics/deployments",
         "created_at": "2024-12-06T09:44:11Z",
-        "updated_at": "2026-01-21T03:21:47Z",
+        "updated_at": "2026-11-06T05:53:39Z",
         "pushed_at": "2024-12-09T18:22:01Z",
         "git_url": "git://github.com/hylarucoder/remotion-physics.git",
         "ssh_url": "git@github.com:hylarucoder/remotion-physics.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/hylarucoder/remotion-physics",
         "homepage": null,
         "size": 62,
-        "stargazers_count": 16,
-        "watchers_count": 16,
+        "stargazers_count": 17,
+        "watchers_count": 17,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 1,
         "open_issues": 0,
-        "watchers": 16,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 17,
+        "default_branch": "main"
     }
 }

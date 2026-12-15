@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/AliaksandrSiarohin/first-order-model/releases{/id}",
         "deployments_url": "https://api.github.com/repos/AliaksandrSiarohin/first-order-model/deployments",
         "created_at": "2019-12-11T03:55:25Z",
-        "updated_at": "2026-03-03T02:21:33Z",
+        "updated_at": "2026-12-15T02:03:57Z",
         "pushed_at": "2024-11-14T03:16:41Z",
         "git_url": "git://github.com/AliaksandrSiarohin/first-order-model.git",
         "ssh_url": "git@github.com:AliaksandrSiarohin/first-order-model.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/AliaksandrSiarohin/first-order-model",
         "homepage": "https://aliaksandrsiarohin.github.io/first-order-model-website/",
         "size": 73923,
-        "stargazers_count": 15005,
-        "watchers_count": 15005,
+        "stargazers_count": 14983,
+        "watchers_count": 14983,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3278,
+        "forks_count": 3228,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 317,
+        "open_issues_count": 319,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "motion-retargeting"
         ],
         "visibility": "public",
-        "forks": 3278,
-        "open_issues": 317,
-        "watchers": 15005,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 3228,
+        "open_issues": 319,
+        "watchers": 14983,
+        "default_branch": "master"
     }
 }

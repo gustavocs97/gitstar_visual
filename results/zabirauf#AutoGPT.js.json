@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zabirauf/AutoGPT.js/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zabirauf/AutoGPT.js/deployments",
         "created_at": "2023-04-04T03:39:58Z",
-        "updated_at": "2026-02-22T10:46:57Z",
+        "updated_at": "2026-12-09T08:12:48Z",
         "pushed_at": "2024-08-16T23:00:25Z",
         "git_url": "git://github.com/zabirauf/AutoGPT.js.git",
         "ssh_url": "git@github.com:zabirauf/AutoGPT.js.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/zabirauf/AutoGPT.js",
         "homepage": "https://autogptjs.com",
         "size": 1312,
-        "stargazers_count": 1028,
-        "watchers_count": 1028,
+        "stargazers_count": 1020,
+        "watchers_count": 1020,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 174,
+        "forks_count": 172,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,16 +110,9 @@
             "llm"
         ],
         "visibility": "public",
-        "forks": 174,
+        "forks": 172,
         "open_issues": 7,
-        "watchers": 1028,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1020,
+        "default_branch": "main"
     }
 }

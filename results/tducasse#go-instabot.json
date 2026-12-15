@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tducasse/go-instabot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tducasse/go-instabot/deployments",
         "created_at": "2017-07-31T19:18:28Z",
-        "updated_at": "2026-02-20T20:09:53Z",
+        "updated_at": "2026-11-19T19:19:40Z",
         "pushed_at": "2023-04-10T20:18:12Z",
         "git_url": "git://github.com/tducasse/go-instabot.git",
         "ssh_url": "git@github.com:tducasse/go-instabot.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/tducasse/go-instabot",
         "homepage": "",
         "size": 747,
-        "stargazers_count": 573,
-        "watchers_count": 573,
+        "stargazers_count": 570,
+        "watchers_count": 570,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 163,
+        "forks_count": 158,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -113,16 +113,9 @@
             "like"
         ],
         "visibility": "public",
-        "forks": 163,
+        "forks": 158,
         "open_issues": 0,
-        "watchers": 573,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 570,
+        "default_branch": "master"
     }
 }

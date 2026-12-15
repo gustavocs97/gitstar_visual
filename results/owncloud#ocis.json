@@ -28,7 +28,7 @@
             "site_admin": false
         },
         "html_url": "https://github.com/owncloud/ocis",
-        "description": ":atom_symbol: ownCloud Infinite Scale Stack",
+        "description": ":atom_symbol: ownCloud Infinite Scale",
         "fork": false,
         "url": "https://api.github.com/repos/owncloud/ocis",
         "forks_url": "https://api.github.com/repos/owncloud/ocis/forks",
@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/owncloud/ocis/releases{/id}",
         "deployments_url": "https://api.github.com/repos/owncloud/ocis/deployments",
         "created_at": "2019-08-15T09:15:18Z",
-        "updated_at": "2026-03-02T10:52:17Z",
-        "pushed_at": "2026-03-03T00:07:57Z",
+        "updated_at": "2026-12-14T04:47:10Z",
+        "pushed_at": "2026-12-14T18:37:29Z",
         "git_url": "git://github.com/owncloud/ocis.git",
         "ssh_url": "git@github.com:owncloud/ocis.git",
         "clone_url": "https://github.com/owncloud/ocis.git",
         "svn_url": "https://github.com/owncloud/ocis",
-        "homepage": "https://doc.owncloud.com/ocis/next/",
-        "size": 796759,
-        "stargazers_count": 1890,
-        "watchers_count": 1890,
+        "homepage": "https://doc.owncloud.com/ocis/",
+        "size": 860976,
+        "stargazers_count": 2218,
+        "watchers_count": 2218,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 235,
+        "forks_count": 296,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 569,
+        "open_issues_count": 636,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -103,20 +103,20 @@
         "has_pull_requests": true,
         "pull_request_creation_policy": "all",
         "topics": [
+            "file-sharing",
+            "file-sync",
+            "go",
+            "infinite-scale",
             "ocis",
-            "reva"
+            "owncloud",
+            "reva",
+            "self-hosted",
+            "server"
         ],
         "visibility": "public",
-        "forks": 235,
-        "open_issues": 569,
-        "watchers": 1890,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 296,
+        "open_issues": 636,
+        "watchers": 2218,
+        "default_branch": "master"
     }
 }

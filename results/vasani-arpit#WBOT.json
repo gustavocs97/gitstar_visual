@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vasani-arpit/WBOT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vasani-arpit/WBOT/deployments",
         "created_at": "2019-01-04T09:52:27Z",
-        "updated_at": "2026-02-08T18:03:23Z",
+        "updated_at": "2026-12-14T16:33:09Z",
         "pushed_at": "2025-09-23T13:20:28Z",
         "git_url": "git://github.com/vasani-arpit/WBOT.git",
         "ssh_url": "git@github.com:vasani-arpit/WBOT.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/vasani-arpit/WBOT",
         "homepage": "",
         "size": 5727,
-        "stargazers_count": 1016,
-        "watchers_count": 1016,
+        "stargazers_count": 1006,
+        "watchers_count": 1006,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 316,
+        "forks_count": 305,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,16 +119,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 316,
+        "forks": 305,
         "open_issues": 16,
-        "watchers": 1016,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1006,
+        "default_branch": "master"
     }
 }

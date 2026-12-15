@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/myreader-io/myGPTReader/releases{/id}",
         "deployments_url": "https://api.github.com/repos/myreader-io/myGPTReader/deployments",
         "created_at": "2023-03-08T14:06:45Z",
-        "updated_at": "2026-02-28T14:31:47Z",
+        "updated_at": "2026-12-13T06:24:06Z",
         "pushed_at": "2026-02-05T10:40:28Z",
         "git_url": "git://github.com/myreader-io/myGPTReader.git",
         "ssh_url": "git@github.com:myreader-io/myGPTReader.git",
@@ -76,18 +76,18 @@
         "svn_url": "https://github.com/myreader-io/myGPTReader",
         "homepage": "https://www.i365.tech/",
         "size": 10209,
-        "stargazers_count": 4433,
-        "watchers_count": 4433,
+        "stargazers_count": 4390,
+        "watchers_count": 4390,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 444,
+        "forks_count": 426,
         "mirror_url": null,
-        "archived": false,
+        "archived": true,
         "disabled": false,
         "open_issues_count": 15,
         "license": {
@@ -117,16 +117,9 @@
             "slack-bot"
         ],
         "visibility": "public",
-        "forks": 444,
+        "forks": 426,
         "open_issues": 15,
-        "watchers": 4433,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 4390,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/DenizShabani/TelegramMassDMBot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/DenizShabani/TelegramMassDMBot/deployments",
         "created_at": "2022-02-20T12:36:57Z",
-        "updated_at": "2026-02-15T19:01:03Z",
+        "updated_at": "2026-09-26T13:20:12Z",
         "pushed_at": "2022-08-27T13:23:32Z",
         "git_url": "git://github.com/DenizShabani/TelegramMassDMBot.git",
         "ssh_url": "git@github.com:DenizShabani/TelegramMassDMBot.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/DenizShabani/TelegramMassDMBot",
         "homepage": "https://t.me/GitHubScriptsHelp",
         "size": 10,
-        "stargazers_count": 73,
-        "watchers_count": 73,
+        "stargazers_count": 72,
+        "watchers_count": 72,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 17,
+        "forks_count": 15,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,16 +114,9 @@
             "telegram-userbot"
         ],
         "visibility": "public",
-        "forks": 17,
+        "forks": 15,
         "open_issues": 3,
-        "watchers": 73,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 72,
+        "default_branch": "master"
     }
 }

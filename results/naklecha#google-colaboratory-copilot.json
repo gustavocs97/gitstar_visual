@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/naklecha/google-colaboratory-copilot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/naklecha/google-colaboratory-copilot/deployments",
         "created_at": "2023-02-16T22:43:41Z",
-        "updated_at": "2026-02-19T10:10:07Z",
+        "updated_at": "2026-06-21T01:56:58Z",
         "pushed_at": "2023-02-17T15:25:10Z",
         "git_url": "git://github.com/naklecha/google-colaboratory-copilot.git",
         "ssh_url": "git@github.com:naklecha/google-colaboratory-copilot.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/naklecha/google-colaboratory-copilot",
         "homepage": "",
         "size": 331,
-        "stargazers_count": 140,
-        "watchers_count": 140,
+        "stargazers_count": 141,
+        "watchers_count": 141,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 46,
+        "forks_count": 45,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,16 +108,9 @@
             "googlecolaboratory"
         ],
         "visibility": "public",
-        "forks": 46,
+        "forks": 45,
         "open_issues": 2,
-        "watchers": 140,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 141,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Schwartzblat/WhatsApp-Web-Plus/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Schwartzblat/WhatsApp-Web-Plus/deployments",
         "created_at": "2024-01-21T18:22:06Z",
-        "updated_at": "2026-02-17T08:49:54Z",
+        "updated_at": "2026-11-17T10:06:30Z",
         "pushed_at": "2025-11-18T21:45:42Z",
         "git_url": "git://github.com/Schwartzblat/WhatsApp-Web-Plus.git",
         "ssh_url": "git@github.com:Schwartzblat/WhatsApp-Web-Plus.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Schwartzblat/WhatsApp-Web-Plus",
         "homepage": "",
         "size": 337,
-        "stargazers_count": 140,
-        "watchers_count": 140,
+        "stargazers_count": 148,
+        "watchers_count": 148,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 30,
+        "forks_count": 31,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "whatsapp-web"
         ],
         "visibility": "public",
-        "forks": 30,
+        "forks": 31,
         "open_issues": 10,
-        "watchers": 140,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 148,
+        "default_branch": "main"
     }
 }

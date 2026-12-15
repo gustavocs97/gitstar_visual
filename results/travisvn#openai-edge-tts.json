@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/travisvn/openai-edge-tts/releases{/id}",
         "deployments_url": "https://api.github.com/repos/travisvn/openai-edge-tts/deployments",
         "created_at": "2024-10-09T23:31:11Z",
-        "updated_at": "2026-03-02T06:32:43Z",
+        "updated_at": "2026-12-11T18:07:23Z",
         "pushed_at": "2025-07-01T23:56:27Z",
         "git_url": "git://github.com/travisvn/openai-edge-tts.git",
         "ssh_url": "git@github.com:travisvn/openai-edge-tts.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/travisvn/openai-edge-tts",
         "homepage": "https://tts.travisvn.com",
         "size": 56,
-        "stargazers_count": 1638,
-        "watchers_count": 1638,
+        "stargazers_count": 2195,
+        "watchers_count": 2195,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 246,
+        "forks_count": 345,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 7,
+        "open_issues_count": 16,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -124,16 +124,9 @@
             "tts"
         ],
         "visibility": "public",
-        "forks": 246,
-        "open_issues": 7,
-        "watchers": 1638,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 345,
+        "open_issues": 16,
+        "watchers": 2195,
+        "default_branch": "main"
     }
 }

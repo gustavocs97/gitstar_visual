@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/obfuscar/obfuscar/releases{/id}",
         "deployments_url": "https://api.github.com/repos/obfuscar/obfuscar/deployments",
         "created_at": "2015-04-04T07:46:17Z",
-        "updated_at": "2026-03-03T02:50:31Z",
-        "pushed_at": "2026-02-22T21:33:31Z",
+        "updated_at": "2026-12-10T11:05:17Z",
+        "pushed_at": "2026-12-11T18:25:18Z",
         "git_url": "git://github.com/obfuscar/obfuscar.git",
         "ssh_url": "git@github.com:obfuscar/obfuscar.git",
         "clone_url": "https://github.com/obfuscar/obfuscar.git",
         "svn_url": "https://github.com/obfuscar/obfuscar",
         "homepage": "https://www.obfuscar.com",
-        "size": 25488,
-        "stargazers_count": 3016,
-        "watchers_count": 3016,
+        "size": 25797,
+        "stargazers_count": 3245,
+        "watchers_count": 3245,
         "language": "C#",
         "has_issues": true,
         "has_projects": false,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 449,
+        "forks_count": 477,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 25,
+        "open_issues_count": 14,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,16 +111,9 @@
             "obfuscator"
         ],
         "visibility": "public",
-        "forks": 449,
-        "open_issues": 25,
-        "watchers": 3016,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 477,
+        "open_issues": 14,
+        "watchers": 3245,
+        "default_branch": "master"
     }
 }

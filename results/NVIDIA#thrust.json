@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NVIDIA/thrust/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NVIDIA/thrust/deployments",
         "created_at": "2012-03-06T01:01:29Z",
-        "updated_at": "2026-02-27T16:46:21Z",
+        "updated_at": "2026-12-13T12:50:04Z",
         "pushed_at": "2024-02-08T15:54:40Z",
         "git_url": "git://github.com/NVIDIA/thrust.git",
         "ssh_url": "git@github.com:NVIDIA/thrust.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/NVIDIA/thrust",
         "homepage": "",
         "size": 17809,
-        "stargazers_count": 4997,
-        "watchers_count": 4997,
+        "stargazers_count": 4991,
+        "watchers_count": 4991,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 760,
+        "forks_count": 759,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -122,16 +122,9 @@
             "thrust"
         ],
         "visibility": "public",
-        "forks": 760,
+        "forks": 759,
         "open_issues": 8,
-        "watchers": 4997,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 4991,
+        "default_branch": "main"
     }
 }

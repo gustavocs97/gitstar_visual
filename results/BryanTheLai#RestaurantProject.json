@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/BryanTheLai/RestaurantProject/releases{/id}",
         "deployments_url": "https://api.github.com/repos/BryanTheLai/RestaurantProject/deployments",
         "created_at": "2023-07-16T04:04:28Z",
-        "updated_at": "2026-03-02T13:31:01Z",
+        "updated_at": "2026-12-13T01:43:11Z",
         "pushed_at": "2024-09-08T11:03:41Z",
         "git_url": "git://github.com/BryanTheLai/RestaurantProject.git",
         "ssh_url": "git@github.com:BryanTheLai/RestaurantProject.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/BryanTheLai/RestaurantProject",
         "homepage": "",
         "size": 53813,
-        "stargazers_count": 210,
-        "watchers_count": 210,
+        "stargazers_count": 260,
+        "watchers_count": 260,
         "language": "PHP",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 74,
+        "forks_count": 98,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -119,16 +119,9 @@
             "xampp"
         ],
         "visibility": "public",
-        "forks": 74,
+        "forks": 98,
         "open_issues": 8,
-        "watchers": 210,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 260,
+        "default_branch": "main"
     }
 }

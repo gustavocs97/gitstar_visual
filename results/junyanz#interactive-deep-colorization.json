@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/junyanz/interactive-deep-colorization/releases{/id}",
         "deployments_url": "https://api.github.com/repos/junyanz/interactive-deep-colorization/deployments",
         "created_at": "2017-05-08T07:27:47Z",
-        "updated_at": "2026-03-02T19:04:05Z",
+        "updated_at": "2026-12-10T13:10:30Z",
         "pushed_at": "2022-07-29T10:15:32Z",
         "git_url": "git://github.com/junyanz/interactive-deep-colorization.git",
         "ssh_url": "git@github.com:junyanz/interactive-deep-colorization.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/junyanz/interactive-deep-colorization",
         "homepage": "https://richzhang.github.io/ideepcolor/",
         "size": 12125,
-        "stargazers_count": 2699,
-        "watchers_count": 2699,
+        "stargazers_count": 2693,
+        "watchers_count": 2693,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 451,
+        "forks_count": 444,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,16 +112,9 @@
             "interactive"
         ],
         "visibility": "public",
-        "forks": 451,
+        "forks": 444,
         "open_issues": 32,
-        "watchers": 2699,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2693,
+        "default_branch": "master"
     }
 }

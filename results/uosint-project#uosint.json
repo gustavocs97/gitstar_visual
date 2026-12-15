@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/uosint-project/uosint/releases{/id}",
         "deployments_url": "https://api.github.com/repos/uosint-project/uosint/deployments",
         "created_at": "2022-09-04T08:06:20Z",
-        "updated_at": "2026-02-21T11:26:42Z",
+        "updated_at": "2026-11-10T01:58:46Z",
         "pushed_at": "2023-12-10T14:47:25Z",
         "git_url": "git://github.com/uosint-project/uosint.git",
         "ssh_url": "git@github.com:uosint-project/uosint.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/uosint-project/uosint",
         "homepage": "",
         "size": 2972,
-        "stargazers_count": 189,
-        "watchers_count": 189,
+        "stargazers_count": 195,
+        "watchers_count": 195,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 23,
+        "forks_count": 22,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,16 +114,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 23,
+        "forks": 22,
         "open_issues": 7,
-        "watchers": 189,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 195,
+        "default_branch": "main"
     }
 }

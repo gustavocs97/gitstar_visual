@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fikrado/fikrado.py/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fikrado/fikrado.py/deployments",
         "created_at": "2020-08-04T12:40:58Z",
-        "updated_at": "2026-03-01T06:13:36Z",
+        "updated_at": "2026-12-09T06:35:49Z",
         "pushed_at": "2024-02-21T05:30:06Z",
         "git_url": "git://github.com/fikrado/fikrado.py.git",
         "ssh_url": "git@github.com:fikrado/fikrado.py.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/fikrado/fikrado.py",
         "homepage": "https://t.me/fikrado_hacker",
         "size": 4239,
-        "stargazers_count": 994,
-        "watchers_count": 994,
+        "stargazers_count": 1055,
+        "watchers_count": 1055,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 125,
+        "forks_count": 126,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,16 +123,9 @@
             "yahye-abdirahman"
         ],
         "visibility": "public",
-        "forks": 125,
+        "forks": 126,
         "open_issues": 23,
-        "watchers": 994,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1055,
+        "default_branch": "master"
     }
 }

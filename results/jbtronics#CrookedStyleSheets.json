@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jbtronics/CrookedStyleSheets/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jbtronics/CrookedStyleSheets/deployments",
         "created_at": "2018-01-07T17:08:17Z",
-        "updated_at": "2026-02-23T14:26:34Z",
+        "updated_at": "2026-11-12T12:27:11Z",
         "pushed_at": "2022-07-12T21:47:12Z",
         "git_url": "git://github.com/jbtronics/CrookedStyleSheets.git",
         "ssh_url": "git@github.com:jbtronics/CrookedStyleSheets.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/jbtronics/CrookedStyleSheets",
         "homepage": null,
         "size": 161,
-        "stargazers_count": 3279,
-        "watchers_count": 3279,
+        "stargazers_count": 3264,
+        "watchers_count": 3264,
         "language": "CSS",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 134,
+        "forks_count": 132,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,16 +110,9 @@
             "web-tracking"
         ],
         "visibility": "public",
-        "forks": 134,
+        "forks": 132,
         "open_issues": 10,
-        "watchers": 3279,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 3264,
+        "default_branch": "master"
     }
 }

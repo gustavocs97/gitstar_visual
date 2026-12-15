@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Keyj33k/htkit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Keyj33k/htkit/deployments",
         "created_at": "2021-12-29T18:30:16Z",
-        "updated_at": "2026-03-02T15:51:16Z",
+        "updated_at": "2026-12-08T14:08:43Z",
         "pushed_at": "2023-01-17T04:34:43Z",
         "git_url": "git://github.com/Keyj33k/htkit.git",
         "ssh_url": "git@github.com:Keyj33k/htkit.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Keyj33k/htkit",
         "homepage": "",
         "size": 76983,
-        "stargazers_count": 79,
-        "watchers_count": 79,
+        "stargazers_count": 91,
+        "watchers_count": 91,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 10,
+        "forks_count": 15,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,16 +125,9 @@
             "tools"
         ],
         "visibility": "public",
-        "forks": 10,
+        "forks": 15,
         "open_issues": 0,
-        "watchers": 79,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 91,
+        "default_branch": "main"
     }
 }

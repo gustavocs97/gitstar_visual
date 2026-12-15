@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vvvv/vvvv-sdk/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vvvv/vvvv-sdk/deployments",
         "created_at": "2011-10-19T14:20:40Z",
-        "updated_at": "2026-01-12T17:07:41Z",
+        "updated_at": "2026-12-11T17:46:17Z",
         "pushed_at": "2021-02-18T18:54:00Z",
         "git_url": "git://github.com/vvvv/vvvv-sdk.git",
         "ssh_url": "git@github.com:vvvv/vvvv-sdk.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/vvvv/vvvv-sdk",
         "homepage": "http://vvvv.org",
         "size": 300988,
-        "stargazers_count": 242,
-        "watchers_count": 242,
+        "stargazers_count": 245,
+        "watchers_count": 245,
         "language": "C#",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 188,
+        "forks_count": 189,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,16 +103,9 @@
             "vvvv"
         ],
         "visibility": "public",
-        "forks": 188,
+        "forks": 189,
         "open_issues": 2,
-        "watchers": 242,
-        "default_branch": "develop",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 245,
+        "default_branch": "develop"
     }
 }

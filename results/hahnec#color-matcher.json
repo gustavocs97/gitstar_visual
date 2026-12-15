@@ -28,7 +28,7 @@
             "site_admin": false
         },
         "html_url": "https://github.com/hahnec/color-matcher",
-        "description": "automatic color-grading and augmentation",
+        "description": "automatic color-grading and image data augmentation",
         "fork": false,
         "url": "https://api.github.com/repos/hahnec/color-matcher",
         "forks_url": "https://api.github.com/repos/hahnec/color-matcher/forks",
@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hahnec/color-matcher/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hahnec/color-matcher/deployments",
         "created_at": "2020-02-29T22:10:45Z",
-        "updated_at": "2026-03-02T22:36:21Z",
+        "updated_at": "2026-12-09T20:02:23Z",
         "pushed_at": "2026-02-24T20:43:21Z",
         "git_url": "git://github.com/hahnec/color-matcher.git",
         "ssh_url": "git@github.com:hahnec/color-matcher.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/hahnec/color-matcher",
         "homepage": "https://hahnec.github.io/color-matcher/",
         "size": 124542,
-        "stargazers_count": 624,
-        "watchers_count": 624,
+        "stargazers_count": 723,
+        "watchers_count": 723,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 41,
+        "forks_count": 51,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,16 +123,9 @@
             "transfer"
         ],
         "visibility": "public",
-        "forks": 41,
+        "forks": 51,
         "open_issues": 7,
-        "watchers": 624,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 723,
+        "default_branch": "master"
     }
 }

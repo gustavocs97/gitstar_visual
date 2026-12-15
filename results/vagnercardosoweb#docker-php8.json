@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vagnercardosoweb/docker-php8/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vagnercardosoweb/docker-php8/deployments",
         "created_at": "2019-06-07T03:52:36Z",
-        "updated_at": "2025-11-03T14:32:36Z",
+        "updated_at": "2026-06-10T14:32:59Z",
         "pushed_at": "2024-08-16T17:59:28Z",
         "git_url": "git://github.com/vagnercardosoweb/docker-php8.git",
         "ssh_url": "git@github.com:vagnercardosoweb/docker-php8.git",
@@ -81,15 +81,15 @@
         "language": "Dockerfile",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 262,
+        "forks_count": 255,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 8,
+        "open_issues_count": 6,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -113,16 +113,9 @@
             "postgresql"
         ],
         "visibility": "public",
-        "forks": 262,
-        "open_issues": 8,
+        "forks": 255,
+        "open_issues": 6,
         "watchers": 181,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "main"
     }
 }

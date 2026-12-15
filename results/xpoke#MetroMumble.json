@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/xpoke/MetroMumble/releases{/id}",
         "deployments_url": "https://api.github.com/repos/xpoke/MetroMumble/deployments",
         "created_at": "2013-10-04T14:24:12Z",
-        "updated_at": "2025-11-01T02:28:43Z",
+        "updated_at": "2026-11-12T22:33:55Z",
         "pushed_at": "2018-09-03T11:37:51Z",
         "git_url": "git://github.com/xpoke/MetroMumble.git",
         "ssh_url": "git@github.com:xpoke/MetroMumble.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/xpoke/MetroMumble",
         "homepage": "https://github.com/xPoke/MetroMumble/releases",
         "size": 946,
-        "stargazers_count": 132,
-        "watchers_count": 132,
+        "stargazers_count": 131,
+        "watchers_count": 131,
         "language": "CSS",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 11,
         "open_issues": 2,
-        "watchers": 132,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 131,
+        "default_branch": "master"
     }
 }

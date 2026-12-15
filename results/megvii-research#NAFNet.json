@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/megvii-research/NAFNet/releases{/id}",
         "deployments_url": "https://api.github.com/repos/megvii-research/NAFNet/deployments",
         "created_at": "2022-04-10T11:59:05Z",
-        "updated_at": "2026-03-02T13:31:06Z",
+        "updated_at": "2026-12-14T12:08:11Z",
         "pushed_at": "2024-07-03T13:26:24Z",
         "git_url": "git://github.com/megvii-research/NAFNet.git",
         "ssh_url": "git@github.com:megvii-research/NAFNet.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/megvii-research/NAFNet",
         "homepage": "",
         "size": 16548,
-        "stargazers_count": 2894,
-        "watchers_count": 2894,
+        "stargazers_count": 3250,
+        "watchers_count": 3250,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 372,
+        "forks_count": 413,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 123,
+        "open_issues_count": 135,
         "license": {
             "key": "other",
             "name": "Other",
@@ -114,16 +114,9 @@
             "stereo-super-resolution"
         ],
         "visibility": "public",
-        "forks": 372,
-        "open_issues": 123,
-        "watchers": 2894,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 413,
+        "open_issues": 135,
+        "watchers": 3250,
+        "default_branch": "main"
     }
 }

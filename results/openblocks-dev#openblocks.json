@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/openblocks-dev/openblocks/releases{/id}",
         "deployments_url": "https://api.github.com/repos/openblocks-dev/openblocks/deployments",
         "created_at": "2022-11-14T09:04:00Z",
-        "updated_at": "2026-03-02T02:49:12Z",
+        "updated_at": "2026-12-09T02:52:55Z",
         "pushed_at": "2023-10-19T06:42:16Z",
         "git_url": "git://github.com/openblocks-dev/openblocks.git",
         "ssh_url": "git@github.com:openblocks-dev/openblocks.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/openblocks-dev/openblocks",
         "homepage": "https://cloud.openblocks.dev",
         "size": 136433,
-        "stargazers_count": 6190,
-        "watchers_count": 6190,
+        "stargazers_count": 6245,
+        "watchers_count": 6245,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 400,
+        "forks_count": 404,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 128,
+        "open_issues_count": 129,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -124,16 +124,9 @@
             "ui-builder"
         ],
         "visibility": "public",
-        "forks": 400,
-        "open_issues": 128,
-        "watchers": 6190,
-        "default_branch": "develop",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 404,
+        "open_issues": 129,
+        "watchers": 6245,
+        "default_branch": "develop"
     }
 }

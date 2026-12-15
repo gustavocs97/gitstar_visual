@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mahseema/awesome-ai-tools/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mahseema/awesome-ai-tools/deployments",
         "created_at": "2023-08-25T21:51:55Z",
-        "updated_at": "2026-03-03T02:27:42Z",
+        "updated_at": "2026-12-14T13:40:24Z",
         "pushed_at": "2025-12-31T14:46:19Z",
         "git_url": "git://github.com/mahseema/awesome-ai-tools.git",
         "ssh_url": "git@github.com:mahseema/awesome-ai-tools.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/mahseema/awesome-ai-tools",
         "homepage": "",
         "size": 607,
-        "stargazers_count": 4501,
-        "watchers_count": 4501,
+        "stargazers_count": 6712,
+        "watchers_count": 6712,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1025,
+        "forks_count": 2907,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 276,
+        "open_issues_count": 2079,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,16 +125,9 @@
             "workflow"
         ],
         "visibility": "public",
-        "forks": 1025,
-        "open_issues": 276,
-        "watchers": 4501,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 2907,
+        "open_issues": 2079,
+        "watchers": 6712,
+        "default_branch": "main"
     }
 }

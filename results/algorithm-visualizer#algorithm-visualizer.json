@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/algorithm-visualizer/algorithm-visualizer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/algorithm-visualizer/algorithm-visualizer/deployments",
         "created_at": "2016-05-15T00:27:45Z",
-        "updated_at": "2026-03-03T00:49:10Z",
+        "updated_at": "2026-12-15T01:56:33Z",
         "pushed_at": "2024-06-09T06:54:22Z",
         "git_url": "git://github.com/algorithm-visualizer/algorithm-visualizer.git",
         "ssh_url": "git@github.com:algorithm-visualizer/algorithm-visualizer.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
         "homepage": "https://algorithm-visualizer.org/",
         "size": 21182,
-        "stargazers_count": 48373,
-        "watchers_count": 48373,
+        "stargazers_count": 49747,
+        "watchers_count": 49747,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 7577,
+        "forks_count": 7679,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 78,
+        "open_issues_count": 82,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "visualization"
         ],
         "visibility": "public",
-        "forks": 7577,
-        "open_issues": 78,
-        "watchers": 48373,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 7679,
+        "open_issues": 82,
+        "watchers": 49747,
+        "default_branch": "master"
     }
 }

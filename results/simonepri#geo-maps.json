@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/simonepri/geo-maps/releases{/id}",
         "deployments_url": "https://api.github.com/repos/simonepri/geo-maps/deployments",
         "created_at": "2017-09-02T12:42:46Z",
-        "updated_at": "2026-02-15T21:53:10Z",
+        "updated_at": "2026-12-14T13:25:48Z",
         "pushed_at": "2019-05-29T16:53:03Z",
         "git_url": "git://github.com/simonepri/geo-maps.git",
         "ssh_url": "git@github.com:simonepri/geo-maps.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/simonepri/geo-maps",
         "homepage": "",
         "size": 19533,
-        "stargazers_count": 1341,
-        "watchers_count": 1341,
+        "stargazers_count": 1358,
+        "watchers_count": 1358,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 70,
+        "forks_count": 71,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,16 +112,9 @@
             "world"
         ],
         "visibility": "public",
-        "forks": 70,
+        "forks": 71,
         "open_issues": 16,
-        "watchers": 1341,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1358,
+        "default_branch": "master"
     }
 }

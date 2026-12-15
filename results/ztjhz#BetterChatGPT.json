@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ztjhz/BetterChatGPT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ztjhz/BetterChatGPT/deployments",
         "created_at": "2023-03-03T22:16:18Z",
-        "updated_at": "2026-03-02T02:51:18Z",
+        "updated_at": "2026-12-13T13:17:09Z",
         "pushed_at": "2024-08-14T10:26:46Z",
         "git_url": "git://github.com/ztjhz/BetterChatGPT.git",
         "ssh_url": "git@github.com:ztjhz/BetterChatGPT.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/ztjhz/BetterChatGPT",
         "homepage": "http://bettergpt.chat/",
         "size": 3461,
-        "stargazers_count": 8428,
-        "watchers_count": 8428,
+        "stargazers_count": 8371,
+        "watchers_count": 8371,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 2724,
+        "forks_count": 2580,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 248,
+        "open_issues_count": 247,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -111,16 +111,9 @@
             "gpt-4"
         ],
         "visibility": "public",
-        "forks": 2724,
-        "open_issues": 248,
-        "watchers": 8428,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 2580,
+        "open_issues": 247,
+        "watchers": 8371,
+        "default_branch": "main"
     }
 }

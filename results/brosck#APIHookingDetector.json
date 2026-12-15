@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/brosck/APIHookingDetector/releases{/id}",
         "deployments_url": "https://api.github.com/repos/brosck/APIHookingDetector/deployments",
         "created_at": "2023-04-24T22:41:24Z",
-        "updated_at": "2025-12-20T19:33:38Z",
+        "updated_at": "2026-05-05T15:51:11Z",
         "pushed_at": "2024-12-07T01:52:18Z",
         "git_url": "git://github.com/brosck/APIHookingDetector.git",
         "ssh_url": "git@github.com:brosck/APIHookingDetector.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/brosck/APIHookingDetector",
         "homepage": "",
         "size": 101,
-        "stargazers_count": 39,
-        "watchers_count": 39,
+        "stargazers_count": 40,
+        "watchers_count": 40,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -118,14 +118,7 @@
         "visibility": "public",
         "forks": 9,
         "open_issues": 0,
-        "watchers": 39,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 40,
+        "default_branch": "main"
     }
 }

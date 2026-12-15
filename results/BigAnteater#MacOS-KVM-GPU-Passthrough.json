@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/BigAnteater/MacOS-KVM-GPU-Passthrough/releases{/id}",
         "deployments_url": "https://api.github.com/repos/BigAnteater/MacOS-KVM-GPU-Passthrough/deployments",
         "created_at": "2022-01-29T22:50:04Z",
-        "updated_at": "2026-01-29T10:56:45Z",
+        "updated_at": "2026-11-25T13:58:10Z",
         "pushed_at": "2022-01-30T15:11:35Z",
         "git_url": "git://github.com/BigAnteater/MacOS-KVM-GPU-Passthrough.git",
         "ssh_url": "git@github.com:BigAnteater/MacOS-KVM-GPU-Passthrough.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/BigAnteater/MacOS-KVM-GPU-Passthrough",
         "homepage": "",
         "size": 123161,
-        "stargazers_count": 122,
-        "watchers_count": 122,
+        "stargazers_count": 125,
+        "watchers_count": 125,
         "language": "Python",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 5,
         "open_issues": 0,
-        "watchers": 122,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 125,
+        "default_branch": "master"
     }
 }

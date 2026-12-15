@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/elnormous/ouzel/releases{/id}",
         "deployments_url": "https://api.github.com/repos/elnormous/ouzel/deployments",
         "created_at": "2015-12-20T12:40:52Z",
-        "updated_at": "2026-02-20T18:00:30Z",
+        "updated_at": "2026-12-13T23:47:06Z",
         "pushed_at": "2024-03-01T00:28:07Z",
         "git_url": "git://github.com/elnormous/ouzel.git",
         "ssh_url": "git@github.com:elnormous/ouzel.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/elnormous/ouzel",
         "homepage": "",
         "size": 44160,
-        "stargazers_count": 985,
-        "watchers_count": 985,
+        "stargazers_count": 982,
+        "watchers_count": 982,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 118,
+        "forks_count": 117,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,16 +125,9 @@
             "xaudio2"
         ],
         "visibility": "public",
-        "forks": 118,
+        "forks": 117,
         "open_issues": 18,
-        "watchers": 985,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 982,
+        "default_branch": "master"
     }
 }

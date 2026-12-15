@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/gridsome/gridsome/releases{/id}",
         "deployments_url": "https://api.github.com/repos/gridsome/gridsome/deployments",
         "created_at": "2018-07-31T22:55:06Z",
-        "updated_at": "2026-02-23T19:58:21Z",
+        "updated_at": "2026-12-14T20:44:41Z",
         "pushed_at": "2024-04-10T15:56:12Z",
         "git_url": "git://github.com/gridsome/gridsome.git",
         "ssh_url": "git@github.com:gridsome/gridsome.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/gridsome/gridsome",
         "homepage": "https://gridsome.org",
         "size": 8592,
-        "stargazers_count": 8507,
-        "watchers_count": 8507,
+        "stargazers_count": 8452,
+        "watchers_count": 8452,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 473,
+        "forks_count": 464,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 581,
+        "open_issues_count": 579,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,16 +111,9 @@
             "vue"
         ],
         "visibility": "public",
-        "forks": 473,
-        "open_issues": 581,
-        "watchers": 8507,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 464,
+        "open_issues": 579,
+        "watchers": 8452,
+        "default_branch": "master"
     }
 }

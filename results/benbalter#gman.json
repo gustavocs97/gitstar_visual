@@ -25,10 +25,10 @@
             "received_events_url": "https://api.github.com/users/benbalter/received_events",
             "type": "User",
             "user_view_type": "public",
-            "site_admin": true
+            "site_admin": false
         },
         "html_url": "https://github.com/benbalter/gman",
-        "description": "A ruby gem to check if the owner of a given email address or website is working for THE MAN (a.k.a verifies government domains).",
+        "description": "Ruby gem to check whether an email address or domain belongs to a government (.gov, .mil, and worldwide gov domains)",
         "fork": false,
         "url": "https://api.github.com/repos/benbalter/gman",
         "forks_url": "https://api.github.com/repos/benbalter/gman/forks",
@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/benbalter/gman/releases{/id}",
         "deployments_url": "https://api.github.com/repos/benbalter/gman/deployments",
         "created_at": "2013-08-23T14:38:05Z",
-        "updated_at": "2026-01-10T18:51:36Z",
-        "pushed_at": "2025-01-15T00:18:43Z",
+        "updated_at": "2026-11-04T09:20:04Z",
+        "pushed_at": "2026-12-15T00:33:14Z",
         "git_url": "git://github.com/benbalter/gman.git",
         "ssh_url": "git@github.com:benbalter/gman.git",
         "clone_url": "https://github.com/benbalter/gman.git",
         "svn_url": "https://github.com/benbalter/gman",
-        "homepage": "http://ben.balter.com/gman/",
-        "size": 2032,
-        "stargazers_count": 172,
-        "watchers_count": 172,
+        "homepage": "https://rubygems.org/gems/gman",
+        "size": 2466,
+        "stargazers_count": 171,
+        "watchers_count": 171,
         "language": "Ruby",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 10,
+        "open_issues_count": 2,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -103,20 +103,19 @@
         "has_pull_requests": true,
         "pull_request_creation_policy": "all",
         "topics": [
+            "domain",
             "email",
-            "government"
+            "email-validation",
+            "gov",
+            "government",
+            "public-suffix-list",
+            "ruby",
+            "rubygem"
         ],
         "visibility": "public",
         "forks": 87,
-        "open_issues": 10,
-        "watchers": 172,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "open_issues": 2,
+        "watchers": 171,
+        "default_branch": "main"
     }
 }

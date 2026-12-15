@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/itsbrex/ChatGPT-Cookies/releases{/id}",
         "deployments_url": "https://api.github.com/repos/itsbrex/ChatGPT-Cookies/deployments",
         "created_at": "2022-12-11T02:05:39Z",
-        "updated_at": "2025-12-08T12:21:03Z",
+        "updated_at": "2026-12-14T12:08:49Z",
         "pushed_at": "2023-12-10T13:51:03Z",
         "git_url": "git://github.com/itsbrex/ChatGPT-Cookies.git",
         "ssh_url": "git@github.com:itsbrex/ChatGPT-Cookies.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/itsbrex/ChatGPT-Cookies",
         "homepage": "https://chrome.google.com/webstore/detail/chatgpt-cookies/nnkcnhbioochcaoeofflcljhhpceoknl",
         "size": 181289,
-        "stargazers_count": 84,
-        "watchers_count": 84,
+        "stargazers_count": 86,
+        "watchers_count": 86,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -110,14 +110,7 @@
         "visibility": "public",
         "forks": 15,
         "open_issues": 4,
-        "watchers": 84,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 86,
+        "default_branch": "main"
     }
 }

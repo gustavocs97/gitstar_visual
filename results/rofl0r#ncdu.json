@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/rofl0r/ncdu/releases{/id}",
         "deployments_url": "https://api.github.com/repos/rofl0r/ncdu/deployments",
         "created_at": "2012-05-10T15:16:15Z",
-        "updated_at": "2026-02-27T08:32:44Z",
+        "updated_at": "2026-12-10T13:47:21Z",
         "pushed_at": "2020-10-25T12:53:17Z",
         "git_url": "git://github.com/rofl0r/ncdu.git",
         "ssh_url": "git@github.com:rofl0r/ncdu.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/rofl0r/ncdu",
         "homepage": "http://dev.yorhel.nl/ncdu",
         "size": 677,
-        "stargazers_count": 654,
-        "watchers_count": 654,
+        "stargazers_count": 747,
+        "watchers_count": 747,
         "language": "C",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 43,
         "open_issues": 0,
-        "watchers": 654,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 747,
+        "default_branch": "master"
     }
 }

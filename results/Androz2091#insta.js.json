@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Androz2091/insta.js/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Androz2091/insta.js/deployments",
         "created_at": "2020-08-21T16:19:57Z",
-        "updated_at": "2025-10-23T07:18:10Z",
+        "updated_at": "2026-08-21T20:01:46Z",
         "pushed_at": "2022-07-21T18:42:01Z",
         "git_url": "git://github.com/Androz2091/insta.js.git",
         "ssh_url": "git@github.com:Androz2091/insta.js.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/Androz2091/insta.js",
         "homepage": null,
         "size": 499,
-        "stargazers_count": 140,
-        "watchers_count": 140,
+        "stargazers_count": 142,
+        "watchers_count": 142,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 41,
         "open_issues": 32,
-        "watchers": 140,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 142,
+        "default_branch": "master"
     }
 }

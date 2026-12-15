@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/usnistgov/jsip/releases{/id}",
         "deployments_url": "https://api.github.com/repos/usnistgov/jsip/deployments",
         "created_at": "2016-04-27T17:27:00Z",
-        "updated_at": "2026-02-28T06:13:16Z",
+        "updated_at": "2026-11-24T14:49:37Z",
         "pushed_at": "2024-07-08T21:15:45Z",
         "git_url": "git://github.com/usnistgov/jsip.git",
         "ssh_url": "git@github.com:usnistgov/jsip.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/usnistgov/jsip",
         "homepage": "",
         "size": 14472,
-        "stargazers_count": 309,
-        "watchers_count": 309,
+        "stargazers_count": 316,
+        "watchers_count": 316,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 136,
         "open_issues": 36,
-        "watchers": 309,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 316,
+        "default_branch": "master"
     }
 }

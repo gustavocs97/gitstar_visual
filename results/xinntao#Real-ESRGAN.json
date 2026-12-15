@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/xinntao/Real-ESRGAN/releases{/id}",
         "deployments_url": "https://api.github.com/repos/xinntao/Real-ESRGAN/deployments",
         "created_at": "2021-07-19T03:23:30Z",
-        "updated_at": "2026-03-03T02:49:35Z",
+        "updated_at": "2026-12-15T02:10:31Z",
         "pushed_at": "2024-08-06T13:15:18Z",
         "git_url": "git://github.com/xinntao/Real-ESRGAN.git",
         "ssh_url": "git@github.com:xinntao/Real-ESRGAN.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/xinntao/Real-ESRGAN",
         "homepage": "",
         "size": 5514,
-        "stargazers_count": 34491,
-        "watchers_count": 34491,
+        "stargazers_count": 38153,
+        "watchers_count": 38153,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4269,
+        "forks_count": 4622,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 635,
+        "open_issues_count": 649,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -113,16 +113,9 @@
             "super-resolution"
         ],
         "visibility": "public",
-        "forks": 4269,
-        "open_issues": 635,
-        "watchers": 34491,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 4622,
+        "open_issues": 649,
+        "watchers": 38153,
+        "default_branch": "master"
     }
 }

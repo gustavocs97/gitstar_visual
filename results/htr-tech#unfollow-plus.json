@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/htr-tech/unfollow-plus/releases{/id}",
         "deployments_url": "https://api.github.com/repos/htr-tech/unfollow-plus/deployments",
         "created_at": "2019-12-16T07:31:40Z",
-        "updated_at": "2026-02-24T14:27:45Z",
+        "updated_at": "2026-12-07T03:26:19Z",
         "pushed_at": "2020-08-10T11:17:18Z",
         "git_url": "git://github.com/htr-tech/unfollow-plus.git",
         "ssh_url": "git@github.com:htr-tech/unfollow-plus.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/htr-tech/unfollow-plus",
         "homepage": "https://linktr.ee/tahmid.rayat",
         "size": 432,
-        "stargazers_count": 194,
-        "watchers_count": 194,
+        "stargazers_count": 205,
+        "watchers_count": 205,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 30,
+        "forks_count": 29,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -118,16 +118,9 @@
             "unfollowers"
         ],
         "visibility": "public",
-        "forks": 30,
+        "forks": 29,
         "open_issues": 0,
-        "watchers": 194,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 205,
+        "default_branch": "master"
     }
 }

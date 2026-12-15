@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sondernextdoor/WindowsHardwareInfo/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sondernextdoor/WindowsHardwareInfo/deployments",
         "created_at": "2021-06-27T14:12:08Z",
-        "updated_at": "2026-01-09T23:49:47Z",
+        "updated_at": "2026-11-24T20:41:29Z",
         "pushed_at": "2024-04-29T06:13:17Z",
         "git_url": "git://github.com/sondernextdoor/WindowsHardwareInfo.git",
         "ssh_url": "git@github.com:sondernextdoor/WindowsHardwareInfo.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/sondernextdoor/WindowsHardwareInfo",
         "homepage": "",
         "size": 1154,
-        "stargazers_count": 142,
-        "watchers_count": 142,
+        "stargazers_count": 143,
+        "watchers_count": 143,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -118,15 +118,8 @@
         ],
         "visibility": "public",
         "forks": 55,
-        "open_issues": 2,
-        "watchers": 142,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "open_issues": 3,
+        "watchers": 143,
+        "default_branch": "main"
     }
 }

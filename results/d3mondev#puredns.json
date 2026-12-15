@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/d3mondev/puredns/releases{/id}",
         "deployments_url": "https://api.github.com/repos/d3mondev/puredns/deployments",
         "created_at": "2020-07-29T23:02:14Z",
-        "updated_at": "2026-03-01T08:54:36Z",
+        "updated_at": "2026-12-14T13:00:34Z",
         "pushed_at": "2026-02-23T16:29:40Z",
         "git_url": "git://github.com/d3mondev/puredns.git",
         "ssh_url": "git@github.com:d3mondev/puredns.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/d3mondev/puredns",
         "homepage": "",
         "size": 756,
-        "stargazers_count": 2127,
-        "watchers_count": 2127,
+        "stargazers_count": 2273,
+        "watchers_count": 2273,
         "language": "Go",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 186,
+        "forks_count": 191,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 13,
+        "open_issues_count": 16,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -116,16 +116,9 @@
             "subdomain-bruteforcing"
         ],
         "visibility": "public",
-        "forks": 186,
-        "open_issues": 13,
-        "watchers": 2127,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 191,
+        "open_issues": 16,
+        "watchers": 2273,
+        "default_branch": "master"
     }
 }

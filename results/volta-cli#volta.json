@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/volta-cli/volta/releases{/id}",
         "deployments_url": "https://api.github.com/repos/volta-cli/volta/deployments",
         "created_at": "2017-09-25T20:06:43Z",
-        "updated_at": "2026-03-03T00:51:26Z",
+        "updated_at": "2026-12-15T01:37:21Z",
         "pushed_at": "2025-11-15T16:00:15Z",
         "git_url": "git://github.com/volta-cli/volta.git",
         "ssh_url": "git@github.com:volta-cli/volta.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/volta-cli/volta",
         "homepage": "https://volta.sh",
         "size": 67511,
-        "stargazers_count": 12811,
-        "watchers_count": 12811,
+        "stargazers_count": 13052,
+        "watchers_count": 13052,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 329,
+        "forks_count": 333,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 335,
+        "open_issues_count": 346,
         "license": {
             "key": "other",
             "name": "Other",
@@ -108,16 +108,9 @@
             "package-manager"
         ],
         "visibility": "public",
-        "forks": 329,
-        "open_issues": 335,
-        "watchers": 12811,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 333,
+        "open_issues": 346,
+        "watchers": 13052,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/chlimous/42-born2beroot_guide/releases{/id}",
         "deployments_url": "https://api.github.com/repos/chlimous/42-born2beroot_guide/deployments",
         "created_at": "2023-12-01T20:28:04Z",
-        "updated_at": "2026-02-28T22:01:17Z",
+        "updated_at": "2026-12-11T13:47:12Z",
         "pushed_at": "2024-12-07T18:08:45Z",
         "git_url": "git://github.com/chlimous/42-born2beroot_guide.git",
         "ssh_url": "git@github.com:chlimous/42-born2beroot_guide.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/chlimous/42-born2beroot_guide",
         "homepage": "",
         "size": 43580,
-        "stargazers_count": 74,
-        "watchers_count": 74,
+        "stargazers_count": 87,
+        "watchers_count": 87,
         "language": "Shell",
         "has_issues": false,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 16,
+        "forks_count": 17,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,16 +125,9 @@
             "wordpress"
         ],
         "visibility": "public",
-        "forks": 16,
+        "forks": 17,
         "open_issues": 0,
-        "watchers": 74,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 87,
+        "default_branch": "main"
     }
 }

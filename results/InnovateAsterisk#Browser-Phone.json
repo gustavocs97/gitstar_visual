@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/InnovateAsterisk/Browser-Phone/releases{/id}",
         "deployments_url": "https://api.github.com/repos/InnovateAsterisk/Browser-Phone/deployments",
         "created_at": "2020-03-24T10:22:10Z",
-        "updated_at": "2026-02-26T09:22:40Z",
+        "updated_at": "2026-12-12T12:21:16Z",
         "pushed_at": "2024-11-05T14:35:00Z",
         "git_url": "git://github.com/InnovateAsterisk/Browser-Phone.git",
         "ssh_url": "git@github.com:InnovateAsterisk/Browser-Phone.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/InnovateAsterisk/Browser-Phone",
         "homepage": "https://www.siperb.com",
         "size": 17331,
-        "stargazers_count": 643,
-        "watchers_count": 643,
+        "stargazers_count": 675,
+        "watchers_count": 675,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 321,
+        "forks_count": 334,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 358,
+        "open_issues_count": 364,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -120,16 +120,9 @@
             "webrtc"
         ],
         "visibility": "public",
-        "forks": 321,
-        "open_issues": 358,
-        "watchers": 643,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 334,
+        "open_issues": 364,
+        "watchers": 675,
+        "default_branch": "master"
     }
 }

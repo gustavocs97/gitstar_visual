@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Genymobile/gnirehtet/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Genymobile/gnirehtet/deployments",
         "created_at": "2017-02-09T16:01:13Z",
-        "updated_at": "2026-03-02T21:14:58Z",
+        "updated_at": "2026-12-15T01:26:07Z",
         "pushed_at": "2024-08-11T05:17:19Z",
         "git_url": "git://github.com/Genymobile/gnirehtet.git",
         "ssh_url": "git@github.com:Genymobile/gnirehtet.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Genymobile/gnirehtet",
         "homepage": "",
         "size": 1036,
-        "stargazers_count": 7459,
-        "watchers_count": 7459,
+        "stargazers_count": 8141,
+        "watchers_count": 8141,
         "language": "Java",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 686,
+        "forks_count": 750,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 317,
+        "open_issues_count": 331,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -104,22 +104,16 @@
         "pull_request_creation_policy": "all",
         "topics": [
             "android",
+            "genyteam-system",
             "java-8",
             "reverse-tethering",
             "rust",
             "vpn"
         ],
         "visibility": "public",
-        "forks": 686,
-        "open_issues": 317,
-        "watchers": 7459,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 750,
+        "open_issues": 331,
+        "watchers": 8141,
+        "default_branch": "master"
     }
 }

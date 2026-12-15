@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/victor-torres/sinesp-client/releases{/id}",
         "deployments_url": "https://api.github.com/repos/victor-torres/sinesp-client/deployments",
         "created_at": "2016-02-09T21:26:01Z",
-        "updated_at": "2026-01-16T01:36:09Z",
+        "updated_at": "2026-11-27T11:39:46Z",
         "pushed_at": "2023-05-22T21:33:28Z",
         "git_url": "git://github.com/victor-torres/sinesp-client.git",
         "ssh_url": "git@github.com:victor-torres/sinesp-client.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/victor-torres/sinesp-client",
         "homepage": null,
         "size": 52,
-        "stargazers_count": 203,
-        "watchers_count": 203,
+        "stargazers_count": 200,
+        "watchers_count": 200,
         "language": "Python",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 53,
+        "forks_count": 50,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,16 +103,9 @@
             "sinesp-client"
         ],
         "visibility": "public",
-        "forks": 53,
+        "forks": 50,
         "open_issues": 1,
-        "watchers": 203,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 200,
+        "default_branch": "master"
     }
 }

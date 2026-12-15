@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/iamankeshsharma/LittleBrother-GUI-/releases{/id}",
         "deployments_url": "https://api.github.com/repos/iamankeshsharma/LittleBrother-GUI-/deployments",
         "created_at": "2020-08-22T19:08:44Z",
-        "updated_at": "2026-02-25T21:53:41Z",
+        "updated_at": "2026-10-09T01:28:32Z",
         "pushed_at": "2023-03-28T12:06:11Z",
         "git_url": "git://github.com/iamankeshsharma/LittleBrother-GUI-.git",
         "ssh_url": "git@github.com:iamankeshsharma/LittleBrother-GUI-.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/iamankeshsharma/LittleBrother-GUI-",
         "homepage": "https://ankesh054-official.github.io/LittleBrother-GUI-/",
         "size": 14325,
-        "stargazers_count": 23,
-        "watchers_count": 23,
+        "stargazers_count": 25,
+        "watchers_count": 25,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
@@ -118,14 +118,7 @@
         "visibility": "public",
         "forks": 4,
         "open_issues": 3,
-        "watchers": 23,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 25,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/TheLastBen/fast-stable-diffusion/releases{/id}",
         "deployments_url": "https://api.github.com/repos/TheLastBen/fast-stable-diffusion/deployments",
         "created_at": "2022-09-21T08:43:40Z",
-        "updated_at": "2026-03-03T00:15:56Z",
+        "updated_at": "2026-12-13T10:12:50Z",
         "pushed_at": "2025-11-29T05:43:05Z",
         "git_url": "git://github.com/TheLastBen/fast-stable-diffusion.git",
         "ssh_url": "git@github.com:TheLastBen/fast-stable-diffusion.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/TheLastBen/fast-stable-diffusion",
         "homepage": "",
         "size": 6384721,
-        "stargazers_count": 7889,
-        "watchers_count": 7889,
+        "stargazers_count": 7905,
+        "watchers_count": 7905,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1377,
+        "forks_count": 1358,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1376,
+        "open_issues_count": 1382,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -116,16 +116,9 @@
             "stable-diffusion"
         ],
         "visibility": "public",
-        "forks": 1377,
-        "open_issues": 1376,
-        "watchers": 7889,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1358,
+        "open_issues": 1382,
+        "watchers": 7905,
+        "default_branch": "main"
     }
 }

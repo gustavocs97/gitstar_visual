@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zstenger93/42_minishell_tester/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zstenger93/42_minishell_tester/deployments",
         "created_at": "2023-03-31T06:53:22Z",
-        "updated_at": "2026-02-28T12:29:13Z",
+        "updated_at": "2026-09-18T19:14:45Z",
         "pushed_at": "2025-02-05T11:53:20Z",
         "git_url": "git://github.com/zstenger93/42_minishell_tester.git",
         "ssh_url": "git@github.com:zstenger93/42_minishell_tester.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/zstenger93/42_minishell_tester",
         "homepage": "",
         "size": 366,
-        "stargazers_count": 98,
-        "watchers_count": 98,
+        "stargazers_count": 95,
+        "watchers_count": 95,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 13,
+        "forks_count": 15,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 4,
+        "open_issues_count": 3,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -120,16 +120,9 @@
             "valgrind"
         ],
         "visibility": "public",
-        "forks": 13,
-        "open_issues": 4,
-        "watchers": 98,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 15,
+        "open_issues": 3,
+        "watchers": 95,
+        "default_branch": "master"
     }
 }

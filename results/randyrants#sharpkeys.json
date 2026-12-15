@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/randyrants/sharpkeys/releases{/id}",
         "deployments_url": "https://api.github.com/repos/randyrants/sharpkeys/deployments",
         "created_at": "2017-04-12T15:33:02Z",
-        "updated_at": "2026-03-03T01:14:33Z",
+        "updated_at": "2026-12-14T16:19:09Z",
         "pushed_at": "2025-01-14T20:29:19Z",
         "git_url": "git://github.com/randyrants/sharpkeys.git",
         "ssh_url": "git@github.com:randyrants/sharpkeys.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/randyrants/sharpkeys",
         "homepage": "http://www.randyrants.com/",
         "size": 179,
-        "stargazers_count": 6828,
-        "watchers_count": 6828,
+        "stargazers_count": 6999,
+        "watchers_count": 6999,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 439,
+        "forks_count": 438,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 21,
+        "open_issues_count": 17,
         "license": {
             "key": "ms-pl",
             "name": "Microsoft Public License",
@@ -109,16 +109,9 @@
             "utilities"
         ],
         "visibility": "public",
-        "forks": 439,
-        "open_issues": 21,
-        "watchers": 6828,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 438,
+        "open_issues": 17,
+        "watchers": 6999,
+        "default_branch": "master"
     }
 }

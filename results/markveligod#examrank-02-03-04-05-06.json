@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/markveligod/examrank-02-03-04-05-06/releases{/id}",
         "deployments_url": "https://api.github.com/repos/markveligod/examrank-02-03-04-05-06/deployments",
         "created_at": "2020-05-28T07:08:58Z",
-        "updated_at": "2026-02-14T03:44:27Z",
+        "updated_at": "2026-11-14T11:24:18Z",
         "pushed_at": "2022-05-18T17:18:35Z",
         "git_url": "git://github.com/markveligod/examrank-02-03-04-05-06.git",
         "ssh_url": "git@github.com:markveligod/examrank-02-03-04-05-06.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/markveligod/examrank-02-03-04-05-06",
         "homepage": "",
         "size": 1609,
-        "stargazers_count": 210,
-        "watchers_count": 210,
+        "stargazers_count": 209,
+        "watchers_count": 209,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -110,14 +110,7 @@
         "visibility": "public",
         "forks": 67,
         "open_issues": 1,
-        "watchers": 210,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 209,
+        "default_branch": "master"
     }
 }

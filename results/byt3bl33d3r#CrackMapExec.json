@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/byt3bl33d3r/CrackMapExec/releases{/id}",
         "deployments_url": "https://api.github.com/repos/byt3bl33d3r/CrackMapExec/deployments",
         "created_at": "2015-08-14T14:11:55Z",
-        "updated_at": "2026-03-03T01:29:02Z",
+        "updated_at": "2026-12-14T09:20:46Z",
         "pushed_at": "2023-12-06T17:09:42Z",
         "git_url": "git://github.com/byt3bl33d3r/CrackMapExec.git",
         "ssh_url": "git@github.com:byt3bl33d3r/CrackMapExec.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/byt3bl33d3r/CrackMapExec",
         "homepage": "",
         "size": 10321,
-        "stargazers_count": 9087,
-        "watchers_count": 9087,
+        "stargazers_count": 9188,
+        "watchers_count": 9188,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1697,
+        "forks_count": 1686,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
-        "open_issues_count": 67,
+        "open_issues_count": 66,
         "license": {
             "key": "bsd-2-clause",
             "name": "BSD 2-Clause \"Simplified\" License",
@@ -111,16 +111,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 1697,
-        "open_issues": 67,
-        "watchers": 9087,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1686,
+        "open_issues": 66,
+        "watchers": 9188,
+        "default_branch": "master"
     }
 }

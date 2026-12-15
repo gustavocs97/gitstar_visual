@@ -81,7 +81,7 @@
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 12,
+        "open_issues_count": 11,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,15 +107,8 @@
         ],
         "visibility": "public",
         "forks": 9,
-        "open_issues": 12,
+        "open_issues": 11,
         "watchers": 18,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

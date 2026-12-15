@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dana-at-cp/backdoor-apk/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dana-at-cp/backdoor-apk/deployments",
         "created_at": "2016-03-25T19:42:13Z",
-        "updated_at": "2026-03-02T20:23:34Z",
+        "updated_at": "2026-12-13T17:59:57Z",
         "pushed_at": "2022-09-12T16:32:29Z",
         "git_url": "git://github.com/dana-at-cp/backdoor-apk.git",
         "ssh_url": "git@github.com:dana-at-cp/backdoor-apk.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/dana-at-cp/backdoor-apk",
         "homepage": "",
         "size": 230761,
-        "stargazers_count": 2341,
-        "watchers_count": 2341,
+        "stargazers_count": 2380,
+        "watchers_count": 2380,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 714,
+        "forks_count": 705,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 11,
+        "open_issues_count": 12,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -112,16 +112,9 @@
             "smali"
         ],
         "visibility": "public",
-        "forks": 714,
-        "open_issues": 11,
-        "watchers": 2341,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 705,
+        "open_issues": 12,
+        "watchers": 2380,
+        "default_branch": "master"
     }
 }

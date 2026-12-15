@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/CedricGuillemet/Imogen/releases{/id}",
         "deployments_url": "https://api.github.com/repos/CedricGuillemet/Imogen/deployments",
         "created_at": "2018-08-26T03:29:51Z",
-        "updated_at": "2026-02-26T13:28:59Z",
+        "updated_at": "2026-11-26T13:08:13Z",
         "pushed_at": "2020-06-27T09:12:32Z",
         "git_url": "git://github.com/CedricGuillemet/Imogen.git",
         "ssh_url": "git@github.com:CedricGuillemet/Imogen.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/CedricGuillemet/Imogen",
         "homepage": null,
         "size": 313340,
-        "stargazers_count": 783,
-        "watchers_count": 783,
+        "stargazers_count": 787,
+        "watchers_count": 787,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -115,14 +115,7 @@
         "visibility": "public",
         "forks": 67,
         "open_issues": 13,
-        "watchers": 783,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 787,
+        "default_branch": "master"
     }
 }

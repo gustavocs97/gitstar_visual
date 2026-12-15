@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/divamgupta/diffusionbee-stable-diffusion-ui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/divamgupta/diffusionbee-stable-diffusion-ui/deployments",
         "created_at": "2022-09-06T02:11:00Z",
-        "updated_at": "2026-03-02T08:54:03Z",
+        "updated_at": "2026-12-13T21:55:46Z",
         "pushed_at": "2024-10-30T16:56:14Z",
         "git_url": "git://github.com/divamgupta/diffusionbee-stable-diffusion-ui.git",
         "ssh_url": "git@github.com:divamgupta/diffusionbee-stable-diffusion-ui.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui",
         "homepage": "https://diffusionbee.com",
         "size": 219307,
-        "stargazers_count": 13524,
-        "watchers_count": 13524,
+        "stargazers_count": 13596,
+        "watchers_count": 13596,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 716,
+        "forks_count": 727,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 398,
+        "open_issues_count": 400,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -108,16 +108,9 @@
             "stable-diffusion"
         ],
         "visibility": "public",
-        "forks": 716,
-        "open_issues": 398,
-        "watchers": 13524,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 727,
+        "open_issues": 400,
+        "watchers": 13596,
+        "default_branch": "master"
     }
 }

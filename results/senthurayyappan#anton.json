@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/senthurayyappan/anton/releases{/id}",
         "deployments_url": "https://api.github.com/repos/senthurayyappan/anton/deployments",
         "created_at": "2020-08-21T15:39:24Z",
-        "updated_at": "2026-01-30T13:58:43Z",
+        "updated_at": "2026-12-11T17:56:53Z",
         "pushed_at": "2023-01-17T16:30:20Z",
         "git_url": "git://github.com/senthurayyappan/anton.git",
         "ssh_url": "git@github.com:senthurayyappan/anton.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/senthurayyappan/anton",
         "homepage": "https://anton.readthedocs.io/en/latest/",
         "size": 4704,
-        "stargazers_count": 194,
-        "watchers_count": 194,
+        "stargazers_count": 213,
+        "watchers_count": 213,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -114,14 +114,7 @@
         "visibility": "public",
         "forks": 20,
         "open_issues": 7,
-        "watchers": 194,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 213,
+        "default_branch": "master"
     }
 }

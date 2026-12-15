@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Vianvolaeus/blender-matcap-generator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Vianvolaeus/blender-matcap-generator/deployments",
         "created_at": "2021-04-12T13:05:20Z",
-        "updated_at": "2025-12-28T15:31:34Z",
+        "updated_at": "2026-10-26T01:12:18Z",
         "pushed_at": "2022-08-25T14:17:04Z",
         "git_url": "git://github.com/Vianvolaeus/blender-matcap-generator.git",
         "ssh_url": "git@github.com:Vianvolaeus/blender-matcap-generator.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Vianvolaeus/blender-matcap-generator",
         "homepage": "",
         "size": 32230,
-        "stargazers_count": 57,
-        "watchers_count": 57,
+        "stargazers_count": 62,
+        "watchers_count": 62,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2,
+        "forks_count": 3,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,16 +108,9 @@
             "matcap"
         ],
         "visibility": "public",
-        "forks": 2,
+        "forks": 3,
         "open_issues": 7,
-        "watchers": 57,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 62,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MicrosoftDocs/ai-fundamentals/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MicrosoftDocs/ai-fundamentals/deployments",
         "created_at": "2020-03-23T22:20:10Z",
-        "updated_at": "2026-02-25T10:57:11Z",
+        "updated_at": "2026-11-29T17:50:44Z",
         "pushed_at": "2023-05-24T20:29:39Z",
         "git_url": "git://github.com/MicrosoftDocs/ai-fundamentals.git",
         "ssh_url": "git@github.com:MicrosoftDocs/ai-fundamentals.git",
@@ -81,15 +81,15 @@
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 554,
+        "forks_count": 550,
         "mirror_url": null,
-        "archived": false,
+        "archived": true,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -104,16 +104,9 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 554,
-        "open_issues": 2,
+        "forks": 550,
+        "open_issues": 3,
         "watchers": 846,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

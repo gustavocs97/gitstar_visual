@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/open-mmlab/mmtracking/releases{/id}",
         "deployments_url": "https://api.github.com/repos/open-mmlab/mmtracking/deployments",
         "created_at": "2020-08-29T06:16:56Z",
-        "updated_at": "2026-03-02T22:01:48Z",
+        "updated_at": "2026-12-09T07:05:07Z",
         "pushed_at": "2023-09-19T07:31:38Z",
         "git_url": "git://github.com/open-mmlab/mmtracking.git",
         "ssh_url": "git@github.com:open-mmlab/mmtracking.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/open-mmlab/mmtracking",
         "homepage": "https://mmtracking.readthedocs.io/en/latest/",
         "size": 2984,
-        "stargazers_count": 3863,
-        "watchers_count": 3863,
+        "stargazers_count": 3917,
+        "watchers_count": 3917,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 619,
+        "forks_count": 621,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 277,
+        "open_issues_count": 281,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -110,16 +110,9 @@
             "video-object-detection"
         ],
         "visibility": "public",
-        "forks": 619,
-        "open_issues": 277,
-        "watchers": 3863,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 621,
+        "open_issues": 281,
+        "watchers": 3917,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/bloomrpc/bloomrpc/releases{/id}",
         "deployments_url": "https://api.github.com/repos/bloomrpc/bloomrpc/deployments",
         "created_at": "2018-12-13T14:11:42Z",
-        "updated_at": "2026-02-27T03:37:09Z",
+        "updated_at": "2026-12-09T01:02:07Z",
         "pushed_at": "2023-01-04T07:51:04Z",
         "git_url": "git://github.com/bloomrpc/bloomrpc.git",
         "ssh_url": "git@github.com:bloomrpc/bloomrpc.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/bloomrpc/bloomrpc",
         "homepage": "",
         "size": 46621,
-        "stargazers_count": 9004,
-        "watchers_count": 9004,
+        "stargazers_count": 8958,
+        "watchers_count": 8958,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 471,
+        "forks_count": 469,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -106,16 +106,9 @@
             "grpc"
         ],
         "visibility": "public",
-        "forks": 471,
+        "forks": 469,
         "open_issues": 0,
-        "watchers": 9004,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 8958,
+        "default_branch": "master"
     }
 }

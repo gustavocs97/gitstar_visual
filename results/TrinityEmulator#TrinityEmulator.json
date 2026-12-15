@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/TrinityEmulator/TrinityEmulator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/TrinityEmulator/TrinityEmulator/deployments",
         "created_at": "2022-04-07T18:16:30Z",
-        "updated_at": "2026-03-02T01:05:03Z",
+        "updated_at": "2026-12-13T08:47:20Z",
         "pushed_at": "2025-03-02T05:23:09Z",
         "git_url": "git://github.com/TrinityEmulator/TrinityEmulator.git",
         "ssh_url": "git@github.com:TrinityEmulator/TrinityEmulator.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/TrinityEmulator/TrinityEmulator",
         "homepage": "",
         "size": 31288,
-        "stargazers_count": 389,
-        "watchers_count": 389,
+        "stargazers_count": 436,
+        "watchers_count": 436,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 52,
+        "forks_count": 56,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 28,
+        "open_issues_count": 29,
         "license": {
             "key": "other",
             "name": "Other",
@@ -110,16 +110,9 @@
             "virtual-machine"
         ],
         "visibility": "public",
-        "forks": 52,
-        "open_issues": 28,
-        "watchers": 389,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 56,
+        "open_issues": 29,
+        "watchers": 436,
+        "default_branch": "main"
     }
 }

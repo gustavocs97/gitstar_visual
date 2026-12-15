@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/j-min/CLIP-Caption-Reward/releases{/id}",
         "deployments_url": "https://api.github.com/repos/j-min/CLIP-Caption-Reward/deployments",
         "created_at": "2022-04-25T20:09:05Z",
-        "updated_at": "2025-09-02T20:35:34Z",
+        "updated_at": "2026-12-04T15:56:43Z",
         "pushed_at": "2025-06-10T06:46:03Z",
         "git_url": "git://github.com/j-min/CLIP-Caption-Reward.git",
         "ssh_url": "git@github.com:j-min/CLIP-Caption-Reward.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/j-min/CLIP-Caption-Reward",
         "homepage": "https://arxiv.org/abs/2205.13115",
         "size": 3029,
-        "stargazers_count": 246,
-        "watchers_count": 246,
+        "stargazers_count": 248,
+        "watchers_count": 248,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -111,14 +111,7 @@
         "visibility": "public",
         "forks": 27,
         "open_issues": 7,
-        "watchers": 246,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 248,
+        "default_branch": "main"
     }
 }

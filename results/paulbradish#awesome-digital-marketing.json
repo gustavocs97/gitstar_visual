@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/paulbradish/awesome-digital-marketing/releases{/id}",
         "deployments_url": "https://api.github.com/repos/paulbradish/awesome-digital-marketing/deployments",
         "created_at": "2022-09-27T20:09:29Z",
-        "updated_at": "2026-03-02T20:08:38Z",
+        "updated_at": "2026-12-14T19:39:47Z",
         "pushed_at": "2024-07-29T15:44:32Z",
         "git_url": "git://github.com/paulbradish/awesome-digital-marketing.git",
         "ssh_url": "git@github.com:paulbradish/awesome-digital-marketing.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/paulbradish/awesome-digital-marketing",
         "homepage": "",
         "size": 1731,
-        "stargazers_count": 262,
-        "watchers_count": 262,
+        "stargazers_count": 330,
+        "watchers_count": 330,
         "language": null,
         "has_issues": false,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 41,
+        "forks_count": 104,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 62,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -117,16 +117,9 @@
             "seotools"
         ],
         "visibility": "public",
-        "forks": 41,
-        "open_issues": 9,
-        "watchers": 262,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 104,
+        "open_issues": 62,
+        "watchers": 330,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/42YerevanProjects/push_swap/releases{/id}",
         "deployments_url": "https://api.github.com/repos/42YerevanProjects/push_swap/deployments",
         "created_at": "2021-07-24T20:17:55Z",
-        "updated_at": "2026-02-14T03:57:04Z",
+        "updated_at": "2026-12-04T01:44:12Z",
         "pushed_at": "2024-06-28T12:35:48Z",
         "git_url": "git://github.com/42YerevanProjects/push_swap.git",
         "ssh_url": "git@github.com:42YerevanProjects/push_swap.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/42YerevanProjects/push_swap",
         "homepage": "",
         "size": 23373,
-        "stargazers_count": 73,
-        "watchers_count": 73,
+        "stargazers_count": 74,
+        "watchers_count": 74,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 7,
+        "forks_count": 8,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -105,16 +105,9 @@
             "stacks"
         ],
         "visibility": "public",
-        "forks": 7,
+        "forks": 8,
         "open_issues": 1,
-        "watchers": 73,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 74,
+        "default_branch": "master"
     }
 }

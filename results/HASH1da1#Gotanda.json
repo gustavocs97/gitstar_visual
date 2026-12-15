@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/HASH1da1/Gotanda/releases{/id}",
         "deployments_url": "https://api.github.com/repos/HASH1da1/Gotanda/deployments",
         "created_at": "2019-04-18T04:55:23Z",
-        "updated_at": "2026-02-05T09:23:50Z",
+        "updated_at": "2026-10-08T17:56:30Z",
         "pushed_at": "2023-10-11T11:37:48Z",
         "git_url": "git://github.com/HASH1da1/Gotanda.git",
         "ssh_url": "git@github.com:HASH1da1/Gotanda.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/HASH1da1/Gotanda",
         "homepage": "",
         "size": 209,
-        "stargazers_count": 195,
-        "watchers_count": 195,
+        "stargazers_count": 193,
+        "watchers_count": 193,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 23,
+        "forks_count": 22,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "security-tools"
         ],
         "visibility": "public",
-        "forks": 23,
+        "forks": 22,
         "open_issues": 3,
-        "watchers": 195,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 193,
+        "default_branch": "master"
     }
 }

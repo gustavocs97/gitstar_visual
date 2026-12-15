@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/phibr0/obsidian-charts/releases{/id}",
         "deployments_url": "https://api.github.com/repos/phibr0/obsidian-charts/deployments",
         "created_at": "2020-12-27T19:48:56Z",
-        "updated_at": "2026-02-26T03:21:30Z",
+        "updated_at": "2026-11-26T15:53:36Z",
         "pushed_at": "2024-06-19T12:25:23Z",
         "git_url": "git://github.com/phibr0/obsidian-charts.git",
         "ssh_url": "git@github.com:phibr0/obsidian-charts.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/phibr0/obsidian-charts",
         "homepage": "https://charts.phib.ro/",
         "size": 854,
-        "stargazers_count": 754,
-        "watchers_count": 754,
+        "stargazers_count": 810,
+        "watchers_count": 810,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 42,
+        "forks_count": 56,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 77,
+        "open_issues_count": 87,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -108,16 +108,9 @@
             "obsidian-plugin"
         ],
         "visibility": "public",
-        "forks": 42,
-        "open_issues": 77,
-        "watchers": 754,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 56,
+        "open_issues": 87,
+        "watchers": 810,
+        "default_branch": "master"
     }
 }

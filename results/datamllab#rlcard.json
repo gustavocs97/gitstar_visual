@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/datamllab/rlcard/releases{/id}",
         "deployments_url": "https://api.github.com/repos/datamllab/rlcard/deployments",
         "created_at": "2019-09-05T12:48:01Z",
-        "updated_at": "2026-02-28T03:37:46Z",
+        "updated_at": "2026-12-12T12:05:15Z",
         "pushed_at": "2024-06-26T23:01:52Z",
         "git_url": "git://github.com/datamllab/rlcard.git",
         "ssh_url": "git@github.com:datamllab/rlcard.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/datamllab/rlcard",
         "homepage": "http://www.rlcard.org",
         "size": 8621,
-        "stargazers_count": 3407,
-        "watchers_count": 3407,
+        "stargazers_count": 3592,
+        "watchers_count": 3592,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 730,
+        "forks_count": 753,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 78,
+        "open_issues_count": 83,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -123,16 +123,9 @@
             "uno"
         ],
         "visibility": "public",
-        "forks": 730,
-        "open_issues": 78,
-        "watchers": 3407,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 753,
+        "open_issues": 83,
+        "watchers": 3592,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Laaouatni/w11CSS/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Laaouatni/w11CSS/deployments",
         "created_at": "2021-11-27T16:10:07Z",
-        "updated_at": "2026-02-13T13:59:07Z",
+        "updated_at": "2026-11-30T16:58:53Z",
         "pushed_at": "2024-12-05T16:10:17Z",
         "git_url": "git://github.com/Laaouatni/w11CSS.git",
         "ssh_url": "git@github.com:Laaouatni/w11CSS.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Laaouatni/w11CSS",
         "homepage": "https://w11-clone.vercel.app",
         "size": 2857,
-        "stargazers_count": 124,
-        "watchers_count": 124,
+        "stargazers_count": 134,
+        "watchers_count": 134,
         "language": "HTML",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 27,
+        "forks_count": 31,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 3,
+        "open_issues_count": 0,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,16 +125,9 @@
             "windows11-web"
         ],
         "visibility": "public",
-        "forks": 27,
-        "open_issues": 3,
-        "watchers": 124,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 31,
+        "open_issues": 0,
+        "watchers": 134,
+        "default_branch": "main"
     }
 }

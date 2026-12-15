@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NVIDIA/nvidia-docker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NVIDIA/nvidia-docker/deployments",
         "created_at": "2015-11-04T18:04:49Z",
-        "updated_at": "2026-03-03T02:59:09Z",
+        "updated_at": "2026-12-14T22:20:24Z",
         "pushed_at": "2023-12-06T09:16:49Z",
         "git_url": "git://github.com/NVIDIA/nvidia-docker.git",
         "ssh_url": "git@github.com:NVIDIA/nvidia-docker.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/NVIDIA/nvidia-docker",
         "homepage": "",
         "size": 19849,
-        "stargazers_count": 17505,
-        "watchers_count": 17505,
+        "stargazers_count": 17646,
+        "watchers_count": 17646,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 2047,
+        "forks_count": 2054,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,16 +109,9 @@
             "nvidia-docker"
         ],
         "visibility": "public",
-        "forks": 2047,
+        "forks": 2054,
         "open_issues": 0,
-        "watchers": 17505,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 17646,
+        "default_branch": "main"
     }
 }

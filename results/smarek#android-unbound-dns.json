@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/smarek/android-unbound-dns/releases{/id}",
         "deployments_url": "https://api.github.com/repos/smarek/android-unbound-dns/deployments",
         "created_at": "2015-08-11T10:51:13Z",
-        "updated_at": "2025-10-05T06:48:03Z",
+        "updated_at": "2026-08-21T20:16:56Z",
         "pushed_at": "2021-11-02T16:03:20Z",
         "git_url": "git://github.com/smarek/android-unbound-dns.git",
         "ssh_url": "git@github.com:smarek/android-unbound-dns.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/smarek/android-unbound-dns",
         "homepage": "",
         "size": 9404,
-        "stargazers_count": 38,
-        "watchers_count": 38,
+        "stargazers_count": 42,
+        "watchers_count": 42,
         "language": "Java",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 16,
         "open_issues": 10,
-        "watchers": 38,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 42,
+        "default_branch": "master"
     }
 }

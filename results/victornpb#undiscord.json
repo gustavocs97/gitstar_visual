@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/victornpb/undiscord/releases{/id}",
         "deployments_url": "https://api.github.com/repos/victornpb/undiscord/deployments",
         "created_at": "2019-08-21T04:10:31Z",
-        "updated_at": "2026-03-02T19:22:52Z",
+        "updated_at": "2026-12-14T21:50:02Z",
         "pushed_at": "2025-12-22T13:59:45Z",
         "git_url": "git://github.com/victornpb/undiscord.git",
         "ssh_url": "git@github.com:victornpb/undiscord.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/victornpb/undiscord",
         "homepage": "https://victornpb.github.io/undiscord",
         "size": 1059,
-        "stargazers_count": 6410,
-        "watchers_count": 6410,
+        "stargazers_count": 6686,
+        "watchers_count": 6686,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 762,
+        "forks_count": 777,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 106,
+        "open_issues_count": 124,
         "license": {
             "key": "other",
             "name": "Other",
@@ -115,16 +115,9 @@
             "userscript"
         ],
         "visibility": "public",
-        "forks": 762,
-        "open_issues": 106,
-        "watchers": 6410,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 777,
+        "open_issues": 124,
+        "watchers": 6686,
+        "default_branch": "master"
     }
 }

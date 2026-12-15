@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/RyanNielson/awesome-unity/releases{/id}",
         "deployments_url": "https://api.github.com/repos/RyanNielson/awesome-unity/deployments",
         "created_at": "2014-07-25T01:22:07Z",
-        "updated_at": "2026-03-01T18:22:57Z",
+        "updated_at": "2026-12-14T22:58:18Z",
         "pushed_at": "2025-01-22T15:47:15Z",
         "git_url": "git://github.com/RyanNielson/awesome-unity.git",
         "ssh_url": "git@github.com:RyanNielson/awesome-unity.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/RyanNielson/awesome-unity",
         "homepage": "",
         "size": 145,
-        "stargazers_count": 7050,
-        "watchers_count": 7050,
+        "stargazers_count": 7083,
+        "watchers_count": 7083,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 732,
+        "forks_count": 739,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
-        "open_issues_count": 24,
+        "open_issues_count": 23,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -108,16 +108,9 @@
             "unity"
         ],
         "visibility": "public",
-        "forks": 732,
-        "open_issues": 24,
-        "watchers": 7050,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 739,
+        "open_issues": 23,
+        "watchers": 7083,
+        "default_branch": "master"
     }
 }

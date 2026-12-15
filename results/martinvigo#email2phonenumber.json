@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/martinvigo/email2phonenumber/releases{/id}",
         "deployments_url": "https://api.github.com/repos/martinvigo/email2phonenumber/deployments",
         "created_at": "2019-03-17T23:46:28Z",
-        "updated_at": "2026-03-02T04:37:27Z",
+        "updated_at": "2026-12-14T18:37:19Z",
         "pushed_at": "2024-07-26T21:09:58Z",
         "git_url": "git://github.com/martinvigo/email2phonenumber.git",
         "ssh_url": "git@github.com:martinvigo/email2phonenumber.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/martinvigo/email2phonenumber",
         "homepage": "https://www.martinvigo.com/email2phonenumber",
         "size": 67,
-        "stargazers_count": 2600,
-        "watchers_count": 2600,
+        "stargazers_count": 2855,
+        "watchers_count": 2855,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 301,
+        "forks_count": 318,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "privacy"
         ],
         "visibility": "public",
-        "forks": 301,
+        "forks": 318,
         "open_issues": 9,
-        "watchers": 2600,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2855,
+        "default_branch": "master"
     }
 }

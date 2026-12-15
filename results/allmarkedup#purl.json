@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/allmarkedup/purl/releases{/id}",
         "deployments_url": "https://api.github.com/repos/allmarkedup/purl/deployments",
         "created_at": "2010-08-22T12:08:06Z",
-        "updated_at": "2026-02-22T08:53:57Z",
+        "updated_at": "2026-12-01T12:56:22Z",
         "pushed_at": "2023-10-02T09:37:40Z",
         "git_url": "git://github.com/allmarkedup/purl.git",
         "ssh_url": "git@github.com:allmarkedup/purl.git",
@@ -76,18 +76,18 @@
         "svn_url": "https://github.com/allmarkedup/purl",
         "homepage": "",
         "size": 57,
-        "stargazers_count": 1844,
-        "watchers_count": 1844,
+        "stargazers_count": 1840,
+        "watchers_count": 1840,
         "language": "JavaScript",
         "has_issues": false,
         "has_projects": true,
-        "has_downloads": true,
-        "has_wiki": true,
+        "has_downloads": false,
+        "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 385,
+        "forks_count": 375,
         "mirror_url": null,
-        "archived": false,
+        "archived": true,
         "disabled": false,
         "open_issues_count": 34,
         "license": {
@@ -104,16 +104,9 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 385,
+        "forks": 375,
         "open_issues": 34,
-        "watchers": 1844,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1840,
+        "default_branch": "master"
     }
 }

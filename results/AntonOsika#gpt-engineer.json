@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/AntonOsika/gpt-engineer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/AntonOsika/gpt-engineer/deployments",
         "created_at": "2023-04-29T12:52:15Z",
-        "updated_at": "2026-03-03T01:40:08Z",
+        "updated_at": "2026-12-14T23:37:16Z",
         "pushed_at": "2025-05-14T10:15:10Z",
         "git_url": "git://github.com/AntonOsika/gpt-engineer.git",
         "ssh_url": "git@github.com:AntonOsika/gpt-engineer.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/AntonOsika/gpt-engineer",
         "homepage": "",
         "size": 20474,
-        "stargazers_count": 55212,
-        "watchers_count": 55212,
+        "stargazers_count": 54914,
+        "watchers_count": 54914,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 7319,
+        "forks_count": 7237,
         "mirror_url": null,
-        "archived": false,
+        "archived": true,
         "disabled": false,
-        "open_issues_count": 66,
+        "open_issues_count": 68,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,16 +115,9 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 7319,
-        "open_issues": 66,
-        "watchers": 55212,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 7237,
+        "open_issues": 68,
+        "watchers": 54914,
+        "default_branch": "main"
     }
 }

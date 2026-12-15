@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sc1341/InstagramOSINT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sc1341/InstagramOSINT/deployments",
         "created_at": "2019-07-08T00:19:34Z",
-        "updated_at": "2026-02-26T12:04:30Z",
+        "updated_at": "2026-12-11T17:07:12Z",
         "pushed_at": "2024-06-08T14:28:39Z",
         "git_url": "git://github.com/sc1341/InstagramOSINT.git",
         "ssh_url": "git@github.com:sc1341/InstagramOSINT.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/sc1341/InstagramOSINT",
         "homepage": "",
         "size": 23,
-        "stargazers_count": 1519,
-        "watchers_count": 1519,
+        "stargazers_count": 1721,
+        "watchers_count": 1721,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 257,
+        "forks_count": 275,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,16 +109,9 @@
             "osinttool"
         ],
         "visibility": "public",
-        "forks": 257,
+        "forks": 275,
         "open_issues": 0,
-        "watchers": 1519,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1721,
+        "default_branch": "master"
     }
 }

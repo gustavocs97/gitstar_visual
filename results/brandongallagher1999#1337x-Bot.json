@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/brandongallagher1999/1337x-Bot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/brandongallagher1999/1337x-Bot/deployments",
         "created_at": "2020-07-16T21:58:25Z",
-        "updated_at": "2026-01-09T07:29:28Z",
+        "updated_at": "2026-12-08T17:07:18Z",
         "pushed_at": "2023-06-13T10:00:26Z",
         "git_url": "git://github.com/brandongallagher1999/1337x-Bot.git",
         "ssh_url": "git@github.com:brandongallagher1999/1337x-Bot.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/brandongallagher1999/1337x-Bot",
         "homepage": "",
         "size": 2007,
-        "stargazers_count": 64,
-        "watchers_count": 64,
+        "stargazers_count": 63,
+        "watchers_count": 63,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -114,14 +114,7 @@
         "visibility": "public",
         "forks": 3,
         "open_issues": 11,
-        "watchers": 64,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 63,
+        "default_branch": "master"
     }
 }

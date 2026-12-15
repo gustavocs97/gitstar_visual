@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/thewhiteh4t/nexfil/releases{/id}",
         "deployments_url": "https://api.github.com/repos/thewhiteh4t/nexfil/deployments",
         "created_at": "2021-05-21T15:47:13Z",
-        "updated_at": "2026-03-03T02:19:07Z",
+        "updated_at": "2026-12-14T22:02:22Z",
         "pushed_at": "2023-09-30T04:43:12Z",
         "git_url": "git://github.com/thewhiteh4t/nexfil.git",
         "ssh_url": "git@github.com:thewhiteh4t/nexfil.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/thewhiteh4t/nexfil",
         "homepage": "",
         "size": 68,
-        "stargazers_count": 2487,
-        "watchers_count": 2487,
+        "stargazers_count": 2658,
+        "watchers_count": 2658,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 247,
+        "forks_count": 256,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 8,
+        "open_issues_count": 9,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,16 +111,9 @@
             "username"
         ],
         "visibility": "public",
-        "forks": 247,
-        "open_issues": 8,
-        "watchers": 2487,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 256,
+        "open_issues": 9,
+        "watchers": 2658,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MrMicky-FR/UltimateTNT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MrMicky-FR/UltimateTNT/deployments",
         "created_at": "2018-01-01T00:29:25Z",
-        "updated_at": "2024-07-24T07:25:50Z",
+        "updated_at": "2026-08-20T23:45:42Z",
         "pushed_at": "2023-02-26T10:46:57Z",
         "git_url": "git://github.com/MrMicky-FR/UltimateTNT.git",
         "ssh_url": "git@github.com:MrMicky-FR/UltimateTNT.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/MrMicky-FR/UltimateTNT",
         "homepage": "https://www.spigotmc.org/resources/ultimatetnt.49388/",
         "size": 70,
-        "stargazers_count": 9,
-        "watchers_count": 9,
+        "stargazers_count": 10,
+        "watchers_count": 10,
         "language": "Java",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 9,
+        "forks_count": 8,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,16 +109,9 @@
             "tnt"
         ],
         "visibility": "public",
-        "forks": 9,
+        "forks": 8,
         "open_issues": 0,
-        "watchers": 9,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 10,
+        "default_branch": "master"
     }
 }

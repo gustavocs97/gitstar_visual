@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jgigault/42FileChecker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jgigault/42FileChecker/deployments",
         "created_at": "2014-11-24T14:41:10Z",
-        "updated_at": "2026-02-24T08:45:23Z",
+        "updated_at": "2026-11-19T19:24:18Z",
         "pushed_at": "2019-10-12T14:11:35Z",
         "git_url": "git://github.com/jgigault/42FileChecker.git",
         "ssh_url": "git@github.com:jgigault/42FileChecker.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/jgigault/42FileChecker",
         "homepage": "",
         "size": 521,
-        "stargazers_count": 322,
-        "watchers_count": 322,
+        "stargazers_count": 320,
+        "watchers_count": 320,
         "language": "Shell",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 56,
+        "forks_count": 57,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "shell"
         ],
         "visibility": "public",
-        "forks": 56,
+        "forks": 57,
         "open_issues": 20,
-        "watchers": 322,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 320,
+        "default_branch": "master"
     }
 }

@@ -1,1 +1,3 @@
 .env
+.cache_paginas/
+.DS_Store

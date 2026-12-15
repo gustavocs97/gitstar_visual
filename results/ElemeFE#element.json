@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ElemeFE/element/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ElemeFE/element/deployments",
         "created_at": "2016-09-03T06:19:26Z",
-        "updated_at": "2026-03-02T14:48:05Z",
+        "updated_at": "2026-12-14T16:32:45Z",
         "pushed_at": "2024-08-20T07:40:13Z",
         "git_url": "git://github.com/ElemeFE/element.git",
         "ssh_url": "git@github.com:ElemeFE/element.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/ElemeFE/element",
         "homepage": "https://element.eleme.io/",
         "size": 93346,
-        "stargazers_count": 54207,
-        "watchers_count": 54207,
+        "stargazers_count": 53948,
+        "watchers_count": 53948,
         "language": "Vue",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 14552,
+        "forks_count": 14323,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2966,
+        "open_issues_count": 2973,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -112,16 +112,9 @@
             "vuejs"
         ],
         "visibility": "public",
-        "forks": 14552,
-        "open_issues": 2966,
-        "watchers": 54207,
-        "default_branch": "dev",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 14323,
+        "open_issues": 2973,
+        "watchers": 53948,
+        "default_branch": "dev"
     }
 }

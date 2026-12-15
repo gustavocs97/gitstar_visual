@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mlabonne/llm-course/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mlabonne/llm-course/deployments",
         "created_at": "2023-06-17T22:16:25Z",
-        "updated_at": "2026-03-03T03:13:29Z",
+        "updated_at": "2026-12-15T00:55:42Z",
         "pushed_at": "2026-02-05T13:09:26Z",
         "git_url": "git://github.com/mlabonne/llm-course.git",
         "ssh_url": "git@github.com:mlabonne/llm-course.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/mlabonne/llm-course",
         "homepage": "https://mlabonne.github.io/blog/",
         "size": 7637,
-        "stargazers_count": 75960,
-        "watchers_count": 75960,
+        "stargazers_count": 85731,
+        "watchers_count": 85731,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 8762,
+        "forks_count": 9970,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 76,
+        "open_issues_count": 92,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -110,16 +110,9 @@
             "roadmap"
         ],
         "visibility": "public",
-        "forks": 8762,
-        "open_issues": 76,
-        "watchers": 75960,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 9970,
+        "open_issues": 92,
+        "watchers": 85731,
+        "default_branch": "main"
     }
 }

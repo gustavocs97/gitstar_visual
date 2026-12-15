@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/eddiesigner/sketch-map-generator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/eddiesigner/sketch-map-generator/deployments",
         "created_at": "2016-12-22T04:47:10Z",
-        "updated_at": "2026-03-02T13:25:35Z",
+        "updated_at": "2026-11-19T22:56:59Z",
         "pushed_at": "2023-03-05T01:12:19Z",
         "git_url": "git://github.com/eddiesigner/sketch-map-generator.git",
         "ssh_url": "git@github.com:eddiesigner/sketch-map-generator.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/eddiesigner/sketch-map-generator",
         "homepage": "",
         "size": 32869,
-        "stargazers_count": 853,
-        "watchers_count": 853,
+        "stargazers_count": 847,
+        "watchers_count": 847,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 45,
+        "forks_count": 44,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,16 +111,9 @@
             "sketchapp"
         ],
         "visibility": "public",
-        "forks": 45,
+        "forks": 44,
         "open_issues": 9,
-        "watchers": 853,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 847,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/the-paperless-project/paperless/releases{/id}",
         "deployments_url": "https://api.github.com/repos/the-paperless-project/paperless/deployments",
         "created_at": "2015-12-20T12:54:28Z",
-        "updated_at": "2026-03-01T09:18:14Z",
+        "updated_at": "2026-12-14T22:37:09Z",
         "pushed_at": "2021-04-06T20:00:58Z",
         "git_url": "git://github.com/the-paperless-project/paperless.git",
         "ssh_url": "git@github.com:the-paperless-project/paperless.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/the-paperless-project/paperless",
         "homepage": "",
         "size": 7281,
-        "stargazers_count": 7925,
-        "watchers_count": 7925,
+        "stargazers_count": 7907,
+        "watchers_count": 7907,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 501,
+        "forks_count": 495,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -110,16 +110,9 @@
             "search"
         ],
         "visibility": "public",
-        "forks": 501,
+        "forks": 495,
         "open_issues": 177,
-        "watchers": 7925,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 7907,
+        "default_branch": "master"
     }
 }

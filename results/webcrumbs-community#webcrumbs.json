@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/webcrumbs-community/webcrumbs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/webcrumbs-community/webcrumbs/deployments",
         "created_at": "2023-09-13T12:33:12Z",
-        "updated_at": "2026-02-25T13:33:52Z",
+        "updated_at": "2026-12-06T14:09:00Z",
         "pushed_at": "2025-09-22T00:07:13Z",
         "git_url": "git://github.com/webcrumbs-community/webcrumbs.git",
         "ssh_url": "git@github.com:webcrumbs-community/webcrumbs.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/webcrumbs-community/webcrumbs",
         "homepage": "https://webcrumbs.ai",
         "size": 144608,
-        "stargazers_count": 1802,
-        "watchers_count": 1802,
+        "stargazers_count": 1785,
+        "watchers_count": 1785,
         "language": "Roff",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 159,
+        "forks_count": 151,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,16 +115,9 @@
             "web-development"
         ],
         "visibility": "public",
-        "forks": 159,
+        "forks": 151,
         "open_issues": 0,
-        "watchers": 1802,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1785,
+        "default_branch": "main"
     }
 }

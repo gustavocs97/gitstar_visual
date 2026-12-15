@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Estalions/Chronos/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Estalions/Chronos/deployments",
         "created_at": "2017-08-27T14:58:56Z",
-        "updated_at": "2026-02-16T03:56:05Z",
+        "updated_at": "2026-05-25T02:02:52Z",
         "pushed_at": "2020-11-18T20:14:21Z",
         "git_url": "git://github.com/Estalions/Chronos.git",
         "ssh_url": "git@github.com:Estalions/Chronos.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Estalions/Chronos",
         "homepage": "",
         "size": 2805,
-        "stargazers_count": 15,
-        "watchers_count": 15,
+        "stargazers_count": 16,
+        "watchers_count": 16,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 6,
+        "forks_count": 8,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,16 +106,9 @@
             "open-source"
         ],
         "visibility": "public",
-        "forks": 6,
+        "forks": 8,
         "open_issues": 0,
-        "watchers": 15,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 16,
+        "default_branch": "master"
     }
 }

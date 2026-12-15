@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sham00n/buster/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sham00n/buster/deployments",
         "created_at": "2019-06-03T16:31:38Z",
-        "updated_at": "2026-03-02T20:31:52Z",
+        "updated_at": "2026-12-13T12:53:19Z",
         "pushed_at": "2020-03-26T16:41:38Z",
         "git_url": "git://github.com/sham00n/buster.git",
         "ssh_url": "git@github.com:sham00n/buster.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/sham00n/buster",
         "homepage": "",
         "size": 760,
-        "stargazers_count": 1270,
-        "watchers_count": 1270,
+        "stargazers_count": 1463,
+        "watchers_count": 1463,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 196,
+        "forks_count": 210,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 33,
+        "open_issues_count": 34,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -113,16 +113,9 @@
             "social-accounts"
         ],
         "visibility": "public",
-        "forks": 196,
-        "open_issues": 33,
-        "watchers": 1270,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 210,
+        "open_issues": 34,
+        "watchers": 1463,
+        "default_branch": "master"
     }
 }

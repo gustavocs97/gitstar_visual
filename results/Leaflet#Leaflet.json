@@ -28,7 +28,7 @@
             "site_admin": false
         },
         "html_url": "https://github.com/Leaflet/Leaflet",
-        "description": "🍃 JavaScript library for mobile-friendly interactive maps 🇺🇦",
+        "description": "🍃 number one JavaScript library for interactive maps 🇺🇦",
         "fork": false,
         "url": "https://api.github.com/repos/Leaflet/Leaflet",
         "forks_url": "https://api.github.com/repos/Leaflet/Leaflet/forks",
@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/Leaflet/Leaflet/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Leaflet/Leaflet/deployments",
         "created_at": "2010-09-22T16:57:44Z",
-        "updated_at": "2026-03-03T02:46:10Z",
-        "pushed_at": "2026-03-02T13:34:25Z",
+        "updated_at": "2026-12-14T21:18:40Z",
+        "pushed_at": "2026-12-13T19:42:09Z",
         "git_url": "git://github.com/Leaflet/Leaflet.git",
         "ssh_url": "git@github.com:Leaflet/Leaflet.git",
         "clone_url": "https://github.com/Leaflet/Leaflet.git",
         "svn_url": "https://github.com/Leaflet/Leaflet",
         "homepage": "https://leafletjs.com",
-        "size": 59889,
-        "stargazers_count": 44581,
-        "watchers_count": 44581,
+        "size": 62177,
+        "stargazers_count": 46071,
+        "watchers_count": 46071,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 6093,
+        "forks_count": 6303,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 564,
+        "open_issues_count": 213,
         "license": {
             "key": "bsd-2-clause",
             "name": "BSD 2-Clause \"Simplified\" License",
@@ -108,16 +108,9 @@
             "maps"
         ],
         "visibility": "public",
-        "forks": 6093,
-        "open_issues": 564,
-        "watchers": 44581,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 6303,
+        "open_issues": 213,
+        "watchers": 46071,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/FeezyHendrix/Insta-mass-account-creator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/FeezyHendrix/Insta-mass-account-creator/deployments",
         "created_at": "2017-11-30T09:11:31Z",
-        "updated_at": "2026-02-24T07:28:09Z",
+        "updated_at": "2026-12-08T04:11:00Z",
         "pushed_at": "2024-07-08T11:22:46Z",
         "git_url": "git://github.com/FeezyHendrix/Insta-mass-account-creator.git",
         "ssh_url": "git@github.com:FeezyHendrix/Insta-mass-account-creator.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/FeezyHendrix/Insta-mass-account-creator",
         "homepage": "",
         "size": 15283,
-        "stargazers_count": 1194,
-        "watchers_count": 1194,
+        "stargazers_count": 1198,
+        "watchers_count": 1198,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 370,
+        "forks_count": 366,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
-        "open_issues_count": 77,
+        "open_issues_count": 76,
         "license": {
             "key": "other",
             "name": "Other",
@@ -119,16 +119,9 @@
             "request"
         ],
         "visibility": "public",
-        "forks": 370,
-        "open_issues": 77,
-        "watchers": 1194,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 366,
+        "open_issues": 76,
+        "watchers": 1198,
+        "default_branch": "master"
     }
 }

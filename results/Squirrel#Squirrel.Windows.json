@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Squirrel/Squirrel.Windows/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Squirrel/Squirrel.Windows/deployments",
         "created_at": "2014-07-28T10:10:39Z",
-        "updated_at": "2026-03-02T07:23:43Z",
+        "updated_at": "2026-12-14T03:02:42Z",
         "pushed_at": "2024-07-24T10:06:45Z",
         "git_url": "git://github.com/Squirrel/Squirrel.Windows.git",
         "ssh_url": "git@github.com:Squirrel/Squirrel.Windows.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Squirrel/Squirrel.Windows",
         "homepage": "",
         "size": 84664,
-        "stargazers_count": 7890,
-        "watchers_count": 7890,
+        "stargazers_count": 8001,
+        "watchers_count": 8001,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1046,
+        "forks_count": 1045,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 422,
+        "open_issues_count": 423,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 1046,
-        "open_issues": 422,
-        "watchers": 7890,
-        "default_branch": "develop",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1045,
+        "open_issues": 423,
+        "watchers": 8001,
+        "default_branch": "develop"
     }
 }

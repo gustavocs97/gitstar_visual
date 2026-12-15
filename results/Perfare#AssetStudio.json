@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Perfare/AssetStudio/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Perfare/AssetStudio/deployments",
         "created_at": "2016-08-02T11:59:11Z",
-        "updated_at": "2026-03-01T20:51:59Z",
+        "updated_at": "2026-12-14T21:45:55Z",
         "pushed_at": "2022-12-08T15:37:37Z",
         "git_url": "git://github.com/Perfare/AssetStudio.git",
         "ssh_url": "git@github.com:Perfare/AssetStudio.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Perfare/AssetStudio",
         "homepage": "",
         "size": 40176,
-        "stargazers_count": 15120,
-        "watchers_count": 15120,
+        "stargazers_count": 15592,
+        "watchers_count": 15592,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2874,
+        "forks_count": 3016,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
-        "open_issues_count": 184,
+        "open_issues_count": 182,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,16 +107,9 @@
             "unity3d"
         ],
         "visibility": "public",
-        "forks": 2874,
-        "open_issues": 184,
-        "watchers": 15120,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 3016,
+        "open_issues": 182,
+        "watchers": 15592,
+        "default_branch": "master"
     }
 }

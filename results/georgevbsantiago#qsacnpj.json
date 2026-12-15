@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/georgevbsantiago/qsacnpj/releases{/id}",
         "deployments_url": "https://api.github.com/repos/georgevbsantiago/qsacnpj/deployments",
         "created_at": "2019-03-26T21:43:38Z",
-        "updated_at": "2026-02-26T20:32:23Z",
+        "updated_at": "2026-11-21T15:50:08Z",
         "pushed_at": "2021-09-18T16:54:05Z",
         "git_url": "git://github.com/georgevbsantiago/qsacnpj.git",
         "ssh_url": "git@github.com:georgevbsantiago/qsacnpj.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/georgevbsantiago/qsacnpj",
         "homepage": "",
         "size": 2970,
-        "stargazers_count": 326,
-        "watchers_count": 326,
+        "stargazers_count": 331,
+        "watchers_count": 331,
         "language": "R",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 78,
+        "forks_count": 76,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,16 +112,9 @@
             "receita-federal"
         ],
         "visibility": "public",
-        "forks": 78,
+        "forks": 76,
         "open_issues": 12,
-        "watchers": 326,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 331,
+        "default_branch": "master"
     }
 }

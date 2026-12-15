@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/seanpm2001/SimZonns/releases{/id}",
         "deployments_url": "https://api.github.com/repos/seanpm2001/SimZonns/deployments",
         "created_at": "2021-06-16T00:00:33Z",
-        "updated_at": "2026-02-13T16:45:16Z",
+        "updated_at": "2026-12-11T17:57:25Z",
         "pushed_at": "2025-09-19T00:43:17Z",
         "git_url": "git://github.com/seanpm2001/SimZonns.git",
         "ssh_url": "git@github.com:seanpm2001/SimZonns.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/seanpm2001/SimZonns",
         "homepage": "https://github.com/seanpm2001/SimZonns",
         "size": 41420,
-        "stargazers_count": 47,
-        "watchers_count": 47,
+        "stargazers_count": 55,
+        "watchers_count": 55,
         "language": "Java",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
@@ -121,14 +121,7 @@
         "visibility": "public",
         "forks": 9,
         "open_issues": 0,
-        "watchers": 47,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 55,
+        "default_branch": "main"
     }
 }

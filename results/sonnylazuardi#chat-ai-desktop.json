@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sonnylazuardi/chat-ai-desktop/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sonnylazuardi/chat-ai-desktop/deployments",
         "created_at": "2022-12-04T07:57:40Z",
-        "updated_at": "2026-02-28T21:05:28Z",
+        "updated_at": "2026-12-12T21:40:28Z",
         "pushed_at": "2023-12-23T19:38:01Z",
         "git_url": "git://github.com/sonnylazuardi/chat-ai-desktop.git",
         "ssh_url": "git@github.com:sonnylazuardi/chat-ai-desktop.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/sonnylazuardi/chat-ai-desktop",
         "homepage": "https://twitter.com/sonnylazuardi/status/1624281443022286848",
         "size": 64461,
-        "stargazers_count": 2011,
-        "watchers_count": 2011,
+        "stargazers_count": 1996,
+        "watchers_count": 1996,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 190,
+        "forks_count": 183,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,16 +119,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 190,
+        "forks": 183,
         "open_issues": 39,
-        "watchers": 2011,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1996,
+        "default_branch": "master"
     }
 }

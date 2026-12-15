@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/m8sec/CrossLinked/releases{/id}",
         "deployments_url": "https://api.github.com/repos/m8sec/CrossLinked/deployments",
         "created_at": "2019-05-16T13:36:36Z",
-        "updated_at": "2026-03-02T13:47:24Z",
+        "updated_at": "2026-12-12T15:44:26Z",
         "pushed_at": "2024-11-26T12:52:16Z",
         "git_url": "git://github.com/m8sec/CrossLinked.git",
         "ssh_url": "git@github.com:m8sec/CrossLinked.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/m8sec/CrossLinked",
         "homepage": "",
         "size": 89,
-        "stargazers_count": 1476,
-        "watchers_count": 1476,
+        "stargazers_count": 1663,
+        "watchers_count": 1663,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 216,
+        "forks_count": 232,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 8,
+        "open_issues_count": 12,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -113,16 +113,9 @@
             "webscraping"
         ],
         "visibility": "public",
-        "forks": 216,
-        "open_issues": 8,
-        "watchers": 1476,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 232,
+        "open_issues": 12,
+        "watchers": 1663,
+        "default_branch": "master"
     }
 }

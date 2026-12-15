@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/graniet/operative-framework/releases{/id}",
         "deployments_url": "https://api.github.com/repos/graniet/operative-framework/deployments",
         "created_at": "2017-01-03T08:38:59Z",
-        "updated_at": "2026-02-27T18:59:56Z",
+        "updated_at": "2026-12-06T01:40:41Z",
         "pushed_at": "2025-05-17T19:00:09Z",
         "git_url": "git://github.com/graniet/operative-framework.git",
         "ssh_url": "git@github.com:graniet/operative-framework.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/graniet/operative-framework",
         "homepage": "",
         "size": 6095,
-        "stargazers_count": 741,
-        "watchers_count": 741,
+        "stargazers_count": 757,
+        "watchers_count": 757,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 166,
+        "forks_count": 162,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,16 +116,9 @@
             "whatsapp-web"
         ],
         "visibility": "public",
-        "forks": 166,
+        "forks": 162,
         "open_issues": 1,
-        "watchers": 741,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 757,
+        "default_branch": "master"
     }
 }

@@ -81,11 +81,11 @@
         "language": "PHP",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 40,
+        "forks_count": 42,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,16 +119,9 @@
             "sdk"
         ],
         "visibility": "public",
-        "forks": 40,
+        "forks": 42,
         "open_issues": 0,
         "watchers": 20,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

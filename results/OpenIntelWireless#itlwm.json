@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OpenIntelWireless/itlwm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OpenIntelWireless/itlwm/deployments",
         "created_at": "2020-02-19T16:04:41Z",
-        "updated_at": "2026-03-01T15:47:53Z",
+        "updated_at": "2026-12-13T06:22:15Z",
         "pushed_at": "2024-07-12T06:17:00Z",
         "git_url": "git://github.com/OpenIntelWireless/itlwm.git",
         "ssh_url": "git@github.com:OpenIntelWireless/itlwm.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/OpenIntelWireless/itlwm",
         "homepage": "https://OpenIntelWireless.github.io/itlwm/",
         "size": 32418,
-        "stargazers_count": 7103,
-        "watchers_count": 7103,
+        "stargazers_count": 7127,
+        "watchers_count": 7127,
         "language": "C",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 706,
+        "forks_count": 746,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 58,
+        "open_issues_count": 80,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -110,16 +110,9 @@
             "macos"
         ],
         "visibility": "public",
-        "forks": 706,
-        "open_issues": 58,
-        "watchers": 7103,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 746,
+        "open_issues": 80,
+        "watchers": 7127,
+        "default_branch": "master"
     }
 }

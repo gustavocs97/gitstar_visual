@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/11cafe/jaaz/releases{/id}",
         "deployments_url": "https://api.github.com/repos/11cafe/jaaz/deployments",
         "created_at": "2025-06-01T14:53:08Z",
-        "updated_at": "2026-03-03T03:04:46Z",
+        "updated_at": "2026-12-14T15:49:17Z",
         "pushed_at": "2026-03-02T03:46:42Z",
         "git_url": "git://github.com/11cafe/jaaz.git",
         "ssh_url": "git@github.com:11cafe/jaaz.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/11cafe/jaaz",
         "homepage": "https://jaaz.app",
         "size": 12342,
-        "stargazers_count": 5925,
-        "watchers_count": 5925,
+        "stargazers_count": 6774,
+        "watchers_count": 6774,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 566,
+        "forks_count": 672,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 45,
+        "open_issues_count": 54,
         "license": {
             "key": "other",
             "name": "Other",
@@ -116,16 +116,9 @@
             "stable-diffusion"
         ],
         "visibility": "public",
-        "forks": 566,
-        "open_issues": 45,
-        "watchers": 5925,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 672,
+        "open_issues": 54,
+        "watchers": 6774,
+        "default_branch": "main"
     }
 }

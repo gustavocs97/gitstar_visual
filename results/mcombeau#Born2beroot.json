@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mcombeau/Born2beroot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mcombeau/Born2beroot/deployments",
         "created_at": "2022-03-05T13:36:37Z",
-        "updated_at": "2026-02-23T16:59:54Z",
+        "updated_at": "2026-11-11T10:21:30Z",
         "pushed_at": "2024-11-30T15:07:43Z",
         "git_url": "git://github.com/mcombeau/Born2beroot.git",
         "ssh_url": "git@github.com:mcombeau/Born2beroot.git",
@@ -81,7 +81,7 @@
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -113,13 +113,6 @@
         "forks": 11,
         "open_issues": 0,
         "watchers": 42,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "main"
     }
 }

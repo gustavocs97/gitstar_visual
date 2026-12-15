@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/jquery/jquery/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jquery/jquery/deployments",
         "created_at": "2009-04-03T15:20:14Z",
-        "updated_at": "2026-03-03T02:47:23Z",
-        "pushed_at": "2026-03-02T18:14:17Z",
+        "updated_at": "2026-12-15T01:57:03Z",
+        "pushed_at": "2026-12-07T23:02:18Z",
         "git_url": "git://github.com/jquery/jquery.git",
         "ssh_url": "git@github.com:jquery/jquery.git",
         "clone_url": "https://github.com/jquery/jquery.git",
         "svn_url": "https://github.com/jquery/jquery",
         "homepage": "https://jquery.com",
-        "size": 35851,
-        "stargazers_count": 59846,
-        "watchers_count": 59846,
+        "size": 36857,
+        "stargazers_count": 60061,
+        "watchers_count": 60061,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 20476,
+        "forks_count": 20628,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 98,
+        "open_issues_count": 101,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -106,16 +106,9 @@
             "jquery"
         ],
         "visibility": "public",
-        "forks": 20476,
-        "open_issues": 98,
-        "watchers": 59846,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 20628,
+        "open_issues": 101,
+        "watchers": 60061,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/eth0izzle/shhgit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/eth0izzle/shhgit/deployments",
         "created_at": "2019-09-06T01:46:30Z",
-        "updated_at": "2026-03-01T17:33:42Z",
+        "updated_at": "2026-12-14T23:06:13Z",
         "pushed_at": "2025-02-28T15:41:48Z",
         "git_url": "git://github.com/eth0izzle/shhgit.git",
         "ssh_url": "git@github.com:eth0izzle/shhgit.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/eth0izzle/shhgit",
         "homepage": "",
         "size": 3900,
-        "stargazers_count": 3944,
-        "watchers_count": 3944,
+        "stargazers_count": 3995,
+        "watchers_count": 3995,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 482,
+        "forks_count": 472,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 36,
+        "open_issues_count": 33,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -114,16 +114,9 @@
             "security"
         ],
         "visibility": "public",
-        "forks": 482,
-        "open_issues": 36,
-        "watchers": 3944,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 472,
+        "open_issues": 33,
+        "watchers": 3995,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/clovaai/deep-text-recognition-benchmark/releases{/id}",
         "deployments_url": "https://api.github.com/repos/clovaai/deep-text-recognition-benchmark/deployments",
         "created_at": "2019-04-03T07:24:05Z",
-        "updated_at": "2026-03-02T07:48:03Z",
+        "updated_at": "2026-12-09T09:58:26Z",
         "pushed_at": "2024-03-04T10:24:54Z",
         "git_url": "git://github.com/clovaai/deep-text-recognition-benchmark.git",
         "ssh_url": "git@github.com:clovaai/deep-text-recognition-benchmark.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/clovaai/deep-text-recognition-benchmark",
         "homepage": "",
         "size": 3141,
-        "stargazers_count": 3918,
-        "watchers_count": 3918,
+        "stargazers_count": 3934,
+        "watchers_count": 3934,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1131,
+        "forks_count": 1125,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 244,
+        "open_issues_count": 245,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -119,16 +119,9 @@
             "text-recognition"
         ],
         "visibility": "public",
-        "forks": 1131,
-        "open_issues": 244,
-        "watchers": 3918,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1125,
+        "open_issues": 245,
+        "watchers": 3934,
+        "default_branch": "master"
     }
 }

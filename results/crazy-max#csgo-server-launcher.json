@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/crazy-max/csgo-server-launcher/releases{/id}",
         "deployments_url": "https://api.github.com/repos/crazy-max/csgo-server-launcher/deployments",
         "created_at": "2012-08-27T16:15:21Z",
-        "updated_at": "2026-02-05T08:40:57Z",
+        "updated_at": "2026-12-10T01:21:50Z",
         "pushed_at": "2025-02-21T19:39:49Z",
         "git_url": "git://github.com/crazy-max/csgo-server-launcher.git",
         "ssh_url": "git@github.com:crazy-max/csgo-server-launcher.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/crazy-max/csgo-server-launcher",
         "homepage": "",
         "size": 379,
-        "stargazers_count": 591,
-        "watchers_count": 591,
+        "stargazers_count": 589,
+        "watchers_count": 589,
         "language": "Shell",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 117,
+        "forks_count": 115,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,16 +112,9 @@
             "workshop"
         ],
         "visibility": "public",
-        "forks": 117,
+        "forks": 115,
         "open_issues": 2,
-        "watchers": 591,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 589,
+        "default_branch": "master"
     }
 }

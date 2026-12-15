@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/felladrin/linkedin-autoconnect-chrome-extension/releases{/id}",
         "deployments_url": "https://api.github.com/repos/felladrin/linkedin-autoconnect-chrome-extension/deployments",
         "created_at": "2017-01-29T17:04:56Z",
-        "updated_at": "2026-02-23T15:35:04Z",
+        "updated_at": "2026-12-14T22:13:28Z",
         "pushed_at": "2025-03-12T10:29:45Z",
         "git_url": "git://github.com/felladrin/linkedin-autoconnect-chrome-extension.git",
         "ssh_url": "git@github.com:felladrin/linkedin-autoconnect-chrome-extension.git",
@@ -81,11 +81,11 @@
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 64,
+        "forks_count": 66,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -107,16 +107,9 @@
             "linkedin"
         ],
         "visibility": "public",
-        "forks": 64,
+        "forks": 66,
         "open_issues": 0,
         "watchers": 184,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "main"
     }
 }

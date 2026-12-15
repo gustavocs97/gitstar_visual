@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/coursera-dl/coursera-dl/releases{/id}",
         "deployments_url": "https://api.github.com/repos/coursera-dl/coursera-dl/deployments",
         "created_at": "2012-03-21T21:07:15Z",
-        "updated_at": "2026-02-27T12:07:31Z",
+        "updated_at": "2026-12-14T13:39:59Z",
         "pushed_at": "2024-05-11T21:24:57Z",
         "git_url": "git://github.com/coursera-dl/coursera-dl.git",
         "ssh_url": "git@github.com:coursera-dl/coursera-dl.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/coursera-dl/coursera-dl",
         "homepage": "",
         "size": 1808,
-        "stargazers_count": 9626,
-        "watchers_count": 9626,
+        "stargazers_count": 9664,
+        "watchers_count": 9664,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 2254,
+        "forks_count": 2233,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 216,
+        "open_issues_count": 218,
         "license": {
             "key": "lgpl-3.0",
             "name": "GNU Lesser General Public License v3.0",
@@ -114,16 +114,9 @@
             "video-downloader"
         ],
         "visibility": "public",
-        "forks": 2254,
-        "open_issues": 216,
-        "watchers": 9626,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 2233,
+        "open_issues": 218,
+        "watchers": 9664,
+        "default_branch": "master"
     }
 }

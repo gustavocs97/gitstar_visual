@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Chakazul/Lenia/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Chakazul/Lenia/deployments",
         "created_at": "2018-02-25T05:51:46Z",
-        "updated_at": "2026-03-02T17:09:13Z",
+        "updated_at": "2026-12-14T16:38:30Z",
         "pushed_at": "2024-07-19T08:43:34Z",
         "git_url": "git://github.com/Chakazul/Lenia.git",
         "ssh_url": "git@github.com:Chakazul/Lenia.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/Chakazul/Lenia",
         "homepage": "https://chakazul.github.io/Lenia/JavaScript/Lenia.html",
         "size": 41430,
-        "stargazers_count": 3744,
-        "watchers_count": 3744,
+        "stargazers_count": 3913,
+        "watchers_count": 3913,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 239,
+        "forks_count": 257,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 10,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,16 +111,9 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 239,
-        "open_issues": 9,
-        "watchers": 3744,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 257,
+        "open_issues": 10,
+        "watchers": 3913,
+        "default_branch": "master"
     }
 }

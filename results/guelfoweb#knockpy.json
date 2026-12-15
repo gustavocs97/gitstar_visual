@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/guelfoweb/knockpy/releases{/id}",
         "deployments_url": "https://api.github.com/repos/guelfoweb/knockpy/deployments",
         "created_at": "2014-02-11T14:36:13Z",
-        "updated_at": "2026-03-02T10:57:47Z",
+        "updated_at": "2026-12-14T09:20:33Z",
         "pushed_at": "2026-02-19T11:17:32Z",
         "git_url": "git://github.com/guelfoweb/knockpy.git",
         "ssh_url": "git@github.com:guelfoweb/knockpy.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/guelfoweb/knockpy",
         "homepage": "https://github.com/guelfoweb/knockpy",
         "size": 735,
-        "stargazers_count": 4138,
-        "watchers_count": 4138,
+        "stargazers_count": 4211,
+        "watchers_count": 4211,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 883,
+        "forks_count": 870,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 70,
+        "open_issues_count": 72,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -112,16 +112,9 @@
             "subdomain-scanner"
         ],
         "visibility": "public",
-        "forks": 883,
-        "open_issues": 70,
-        "watchers": 4138,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 870,
+        "open_issues": 72,
+        "watchers": 4211,
+        "default_branch": "master"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/omriharel/deej/releases{/id}",
         "deployments_url": "https://api.github.com/repos/omriharel/deej/deployments",
         "created_at": "2020-01-22T23:03:46Z",
-        "updated_at": "2026-03-03T02:06:49Z",
+        "updated_at": "2026-12-14T07:28:07Z",
         "pushed_at": "2024-07-11T05:34:00Z",
         "git_url": "git://github.com/omriharel/deej.git",
         "ssh_url": "git@github.com:omriharel/deej.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/omriharel/deej",
         "homepage": "https://deej.rocks",
         "size": 91729,
-        "stargazers_count": 5386,
-        "watchers_count": 5386,
+        "stargazers_count": 5543,
+        "watchers_count": 5543,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 547,
+        "forks_count": 589,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 39,
+        "open_issues_count": 49,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -112,16 +112,9 @@
             "volume-control"
         ],
         "visibility": "public",
-        "forks": 547,
-        "open_issues": 39,
-        "watchers": 5386,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 589,
+        "open_issues": 49,
+        "watchers": 5543,
+        "default_branch": "master"
     }
 }

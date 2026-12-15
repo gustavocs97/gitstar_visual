@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/chylex/Discord-History-Tracker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/chylex/Discord-History-Tracker/deployments",
         "created_at": "2016-10-22T11:17:56Z",
-        "updated_at": "2026-03-01T16:50:51Z",
+        "updated_at": "2026-12-06T06:01:56Z",
         "pushed_at": "2026-01-29T13:02:47Z",
         "git_url": "git://github.com/chylex/Discord-History-Tracker.git",
         "ssh_url": "git@github.com:chylex/Discord-History-Tracker.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/chylex/Discord-History-Tracker",
         "homepage": "https://dht.chylex.com",
         "size": 15335,
-        "stargazers_count": 561,
-        "watchers_count": 561,
+        "stargazers_count": 598,
+        "watchers_count": 598,
         "language": "C#",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 93,
+        "forks_count": 103,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 15,
+        "open_issues_count": 23,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "discord"
         ],
         "visibility": "public",
-        "forks": 93,
-        "open_issues": 15,
-        "watchers": 561,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 103,
+        "open_issues": 23,
+        "watchers": 598,
+        "default_branch": "master"
     }
 }

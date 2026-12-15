@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/BoyBaykiller/Newtonian-Particle-Simulator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/BoyBaykiller/Newtonian-Particle-Simulator/deployments",
         "created_at": "2021-10-16T14:49:47Z",
-        "updated_at": "2026-01-11T12:55:10Z",
+        "updated_at": "2026-11-04T10:25:46Z",
         "pushed_at": "2024-12-20T03:42:26Z",
         "git_url": "git://github.com/BoyBaykiller/Newtonian-Particle-Simulator.git",
         "ssh_url": "git@github.com:BoyBaykiller/Newtonian-Particle-Simulator.git",
@@ -81,11 +81,11 @@
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 22,
+        "forks_count": 21,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,16 +108,9 @@
             "particlesystem"
         ],
         "visibility": "public",
-        "forks": 22,
+        "forks": 21,
         "open_issues": 0,
         "watchers": 284,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "master"
     }
 }

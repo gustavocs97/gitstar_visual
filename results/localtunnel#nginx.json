@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/localtunnel/nginx/releases{/id}",
         "deployments_url": "https://api.github.com/repos/localtunnel/nginx/deployments",
         "created_at": "2016-07-09T23:28:24Z",
-        "updated_at": "2026-02-03T06:53:56Z",
+        "updated_at": "2026-10-23T09:59:25Z",
         "pushed_at": "2022-04-16T11:38:31Z",
         "git_url": "git://github.com/localtunnel/nginx.git",
         "ssh_url": "git@github.com:localtunnel/nginx.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/localtunnel/nginx",
         "homepage": null,
         "size": 3,
-        "stargazers_count": 152,
-        "watchers_count": 152,
+        "stargazers_count": 149,
+        "watchers_count": 149,
         "language": "Nginx",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 93,
         "open_issues": 3,
-        "watchers": 152,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 149,
+        "default_branch": "master"
     }
 }

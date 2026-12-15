@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/n00py/WPForce/releases{/id}",
         "deployments_url": "https://api.github.com/repos/n00py/WPForce/deployments",
         "created_at": "2016-03-17T21:20:14Z",
-        "updated_at": "2026-03-02T17:08:47Z",
+        "updated_at": "2026-12-06T09:08:25Z",
         "pushed_at": "2021-02-16T23:47:36Z",
         "git_url": "git://github.com/n00py/WPForce.git",
         "ssh_url": "git@github.com:n00py/WPForce.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/n00py/WPForce",
         "homepage": "https://www.n00py.io/2017/03/squeezing-the-juice-out-of-a-compromised-wordpress-server/",
         "size": 142,
-        "stargazers_count": 973,
-        "watchers_count": 973,
+        "stargazers_count": 987,
+        "watchers_count": 987,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 225,
+        "forks_count": 222,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,16 +114,9 @@
             "xss-exploitation"
         ],
         "visibility": "public",
-        "forks": 225,
+        "forks": 222,
         "open_issues": 12,
-        "watchers": 973,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 987,
+        "default_branch": "master"
     }
 }

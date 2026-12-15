@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/SimpleMobileTools/Simple-SMS-Messenger/releases{/id}",
         "deployments_url": "https://api.github.com/repos/SimpleMobileTools/Simple-SMS-Messenger/deployments",
         "created_at": "2020-04-03T07:56:58Z",
-        "updated_at": "2026-02-27T15:31:18Z",
+        "updated_at": "2026-12-12T22:35:18Z",
         "pushed_at": "2024-06-11T10:02:12Z",
         "git_url": "git://github.com/SimpleMobileTools/Simple-SMS-Messenger.git",
         "ssh_url": "git@github.com:SimpleMobileTools/Simple-SMS-Messenger.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/SimpleMobileTools/Simple-SMS-Messenger",
         "homepage": "https://www.simplemobiletools.com",
         "size": 54211,
-        "stargazers_count": 650,
-        "watchers_count": 650,
+        "stargazers_count": 672,
+        "watchers_count": 672,
         "language": "Kotlin",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 235,
+        "forks_count": 229,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 155,
+        "open_issues_count": 154,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -110,16 +110,9 @@
             "sms"
         ],
         "visibility": "public",
-        "forks": 235,
-        "open_issues": 155,
-        "watchers": 650,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 229,
+        "open_issues": 154,
+        "watchers": 672,
+        "default_branch": "master"
     }
 }

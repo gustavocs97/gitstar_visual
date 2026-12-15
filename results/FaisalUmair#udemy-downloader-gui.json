@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/FaisalUmair/udemy-downloader-gui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/FaisalUmair/udemy-downloader-gui/deployments",
         "created_at": "2017-10-27T06:50:49Z",
-        "updated_at": "2026-03-02T12:13:56Z",
+        "updated_at": "2026-12-10T04:00:56Z",
         "pushed_at": "2024-04-06T16:06:13Z",
         "git_url": "git://github.com/FaisalUmair/udemy-downloader-gui.git",
         "ssh_url": "git@github.com:FaisalUmair/udemy-downloader-gui.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/FaisalUmair/udemy-downloader-gui",
         "homepage": null,
         "size": 3773,
-        "stargazers_count": 6249,
-        "watchers_count": 6249,
+        "stargazers_count": 6319,
+        "watchers_count": 6319,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1832,
+        "forks_count": 1975,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
-        "open_issues_count": 418,
+        "open_issues_count": 415,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,16 +115,9 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 1832,
-        "open_issues": 418,
-        "watchers": 6249,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 1975,
+        "open_issues": 415,
+        "watchers": 6319,
+        "default_branch": "master"
     }
 }

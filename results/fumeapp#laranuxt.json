@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fumeapp/laranuxt/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fumeapp/laranuxt/deployments",
         "created_at": "2018-12-22T09:29:12Z",
-        "updated_at": "2026-02-06T02:22:23Z",
+        "updated_at": "2026-12-03T08:32:20Z",
         "pushed_at": "2024-12-10T00:52:11Z",
         "git_url": "git://github.com/fumeapp/laranuxt.git",
         "ssh_url": "git@github.com:fumeapp/laranuxt.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/fumeapp/laranuxt",
         "homepage": "",
         "size": 13145,
-        "stargazers_count": 692,
-        "watchers_count": 692,
+        "stargazers_count": 686,
+        "watchers_count": 686,
         "language": "PHP",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -110,14 +110,7 @@
         "visibility": "public",
         "forks": 132,
         "open_issues": 10,
-        "watchers": 692,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 686,
+        "default_branch": "main"
     }
 }

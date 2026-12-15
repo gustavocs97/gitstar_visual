@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/reiinakano/arbitrary-image-stylization-tfjs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/reiinakano/arbitrary-image-stylization-tfjs/deployments",
         "created_at": "2018-11-13T12:36:03Z",
-        "updated_at": "2026-01-21T02:48:04Z",
+        "updated_at": "2026-12-12T23:07:19Z",
         "pushed_at": "2022-12-03T03:20:33Z",
         "git_url": "git://github.com/reiinakano/arbitrary-image-stylization-tfjs.git",
         "ssh_url": "git@github.com:reiinakano/arbitrary-image-stylization-tfjs.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/reiinakano/arbitrary-image-stylization-tfjs",
         "homepage": "https://reiinakano.github.io/arbitrary-image-stylization-tfjs/",
         "size": 74757,
-        "stargazers_count": 1209,
-        "watchers_count": 1209,
+        "stargazers_count": 1205,
+        "watchers_count": 1205,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 213,
+        "forks_count": 211,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,16 +112,9 @@
             "tensorflow-js"
         ],
         "visibility": "public",
-        "forks": 213,
+        "forks": 211,
         "open_issues": 22,
-        "watchers": 1209,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1205,
+        "default_branch": "master"
     }
 }

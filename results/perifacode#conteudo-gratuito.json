@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/perifacode/conteudo-gratuito/releases{/id}",
         "deployments_url": "https://api.github.com/repos/perifacode/conteudo-gratuito/deployments",
         "created_at": "2020-03-26T18:34:40Z",
-        "updated_at": "2026-02-28T16:02:10Z",
+        "updated_at": "2026-12-07T18:30:49Z",
         "pushed_at": "2024-04-17T11:42:32Z",
         "git_url": "git://github.com/perifacode/conteudo-gratuito.git",
         "ssh_url": "git@github.com:perifacode/conteudo-gratuito.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/perifacode/conteudo-gratuito",
         "homepage": "",
         "size": 999,
-        "stargazers_count": 1852,
-        "watchers_count": 1852,
+        "stargazers_count": 1860,
+        "watchers_count": 1860,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 256,
+        "forks_count": 254,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,16 +108,9 @@
             "livros"
         ],
         "visibility": "public",
-        "forks": 256,
+        "forks": 254,
         "open_issues": 37,
-        "watchers": 1852,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1860,
+        "default_branch": "master"
     }
 }

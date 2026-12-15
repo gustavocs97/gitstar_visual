@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/modin-project/modin/releases{/id}",
         "deployments_url": "https://api.github.com/repos/modin-project/modin/deployments",
         "created_at": "2018-06-21T21:35:05Z",
-        "updated_at": "2026-02-26T09:25:12Z",
+        "updated_at": "2026-12-13T10:18:41Z",
         "pushed_at": "2026-02-10T20:52:42Z",
         "git_url": "git://github.com/modin-project/modin.git",
         "ssh_url": "git@github.com:modin-project/modin.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/modin-project/modin",
         "homepage": "http://modin.readthedocs.io",
         "size": 53839,
-        "stargazers_count": 10362,
-        "watchers_count": 10362,
+        "stargazers_count": 10392,
+        "watchers_count": 10392,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 676,
+        "forks_count": 683,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 709,
+        "open_issues_count": 726,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -114,16 +114,9 @@
             "sql"
         ],
         "visibility": "public",
-        "forks": 676,
-        "open_issues": 709,
-        "watchers": 10362,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 683,
+        "open_issues": 726,
+        "watchers": 10392,
+        "default_branch": "main"
     }
 }

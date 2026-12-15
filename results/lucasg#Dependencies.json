@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lucasg/Dependencies/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lucasg/Dependencies/deployments",
         "created_at": "2017-06-25T15:00:10Z",
-        "updated_at": "2026-03-03T01:41:10Z",
+        "updated_at": "2026-12-14T16:18:55Z",
         "pushed_at": "2024-05-15T00:55:24Z",
         "git_url": "git://github.com/lucasg/Dependencies.git",
         "ssh_url": "git@github.com:lucasg/Dependencies.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/lucasg/Dependencies",
         "homepage": "",
         "size": 15341,
-        "stargazers_count": 11213,
-        "watchers_count": 11213,
+        "stargazers_count": 11998,
+        "watchers_count": 11998,
         "language": "C#",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 906,
+        "forks_count": 959,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 140,
+        "open_issues_count": 142,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "wpf"
         ],
         "visibility": "public",
-        "forks": 906,
-        "open_issues": 140,
-        "watchers": 11213,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 959,
+        "open_issues": 142,
+        "watchers": 11998,
+        "default_branch": "master"
     }
 }

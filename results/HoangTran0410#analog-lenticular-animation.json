@@ -68,20 +68,20 @@
         "releases_url": "https://api.github.com/repos/HoangTran0410/analog-lenticular-animation/releases{/id}",
         "deployments_url": "https://api.github.com/repos/HoangTran0410/analog-lenticular-animation/deployments",
         "created_at": "2021-02-01T19:08:57Z",
-        "updated_at": "2024-07-28T02:28:42Z",
-        "pushed_at": "2022-10-26T10:11:08Z",
+        "updated_at": "2026-09-10T11:50:00Z",
+        "pushed_at": "2026-09-10T11:48:56Z",
         "git_url": "git://github.com/HoangTran0410/analog-lenticular-animation.git",
         "ssh_url": "git@github.com:HoangTran0410/analog-lenticular-animation.git",
         "clone_url": "https://github.com/HoangTran0410/analog-lenticular-animation.git",
         "svn_url": "https://github.com/HoangTran0410/analog-lenticular-animation",
         "homepage": "https://hoangtran0410.github.io/analog-lenticular-animation/",
-        "size": 6258,
-        "stargazers_count": 6,
-        "watchers_count": 6,
+        "size": 6288,
+        "stargazers_count": 5,
+        "watchers_count": 5,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
@@ -110,14 +110,7 @@
         "visibility": "public",
         "forks": 1,
         "open_issues": 0,
-        "watchers": 6,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 5,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ali-vilab/dreamtalk/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ali-vilab/dreamtalk/deployments",
         "created_at": "2023-12-28T05:39:31Z",
-        "updated_at": "2026-03-02T01:44:35Z",
+        "updated_at": "2026-12-14T08:28:37Z",
         "pushed_at": "2024-01-15T19:11:17Z",
         "git_url": "git://github.com/ali-vilab/dreamtalk.git",
         "ssh_url": "git@github.com:ali-vilab/dreamtalk.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/ali-vilab/dreamtalk",
         "homepage": "https://dreamtalk-project.github.io/",
         "size": 33164,
-        "stargazers_count": 1793,
-        "watchers_count": 1793,
+        "stargazers_count": 1789,
+        "watchers_count": 1789,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 218,
+        "forks_count": 217,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 44,
+        "open_issues_count": 46,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "video-generation"
         ],
         "visibility": "public",
-        "forks": 218,
-        "open_issues": 44,
-        "watchers": 1793,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 217,
+        "open_issues": 46,
+        "watchers": 1789,
+        "default_branch": "main"
     }
 }

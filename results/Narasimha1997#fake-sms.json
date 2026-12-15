@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Narasimha1997/fake-sms/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Narasimha1997/fake-sms/deployments",
         "created_at": "2021-02-18T15:18:50Z",
-        "updated_at": "2026-03-03T01:09:58Z",
+        "updated_at": "2026-12-09T12:57:30Z",
         "pushed_at": "2023-08-01T15:34:41Z",
         "git_url": "git://github.com/Narasimha1997/fake-sms.git",
         "ssh_url": "git@github.com:Narasimha1997/fake-sms.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/Narasimha1997/fake-sms",
         "homepage": "",
         "size": 38248,
-        "stargazers_count": 2776,
-        "watchers_count": 2776,
+        "stargazers_count": 2795,
+        "watchers_count": 2795,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 182,
+        "forks_count": 185,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "privacy"
         ],
         "visibility": "public",
-        "forks": 182,
+        "forks": 185,
         "open_issues": 9,
-        "watchers": 2776,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 2795,
+        "default_branch": "main"
     }
 }

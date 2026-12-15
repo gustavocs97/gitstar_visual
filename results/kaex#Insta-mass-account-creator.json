@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kaex/Insta-mass-account-creator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kaex/Insta-mass-account-creator/deployments",
         "created_at": "2019-05-27T10:54:52Z",
-        "updated_at": "2026-02-24T10:12:21Z",
+        "updated_at": "2026-11-19T21:24:40Z",
         "pushed_at": "2024-01-01T15:02:41Z",
         "git_url": "git://github.com/kaex/Insta-mass-account-creator.git",
         "ssh_url": "git@github.com:kaex/Insta-mass-account-creator.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/kaex/Insta-mass-account-creator",
         "homepage": "",
         "size": 118,
-        "stargazers_count": 391,
-        "watchers_count": 391,
+        "stargazers_count": 390,
+        "watchers_count": 390,
         "language": "PHP",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 168,
+        "forks_count": 166,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,16 +115,9 @@
             "request"
         ],
         "visibility": "public",
-        "forks": 168,
+        "forks": 166,
         "open_issues": 3,
-        "watchers": 391,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 390,
+        "default_branch": "master"
     }
 }

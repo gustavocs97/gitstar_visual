@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fbbergamo/gerador-pix/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fbbergamo/gerador-pix/deployments",
         "created_at": "2020-10-15T05:30:18Z",
-        "updated_at": "2026-02-03T21:22:51Z",
+        "updated_at": "2026-10-21T14:58:27Z",
         "pushed_at": "2023-04-29T00:32:11Z",
         "git_url": "git://github.com/fbbergamo/gerador-pix.git",
         "ssh_url": "git@github.com:fbbergamo/gerador-pix.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/fbbergamo/gerador-pix",
         "homepage": null,
         "size": 2306,
-        "stargazers_count": 174,
-        "watchers_count": 174,
+        "stargazers_count": 176,
+        "watchers_count": 176,
         "language": "Handlebars",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -106,14 +106,7 @@
         "visibility": "public",
         "forks": 65,
         "open_issues": 5,
-        "watchers": 174,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 176,
+        "default_branch": "main"
     }
 }

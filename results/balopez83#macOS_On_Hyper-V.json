@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/balopez83/macOS_On_Hyper-V/releases{/id}",
         "deployments_url": "https://api.github.com/repos/balopez83/macOS_On_Hyper-V/deployments",
         "created_at": "2022-08-02T22:03:31Z",
-        "updated_at": "2026-02-25T09:17:01Z",
+        "updated_at": "2026-11-17T15:56:05Z",
         "pushed_at": "2024-12-03T19:29:33Z",
         "git_url": "git://github.com/balopez83/macOS_On_Hyper-V.git",
         "ssh_url": "git@github.com:balopez83/macOS_On_Hyper-V.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/balopez83/macOS_On_Hyper-V",
         "homepage": null,
         "size": 45025,
-        "stargazers_count": 482,
-        "watchers_count": 482,
+        "stargazers_count": 474,
+        "watchers_count": 474,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 30,
         "open_issues": 0,
-        "watchers": 482,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 474,
+        "default_branch": "main"
     }
 }

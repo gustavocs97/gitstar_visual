@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zeroc00I/ReconNotes/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zeroc00I/ReconNotes/deployments",
         "created_at": "2020-06-08T02:27:03Z",
-        "updated_at": "2026-02-01T06:20:41Z",
+        "updated_at": "2026-12-14T05:55:15Z",
         "pushed_at": "2020-10-18T12:17:31Z",
         "git_url": "git://github.com/zeroc00I/ReconNotes.git",
         "ssh_url": "git@github.com:zeroc00I/ReconNotes.git",
@@ -76,12 +76,12 @@
         "svn_url": "https://github.com/zeroc00I/ReconNotes",
         "homepage": null,
         "size": 73,
-        "stargazers_count": 88,
-        "watchers_count": 88,
+        "stargazers_count": 92,
+        "watchers_count": 92,
         "language": null,
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
@@ -100,14 +100,7 @@
         "visibility": "public",
         "forks": 41,
         "open_issues": 1,
-        "watchers": 88,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 92,
+        "default_branch": "master"
     }
 }

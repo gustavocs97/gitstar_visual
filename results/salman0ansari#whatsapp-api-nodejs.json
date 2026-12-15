@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/salman0ansari/whatsapp-api-nodejs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/salman0ansari/whatsapp-api-nodejs/deployments",
         "created_at": "2021-07-29T15:00:56Z",
-        "updated_at": "2026-02-13T23:15:20Z",
+        "updated_at": "2026-11-23T11:32:34Z",
         "pushed_at": "2024-07-17T12:46:50Z",
         "git_url": "git://github.com/salman0ansari/whatsapp-api-nodejs.git",
         "ssh_url": "git@github.com:salman0ansari/whatsapp-api-nodejs.git",
@@ -81,11 +81,11 @@
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 612,
+        "forks_count": 593,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -122,16 +122,9 @@
             "whatsapp-web"
         ],
         "visibility": "public",
-        "forks": 612,
+        "forks": 593,
         "open_issues": 48,
         "watchers": 1342,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "default_branch": "main"
     }
 }

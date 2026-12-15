@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jakecreps/poastal/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jakecreps/poastal/deployments",
         "created_at": "2023-03-24T13:44:09Z",
-        "updated_at": "2026-02-27T12:11:08Z",
+        "updated_at": "2026-12-06T05:14:47Z",
         "pushed_at": "2024-04-08T18:02:03Z",
         "git_url": "git://github.com/jakecreps/poastal.git",
         "ssh_url": "git@github.com:jakecreps/poastal.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/jakecreps/poastal",
         "homepage": "https://poastal.com",
         "size": 382,
-        "stargazers_count": 590,
-        "watchers_count": 590,
+        "stargazers_count": 601,
+        "watchers_count": 601,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 69,
+        "forks_count": 68,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,16 +109,9 @@
             "recon"
         ],
         "visibility": "public",
-        "forks": 69,
+        "forks": 68,
         "open_issues": 11,
-        "watchers": 590,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 601,
+        "default_branch": "main"
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NVIDIA/DeepRecommender/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NVIDIA/DeepRecommender/deployments",
         "created_at": "2017-09-08T20:48:44Z",
-        "updated_at": "2026-02-05T02:16:32Z",
+        "updated_at": "2026-11-26T14:38:13Z",
         "pushed_at": "2021-05-17T23:38:49Z",
         "git_url": "git://github.com/NVIDIA/DeepRecommender.git",
         "ssh_url": "git@github.com:NVIDIA/DeepRecommender.git",
@@ -76,16 +76,16 @@
         "svn_url": "https://github.com/NVIDIA/DeepRecommender",
         "homepage": null,
         "size": 1397,
-        "stargazers_count": 1702,
-        "watchers_count": 1702,
+        "stargazers_count": 1698,
+        "watchers_count": 1698,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 339,
+        "forks_count": 341,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -110,16 +110,9 @@
             "recommendation-engine"
         ],
         "visibility": "public",
-        "forks": 339,
+        "forks": 341,
         "open_issues": 11,
-        "watchers": 1702,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "watchers": 1698,
+        "default_branch": "master"
     }
 }

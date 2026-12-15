@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kube/vscode-42header/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kube/vscode-42header/deployments",
         "created_at": "2016-09-16T00:30:19Z",
-        "updated_at": "2026-02-18T15:04:35Z",
+        "updated_at": "2026-09-24T12:02:36Z",
         "pushed_at": "2023-11-22T10:07:55Z",
         "git_url": "git://github.com/kube/vscode-42header.git",
         "ssh_url": "git@github.com:kube/vscode-42header.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/kube/vscode-42header",
         "homepage": "https://www.42.fr",
         "size": 92,
-        "stargazers_count": 47,
-        "watchers_count": 47,
+        "stargazers_count": 49,
+        "watchers_count": 49,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 51,
+        "forks_count": 57,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 35,
+        "open_issues_count": 36,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,16 +109,9 @@
             "vscode"
         ],
         "visibility": "public",
-        "forks": 51,
-        "open_issues": 35,
-        "watchers": 47,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 57,
+        "open_issues": 36,
+        "watchers": 49,
+        "default_branch": "master"
     }
 }

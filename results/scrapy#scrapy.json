@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/scrapy/scrapy/releases{/id}",
         "deployments_url": "https://api.github.com/repos/scrapy/scrapy/deployments",
         "created_at": "2010-02-22T02:01:14Z",
-        "updated_at": "2026-03-03T02:57:50Z",
-        "pushed_at": "2026-03-02T10:47:23Z",
+        "updated_at": "2026-12-15T01:15:55Z",
+        "pushed_at": "2026-12-03T06:48:19Z",
         "git_url": "git://github.com/scrapy/scrapy.git",
         "ssh_url": "git@github.com:scrapy/scrapy.git",
         "clone_url": "https://github.com/scrapy/scrapy.git",
         "svn_url": "https://github.com/scrapy/scrapy",
         "homepage": "https://scrapy.org",
-        "size": 29374,
-        "stargazers_count": 60491,
-        "watchers_count": 60491,
+        "size": 34032,
+        "stargazers_count": 65895,
+        "watchers_count": 65895,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 11330,
+        "forks_count": 12204,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 659,
+        "open_issues_count": 179,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -113,16 +113,9 @@
             "web-scraping-python"
         ],
         "visibility": "public",
-        "forks": 11330,
-        "open_issues": 659,
-        "watchers": 60491,
-        "default_branch": "master",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 12204,
+        "open_issues": 179,
+        "watchers": 65895,
+        "default_branch": "master"
     }
 }

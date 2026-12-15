@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/torrinworx/Blend_My_NFTs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/torrinworx/Blend_My_NFTs/deployments",
         "created_at": "2021-10-19T19:06:59Z",
-        "updated_at": "2026-02-16T16:07:32Z",
+        "updated_at": "2026-12-11T02:47:02Z",
         "pushed_at": "2023-06-28T16:27:53Z",
         "git_url": "git://github.com/torrinworx/Blend_My_NFTs.git",
         "ssh_url": "git@github.com:torrinworx/Blend_My_NFTs.git",
@@ -76,20 +76,20 @@
         "svn_url": "https://github.com/torrinworx/Blend_My_NFTs",
         "homepage": "",
         "size": 23039,
-        "stargazers_count": 1012,
-        "watchers_count": 1012,
+        "stargazers_count": 1022,
+        "watchers_count": 1022,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
-        "has_downloads": true,
+        "has_downloads": false,
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 332,
+        "forks_count": 323,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 25,
+        "open_issues_count": 26,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -123,16 +123,9 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 332,
-        "open_issues": 25,
-        "watchers": 1012,
-        "default_branch": "main",
-        "permissions": {
-            "admin": false,
-            "maintain": false,
-            "push": false,
-            "triage": false,
-            "pull": true
-        }
+        "forks": 323,
+        "open_issues": 26,
+        "watchers": 1022,
+        "default_branch": "main"
     }
 }
