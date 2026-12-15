@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/carla-simulator/carla.git",
         "svn_url": "https://github.com/carla-simulator/carla",
         "homepage": "http://carla.org",
-        "size": 2777327,
+        "size": 2777519,
         "stargazers_count": 14819,
         "watchers_count": 14819,
         "language": "C++",
@@ -125,6 +125,13 @@
         "forks": 4816,
         "open_issues": 703,
         "watchers": 14819,
-        "default_branch": "ue58-dev"
+        "default_branch": "ue58-dev",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

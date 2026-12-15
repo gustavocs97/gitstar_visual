@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 19,
+        "open_issues_count": 20,
         "license": {
             "key": "bsd-2-clause",
             "name": "BSD 2-Clause \"Simplified\" License",
@@ -117,8 +117,15 @@
         ],
         "visibility": "public",
         "forks": 731,
-        "open_issues": 19,
+        "open_issues": 20,
         "watchers": 18069,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

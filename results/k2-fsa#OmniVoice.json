@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/k2-fsa/OmniVoice/releases{/id}",
         "deployments_url": "https://api.github.com/repos/k2-fsa/OmniVoice/deployments",
         "created_at": "2026-03-31T12:00:45Z",
-        "updated_at": "2026-12-15T02:12:28Z",
+        "updated_at": "2026-12-15T02:52:00Z",
         "pushed_at": "2026-12-14T23:02:54Z",
         "git_url": "git://github.com/k2-fsa/OmniVoice.git",
         "ssh_url": "git@github.com:k2-fsa/OmniVoice.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/k2-fsa/OmniVoice",
         "homepage": "",
         "size": 1167,
-        "stargazers_count": 18423,
-        "watchers_count": 18423,
+        "stargazers_count": 18426,
+        "watchers_count": 18426,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2703,
+        "forks_count": 2704,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -104,9 +104,16 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 2703,
+        "forks": 2704,
         "open_issues": 91,
-        "watchers": 18423,
-        "default_branch": "master"
+        "watchers": 18426,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

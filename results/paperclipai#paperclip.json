@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/paperclipai/paperclip/releases{/id}",
         "deployments_url": "https://api.github.com/repos/paperclipai/paperclip/deployments",
         "created_at": "2026-03-02T15:01:51Z",
-        "updated_at": "2026-12-15T02:05:32Z",
-        "pushed_at": "2026-12-15T02:11:48Z",
+        "updated_at": "2026-12-15T02:51:03Z",
+        "pushed_at": "2026-12-15T02:25:37Z",
         "git_url": "git://github.com/paperclipai/paperclip.git",
         "ssh_url": "git@github.com:paperclipai/paperclip.git",
         "clone_url": "https://github.com/paperclipai/paperclip.git",
         "svn_url": "https://github.com/paperclipai/paperclip",
         "homepage": "https://paperclip.ing",
         "size": 614480,
-        "stargazers_count": 121944,
-        "watchers_count": 121944,
+        "stargazers_count": 121952,
+        "watchers_count": 121952,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 20378,
+        "forks_count": 20380,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,9 +125,16 @@
             "workflow-automation"
         ],
         "visibility": "public",
-        "forks": 20378,
+        "forks": 20380,
         "open_issues": 6906,
-        "watchers": 121944,
-        "default_branch": "master"
+        "watchers": 121952,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

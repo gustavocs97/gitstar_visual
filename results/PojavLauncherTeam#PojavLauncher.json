@@ -110,6 +110,13 @@
         "forks": 2799,
         "open_issues": 121,
         "watchers": 9583,
-        "default_branch": "v3_openjdk"
+        "default_branch": "v3_openjdk",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

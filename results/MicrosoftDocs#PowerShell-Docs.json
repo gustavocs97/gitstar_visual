@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1742,
+        "forks_count": 1743,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 146,
+        "open_issues_count": 147,
         "license": {
             "key": "other",
             "name": "Other",
@@ -108,9 +108,16 @@
             "powershell-documentation"
         ],
         "visibility": "public",
-        "forks": 1742,
-        "open_issues": 146,
+        "forks": 1743,
+        "open_issues": 147,
         "watchers": 2595,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

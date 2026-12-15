@@ -125,6 +125,13 @@
         "forks": 2458,
         "open_issues": 1365,
         "watchers": 5919,
-        "default_branch": "hotfix"
+        "default_branch": "hotfix",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

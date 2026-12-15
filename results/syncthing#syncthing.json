@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/syncthing/syncthing/releases{/id}",
         "deployments_url": "https://api.github.com/repos/syncthing/syncthing/deployments",
         "created_at": "2013-11-26T09:48:21Z",
-        "updated_at": "2026-12-15T02:13:29Z",
+        "updated_at": "2026-12-15T02:47:40Z",
         "pushed_at": "2026-12-15T01:07:54Z",
         "git_url": "git://github.com/syncthing/syncthing.git",
         "ssh_url": "git@github.com:syncthing/syncthing.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/syncthing/syncthing",
         "homepage": "https://syncthing.net/",
         "size": 127736,
-        "stargazers_count": 91670,
-        "watchers_count": 91670,
+        "stargazers_count": 91675,
+        "watchers_count": 91675,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 5672,
+        "forks_count": 5674,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,9 +109,16 @@
             "synchronization"
         ],
         "visibility": "public",
-        "forks": 5672,
+        "forks": 5674,
         "open_issues": 416,
-        "watchers": 91670,
-        "default_branch": "main"
+        "watchers": 91675,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

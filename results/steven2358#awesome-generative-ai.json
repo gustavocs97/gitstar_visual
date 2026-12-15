@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2894,
+        "forks_count": 2896,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,9 +113,16 @@
             "llm"
         ],
         "visibility": "public",
-        "forks": 2894,
+        "forks": 2896,
         "open_issues": 1428,
         "watchers": 12907,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -120,6 +120,13 @@
         "forks": 2279,
         "open_issues": 781,
         "watchers": 18771,
-        "default_branch": "py3"
+        "default_branch": "py3",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

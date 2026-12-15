@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ansible/ansible/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ansible/ansible/deployments",
         "created_at": "2012-03-06T14:58:02Z",
-        "updated_at": "2026-12-15T01:09:42Z",
+        "updated_at": "2026-12-15T02:34:42Z",
         "pushed_at": "2026-12-11T15:07:19Z",
         "git_url": "git://github.com/ansible/ansible.git",
         "ssh_url": "git@github.com:ansible/ansible.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/ansible/ansible",
         "homepage": "https://www.ansible.com/",
         "size": 267322,
-        "stargazers_count": 71732,
-        "watchers_count": 71732,
+        "stargazers_count": 71733,
+        "watchers_count": 71733,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -109,7 +109,14 @@
         "visibility": "public",
         "forks": 24360,
         "open_issues": 927,
-        "watchers": 71732,
-        "default_branch": "devel"
+        "watchers": 71733,
+        "default_branch": "devel",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

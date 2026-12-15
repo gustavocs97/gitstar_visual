@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/harry0703/MoneyPrinterTurbo/releases{/id}",
         "deployments_url": "https://api.github.com/repos/harry0703/MoneyPrinterTurbo/deployments",
         "created_at": "2024-03-11T02:57:34Z",
-        "updated_at": "2026-12-15T02:06:12Z",
+        "updated_at": "2026-12-15T02:46:52Z",
         "pushed_at": "2026-12-14T08:42:25Z",
         "git_url": "git://github.com/harry0703/MoneyPrinterTurbo.git",
         "ssh_url": "git@github.com:harry0703/MoneyPrinterTurbo.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "homepage": "",
         "size": 544168,
-        "stargazers_count": 149203,
-        "watchers_count": 149203,
+        "stargazers_count": 149207,
+        "watchers_count": 149207,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -121,7 +121,14 @@
         "visibility": "public",
         "forks": 24105,
         "open_issues": 108,
-        "watchers": 149203,
-        "default_branch": "main"
+        "watchers": 149207,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

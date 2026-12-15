@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/AssetRipper/AssetRipper.git",
         "svn_url": "https://github.com/AssetRipper/AssetRipper",
         "homepage": "https://assetripper.com",
-        "size": 452005,
+        "size": 452011,
         "stargazers_count": 9148,
         "watchers_count": 9148,
         "language": "C#",
@@ -112,6 +112,13 @@
         "forks": 1103,
         "open_issues": 165,
         "watchers": 9148,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

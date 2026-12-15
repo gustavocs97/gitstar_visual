@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/logseq/logseq/deployments",
         "created_at": "2020-05-23T00:06:06Z",
         "updated_at": "2026-12-15T01:26:06Z",
-        "pushed_at": "2026-12-15T01:52:29Z",
+        "pushed_at": "2026-12-15T02:42:58Z",
         "git_url": "git://github.com/logseq/logseq.git",
         "ssh_url": "git@github.com:logseq/logseq.git",
         "clone_url": "https://github.com/logseq/logseq.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2904,
+        "forks_count": 2905,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 931,
+        "open_issues_count": 927,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -116,9 +116,16 @@
             "pkm"
         ],
         "visibility": "public",
-        "forks": 2904,
-        "open_issues": 931,
+        "forks": 2905,
+        "open_issues": 927,
         "watchers": 45886,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

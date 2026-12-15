@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/RPCS3/rpcs3/releases{/id}",
         "deployments_url": "https://api.github.com/repos/RPCS3/rpcs3/deployments",
         "created_at": "2012-11-03T15:16:18Z",
-        "updated_at": "2026-12-15T01:57:21Z",
+        "updated_at": "2026-12-15T02:33:44Z",
         "pushed_at": "2026-12-10T12:49:24Z",
         "git_url": "git://github.com/RPCS3/rpcs3.git",
         "ssh_url": "git@github.com:RPCS3/rpcs3.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/RPCS3/rpcs3",
         "homepage": "https://rpcs3.net/",
         "size": 162738,
-        "stargazers_count": 20636,
-        "watchers_count": 20636,
+        "stargazers_count": 20638,
+        "watchers_count": 20638,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
@@ -117,7 +117,14 @@
         "visibility": "public",
         "forks": 2681,
         "open_issues": 1075,
-        "watchers": 20636,
-        "default_branch": "master"
+        "watchers": 20638,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

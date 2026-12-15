@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 633,
+        "forks_count": 634,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,9 +114,16 @@
             "webcam-capture"
         ],
         "visibility": "public",
-        "forks": 633,
+        "forks": 634,
         "open_issues": 57,
         "watchers": 3454,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

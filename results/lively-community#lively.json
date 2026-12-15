@@ -128,6 +128,13 @@
         "forks": 1458,
         "open_issues": 421,
         "watchers": 20469,
-        "default_branch": "core-separation"
+        "default_branch": "core-separation",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

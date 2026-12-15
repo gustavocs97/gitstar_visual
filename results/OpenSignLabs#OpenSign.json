@@ -128,6 +128,13 @@
         "forks": 883,
         "open_issues": 204,
         "watchers": 7436,
-        "default_branch": "staging"
+        "default_branch": "staging",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

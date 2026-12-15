@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/beclab/Olares.git",
         "svn_url": "https://github.com/beclab/Olares",
         "homepage": "https://www.olares.com/",
-        "size": 652468,
+        "size": 652735,
         "stargazers_count": 5419,
         "watchers_count": 5419,
         "language": "Go",
@@ -120,6 +120,13 @@
         "forks": 341,
         "open_issues": 171,
         "watchers": 5419,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

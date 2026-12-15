@@ -121,6 +121,13 @@
         "forks": 2963,
         "open_issues": 786,
         "watchers": 38997,
-        "default_branch": "release/2.45"
+        "default_branch": "release/2.45",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

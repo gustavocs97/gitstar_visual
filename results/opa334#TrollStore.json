@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/opa334/TrollStore/releases{/id}",
         "deployments_url": "https://api.github.com/repos/opa334/TrollStore/deployments",
         "created_at": "2022-09-02T15:17:20Z",
-        "updated_at": "2026-12-14T23:37:05Z",
+        "updated_at": "2026-12-15T02:38:16Z",
         "pushed_at": "2026-04-01T09:43:17Z",
         "git_url": "git://github.com/opa334/TrollStore.git",
         "ssh_url": "git@github.com:opa334/TrollStore.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/opa334/TrollStore",
         "homepage": null,
         "size": 7567,
-        "stargazers_count": 22919,
-        "watchers_count": 22919,
+        "stargazers_count": 22920,
+        "watchers_count": 22920,
         "language": "Objective-C",
         "has_issues": true,
         "has_projects": true,
@@ -106,7 +106,14 @@
         "visibility": "public",
         "forks": 1745,
         "open_issues": 54,
-        "watchers": 22919,
-        "default_branch": "main"
+        "watchers": 22920,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

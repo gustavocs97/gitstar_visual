@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/python-pillow/Pillow/releases{/id}",
         "deployments_url": "https://api.github.com/repos/python-pillow/Pillow/deployments",
         "created_at": "2012-07-24T21:38:39Z",
-        "updated_at": "2026-12-15T02:03:14Z",
+        "updated_at": "2026-12-15T02:23:24Z",
         "pushed_at": "2026-12-14T23:06:05Z",
         "git_url": "git://github.com/python-pillow/Pillow.git",
         "ssh_url": "git@github.com:python-pillow/Pillow.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/python-pillow/Pillow",
         "homepage": "https://python-pillow.org",
         "size": 213944,
-        "stargazers_count": 14078,
-        "watchers_count": 14078,
+        "stargazers_count": 14079,
+        "watchers_count": 14079,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 106,
+        "open_issues_count": 109,
         "license": {
             "key": "other",
             "name": "Other",
@@ -114,8 +114,15 @@
         ],
         "visibility": "public",
         "forks": 2711,
-        "open_issues": 106,
-        "watchers": 14078,
-        "default_branch": "main"
+        "open_issues": 109,
+        "watchers": 14079,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

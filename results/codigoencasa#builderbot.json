@@ -120,6 +120,13 @@
         "forks": 960,
         "open_issues": 18,
         "watchers": 2974,
-        "default_branch": "builderbot"
+        "default_branch": "builderbot",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/livekit/sip/deployments",
         "created_at": "2023-10-18T01:33:30Z",
         "updated_at": "2026-12-12T17:31:37Z",
-        "pushed_at": "2026-12-15T00:07:07Z",
+        "pushed_at": "2026-12-15T02:35:48Z",
         "git_url": "git://github.com/livekit/sip.git",
         "ssh_url": "git@github.com:livekit/sip.git",
         "clone_url": "https://github.com/livekit/sip.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 95,
+        "open_issues_count": 94,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 287,
-        "open_issues": 95,
+        "open_issues": 94,
         "watchers": 515,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

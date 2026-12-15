@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/rany2/edge-tts/releases{/id}",
         "deployments_url": "https://api.github.com/repos/rany2/edge-tts/deployments",
         "created_at": "2021-05-10T18:55:14Z",
-        "updated_at": "2026-12-14T22:48:48Z",
+        "updated_at": "2026-12-15T02:43:11Z",
         "pushed_at": "2026-12-08T14:40:33Z",
         "git_url": "git://github.com/rany2/edge-tts.git",
         "ssh_url": "git@github.com:rany2/edge-tts.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/rany2/edge-tts",
         "homepage": "https://pypi.org/project/edge-tts/",
         "size": 2667,
-        "stargazers_count": 12823,
-        "watchers_count": 12823,
+        "stargazers_count": 12824,
+        "watchers_count": 12824,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -116,7 +116,14 @@
         "visibility": "public",
         "forks": 1242,
         "open_issues": 9,
-        "watchers": 12823,
-        "default_branch": "master"
+        "watchers": 12824,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

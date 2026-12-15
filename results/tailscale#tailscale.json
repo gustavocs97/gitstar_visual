@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/tailscale/tailscale/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tailscale/tailscale/deployments",
         "created_at": "2020-01-31T22:00:03Z",
-        "updated_at": "2026-12-15T02:06:36Z",
-        "pushed_at": "2026-12-15T01:10:23Z",
+        "updated_at": "2026-12-15T02:44:37Z",
+        "pushed_at": "2026-12-15T02:38:20Z",
         "git_url": "git://github.com/tailscale/tailscale.git",
         "ssh_url": "git@github.com:tailscale/tailscale.git",
         "clone_url": "https://github.com/tailscale/tailscale.git",
         "svn_url": "https://github.com/tailscale/tailscale",
         "homepage": "https://tailscale.com",
         "size": 97047,
-        "stargazers_count": 40790,
-        "watchers_count": 40790,
+        "stargazers_count": 40794,
+        "watchers_count": 40794,
         "language": "Go",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 4799,
+        "open_issues_count": 4798,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -112,8 +112,15 @@
         ],
         "visibility": "public",
         "forks": 3670,
-        "open_issues": 4799,
-        "watchers": 40790,
-        "default_branch": "main"
+        "open_issues": 4798,
+        "watchers": 40794,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

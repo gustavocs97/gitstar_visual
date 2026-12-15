@@ -115,6 +115,13 @@
         "forks": 3382,
         "open_issues": 3,
         "watchers": 29499,
-        "default_branch": "scarlett"
+        "default_branch": "scarlett",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

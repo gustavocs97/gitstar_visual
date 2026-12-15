@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/microsoft/generative-ai-for-beginners/releases{/id}",
         "deployments_url": "https://api.github.com/repos/microsoft/generative-ai-for-beginners/deployments",
         "created_at": "2023-06-19T16:28:59Z",
-        "updated_at": "2026-12-15T01:40:07Z",
+        "updated_at": "2026-12-15T02:16:42Z",
         "pushed_at": "2026-12-12T07:47:11Z",
         "git_url": "git://github.com/microsoft/generative-ai-for-beginners.git",
         "ssh_url": "git@github.com:microsoft/generative-ai-for-beginners.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/microsoft/generative-ai-for-beginners",
         "homepage": "",
         "size": 6663577,
-        "stargazers_count": 125419,
-        "watchers_count": 125419,
+        "stargazers_count": 125420,
+        "watchers_count": 125420,
         "language": "Jupyter Notebook",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 67803,
+        "forks_count": 67804,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,9 +119,16 @@
             "transformers"
         ],
         "visibility": "public",
-        "forks": 67803,
+        "forks": 67804,
         "open_issues": 4,
-        "watchers": 125419,
-        "default_branch": "main"
+        "watchers": 125420,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

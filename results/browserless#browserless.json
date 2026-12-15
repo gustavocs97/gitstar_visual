@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/browserless/browserless.git",
         "svn_url": "https://github.com/browserless/browserless",
         "homepage": "https://browserless.io",
-        "size": 105534,
+        "size": 105576,
         "stargazers_count": 14019,
         "watchers_count": 14019,
         "language": "TypeScript",
@@ -118,6 +118,13 @@
         "forks": 1062,
         "open_issues": 19,
         "watchers": 14019,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/immich-app/immich/releases{/id}",
         "deployments_url": "https://api.github.com/repos/immich-app/immich/deployments",
         "created_at": "2022-02-03T15:56:27Z",
-        "updated_at": "2026-12-15T02:12:58Z",
+        "updated_at": "2026-12-15T02:34:23Z",
         "pushed_at": "2026-12-14T23:44:35Z",
         "git_url": "git://github.com/immich-app/immich.git",
         "ssh_url": "git@github.com:immich-app/immich.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/immich-app/immich",
         "homepage": "https://immich.app",
         "size": 333094,
-        "stargazers_count": 121466,
-        "watchers_count": 121466,
+        "stargazers_count": 121470,
+        "watchers_count": 121470,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -123,7 +123,14 @@
         "visibility": "public",
         "forks": 7873,
         "open_issues": 643,
-        "watchers": 121466,
-        "default_branch": "main"
+        "watchers": 121470,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

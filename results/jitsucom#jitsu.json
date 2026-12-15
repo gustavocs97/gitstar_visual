@@ -117,6 +117,13 @@
         "forks": 409,
         "open_issues": 83,
         "watchers": 5159,
-        "default_branch": "newjitsu"
+        "default_branch": "newjitsu",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

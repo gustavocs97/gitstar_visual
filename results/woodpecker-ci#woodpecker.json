@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/woodpecker-ci/woodpecker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/woodpecker-ci/woodpecker/deployments",
         "created_at": "2019-04-03T18:06:38Z",
-        "updated_at": "2026-12-14T21:19:37Z",
+        "updated_at": "2026-12-15T02:38:09Z",
         "pushed_at": "2026-12-15T01:53:13Z",
         "git_url": "git://github.com/woodpecker-ci/woodpecker.git",
         "ssh_url": "git@github.com:woodpecker-ci/woodpecker.git",
         "clone_url": "https://github.com/woodpecker-ci/woodpecker.git",
         "svn_url": "https://github.com/woodpecker-ci/woodpecker",
         "homepage": "https://woodpecker-ci.org",
-        "size": 134060,
-        "stargazers_count": 8379,
-        "watchers_count": 8379,
+        "size": 134148,
+        "stargazers_count": 8380,
+        "watchers_count": 8380,
         "language": "Go",
         "has_issues": true,
         "has_projects": false,
@@ -114,7 +114,14 @@
         "visibility": "public",
         "forks": 776,
         "open_issues": 392,
-        "watchers": 8379,
-        "default_branch": "main"
+        "watchers": 8380,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

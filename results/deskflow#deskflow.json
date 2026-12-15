@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/deskflow/deskflow/releases{/id}",
         "deployments_url": "https://api.github.com/repos/deskflow/deskflow/deployments",
         "created_at": "2014-10-12T23:18:57Z",
-        "updated_at": "2026-12-15T00:49:30Z",
+        "updated_at": "2026-12-15T02:37:41Z",
         "pushed_at": "2026-12-14T13:04:37Z",
         "git_url": "git://github.com/deskflow/deskflow.git",
         "ssh_url": "git@github.com:deskflow/deskflow.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/deskflow/deskflow",
         "homepage": "https://deskflow.org",
         "size": 185637,
-        "stargazers_count": 32549,
-        "watchers_count": 32549,
+        "stargazers_count": 32550,
+        "watchers_count": 32550,
         "language": "C++",
         "has_issues": true,
         "has_projects": false,
@@ -112,7 +112,14 @@
         "visibility": "public",
         "forks": 5310,
         "open_issues": 294,
-        "watchers": 32549,
-        "default_branch": "master"
+        "watchers": 32550,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

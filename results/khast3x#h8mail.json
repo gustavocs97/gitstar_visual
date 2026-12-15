@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/khast3x/h8mail/releases{/id}",
         "deployments_url": "https://api.github.com/repos/khast3x/h8mail/deployments",
         "created_at": "2018-06-15T02:47:00Z",
-        "updated_at": "2026-12-15T00:15:21Z",
+        "updated_at": "2026-12-15T02:23:22Z",
         "pushed_at": "2023-08-15T10:50:34Z",
         "git_url": "git://github.com/khast3x/h8mail.git",
         "ssh_url": "git@github.com:khast3x/h8mail.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/khast3x/h8mail",
         "homepage": "",
         "size": 3572,
-        "stargazers_count": 5432,
-        "watchers_count": 5432,
+        "stargazers_count": 5433,
+        "watchers_count": 5433,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -119,7 +119,14 @@
         "visibility": "public",
         "forks": 631,
         "open_issues": 41,
-        "watchers": 5432,
-        "default_branch": "master"
+        "watchers": 5433,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

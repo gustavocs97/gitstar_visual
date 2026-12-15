@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/anomalyco/opencode/releases{/id}",
         "deployments_url": "https://api.github.com/repos/anomalyco/opencode/deployments",
         "created_at": "2025-04-30T20:08:00Z",
-        "updated_at": "2026-12-15T02:11:26Z",
-        "pushed_at": "2026-12-15T02:14:54Z",
+        "updated_at": "2026-12-15T02:51:02Z",
+        "pushed_at": "2026-12-15T02:48:46Z",
         "git_url": "git://github.com/anomalyco/opencode.git",
         "ssh_url": "git@github.com:anomalyco/opencode.git",
         "clone_url": "https://github.com/anomalyco/opencode.git",
         "svn_url": "https://github.com/anomalyco/opencode",
         "homepage": "https://opencode.ai",
         "size": 1034694,
-        "stargazers_count": 233111,
-        "watchers_count": 233111,
+        "stargazers_count": 233117,
+        "watchers_count": 233117,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 4463,
+        "open_issues_count": 4468,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 31994,
-        "open_issues": 4463,
-        "watchers": 233111,
-        "default_branch": "dev"
+        "open_issues": 4468,
+        "watchers": 233117,
+        "default_branch": "dev",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

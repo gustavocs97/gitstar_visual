@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/colbymchenry/codegraph/releases{/id}",
         "deployments_url": "https://api.github.com/repos/colbymchenry/codegraph/deployments",
         "created_at": "2026-01-18T21:45:37Z",
-        "updated_at": "2026-12-15T01:57:07Z",
+        "updated_at": "2026-12-15T02:40:17Z",
         "pushed_at": "2026-12-13T02:27:45Z",
         "git_url": "git://github.com/colbymchenry/codegraph.git",
         "ssh_url": "git@github.com:colbymchenry/codegraph.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/colbymchenry/codegraph",
         "homepage": "https://colbymchenry.github.io/codegraph/",
         "size": 80462,
-        "stargazers_count": 80209,
-        "watchers_count": 80209,
+        "stargazers_count": 80211,
+        "watchers_count": 80211,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -106,7 +106,14 @@
         "visibility": "public",
         "forks": 5361,
         "open_issues": 363,
-        "watchers": 80209,
-        "default_branch": "main"
+        "watchers": 80211,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

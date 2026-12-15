@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/microsoft/Web-Dev-For-Beginners/releases{/id}",
         "deployments_url": "https://api.github.com/repos/microsoft/Web-Dev-For-Beginners/deployments",
         "created_at": "2020-11-10T02:44:00Z",
-        "updated_at": "2026-12-15T02:04:30Z",
+        "updated_at": "2026-12-15T02:15:53Z",
         "pushed_at": "2026-12-11T01:21:34Z",
         "git_url": "git://github.com/microsoft/Web-Dev-For-Beginners.git",
         "ssh_url": "git@github.com:microsoft/Web-Dev-For-Beginners.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
         "homepage": "",
         "size": 2236406,
-        "stargazers_count": 97333,
-        "watchers_count": 97333,
+        "stargazers_count": 97334,
+        "watchers_count": 97334,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": false,
@@ -115,7 +115,14 @@
         "visibility": "public",
         "forks": 16249,
         "open_issues": 34,
-        "watchers": 97333,
-        "default_branch": "main"
+        "watchers": 97334,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

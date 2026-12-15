@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/career-ops-hq/career-ops/releases{/id}",
         "deployments_url": "https://api.github.com/repos/career-ops-hq/career-ops/deployments",
         "created_at": "2026-04-04T18:21:18Z",
-        "updated_at": "2026-12-15T02:13:54Z",
+        "updated_at": "2026-12-15T02:50:43Z",
         "pushed_at": "2026-12-14T11:46:01Z",
         "git_url": "git://github.com/career-ops-hq/career-ops.git",
         "ssh_url": "git@github.com:career-ops-hq/career-ops.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/career-ops-hq/career-ops",
         "homepage": "https://career-ops.org",
         "size": 180721,
-        "stargazers_count": 88568,
-        "watchers_count": 88568,
+        "stargazers_count": 88574,
+        "watchers_count": 88574,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 16089,
+        "forks_count": 16090,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 679,
+        "open_issues_count": 680,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,9 +125,16 @@
             "resume"
         ],
         "visibility": "public",
-        "forks": 16089,
-        "open_issues": 679,
-        "watchers": 88568,
-        "default_branch": "main"
+        "forks": 16090,
+        "open_issues": 680,
+        "watchers": 88574,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

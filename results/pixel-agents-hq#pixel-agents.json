@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1814,
+        "forks_count": 1815,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,9 +111,16 @@
             "vscode-extension"
         ],
         "visibility": "public",
-        "forks": 1814,
+        "forks": 1815,
         "open_issues": 118,
         "watchers": 10668,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

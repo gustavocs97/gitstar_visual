@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/SYSTRAN/faster-whisper/releases{/id}",
         "deployments_url": "https://api.github.com/repos/SYSTRAN/faster-whisper/deployments",
         "created_at": "2023-02-11T09:17:27Z",
-        "updated_at": "2026-12-14T23:37:01Z",
+        "updated_at": "2026-12-15T02:38:43Z",
         "pushed_at": "2026-11-25T18:03:50Z",
         "git_url": "git://github.com/SYSTRAN/faster-whisper.git",
         "ssh_url": "git@github.com:SYSTRAN/faster-whisper.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/SYSTRAN/faster-whisper",
         "homepage": "",
         "size": 40569,
-        "stargazers_count": 27511,
-        "watchers_count": 27511,
+        "stargazers_count": 27512,
+        "watchers_count": 27512,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2398,
+        "forks_count": 2399,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,9 +113,16 @@
             "whisper"
         ],
         "visibility": "public",
-        "forks": 2398,
+        "forks": 2399,
         "open_issues": 49,
-        "watchers": 27511,
-        "default_branch": "master"
+        "watchers": 27512,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mukul975/Anthropic-Cybersecurity-Skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mukul975/Anthropic-Cybersecurity-Skills/deployments",
         "created_at": "2026-02-25T09:47:50Z",
-        "updated_at": "2026-12-15T02:07:33Z",
+        "updated_at": "2026-12-15T02:15:44Z",
         "pushed_at": "2026-12-10T04:50:04Z",
         "git_url": "git://github.com/mukul975/Anthropic-Cybersecurity-Skills.git",
         "ssh_url": "git@github.com:mukul975/Anthropic-Cybersecurity-Skills.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
         "homepage": "https://mahipal.engineer/Anthropic-Cybersecurity-Skills/",
         "size": 9136,
-        "stargazers_count": 37569,
-        "watchers_count": 37569,
+        "stargazers_count": 37570,
+        "watchers_count": 37570,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -127,7 +127,14 @@
         "visibility": "public",
         "forks": 4611,
         "open_issues": 85,
-        "watchers": 37569,
-        "default_branch": "main"
+        "watchers": 37570,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

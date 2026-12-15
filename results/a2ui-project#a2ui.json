@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/a2ui-project/a2ui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/a2ui-project/a2ui/deployments",
         "created_at": "2025-09-24T23:14:02Z",
-        "updated_at": "2026-12-15T01:55:32Z",
+        "updated_at": "2026-12-15T02:36:14Z",
         "pushed_at": "2026-12-15T01:56:58Z",
         "git_url": "git://github.com/a2ui-project/a2ui.git",
         "ssh_url": "git@github.com:a2ui-project/a2ui.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/a2ui-project/a2ui",
         "homepage": "https://a2ui.org/",
         "size": 424778,
-        "stargazers_count": 19770,
-        "watchers_count": 19770,
+        "stargazers_count": 19772,
+        "watchers_count": 19772,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -119,7 +119,14 @@
         "visibility": "public",
         "forks": 1577,
         "open_issues": 579,
-        "watchers": 19770,
-        "default_branch": "main"
+        "watchers": 19772,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

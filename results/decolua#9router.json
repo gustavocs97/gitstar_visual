@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/decolua/9router/releases{/id}",
         "deployments_url": "https://api.github.com/repos/decolua/9router/deployments",
         "created_at": "2026-01-05T02:59:30Z",
-        "updated_at": "2026-12-15T02:04:50Z",
+        "updated_at": "2026-12-15T02:50:42Z",
         "pushed_at": "2026-12-13T10:48:16Z",
         "git_url": "git://github.com/decolua/9router.git",
         "ssh_url": "git@github.com:decolua/9router.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/decolua/9router",
         "homepage": "https://9router.com",
         "size": 20379,
-        "stargazers_count": 33449,
-        "watchers_count": 33449,
+        "stargazers_count": 33450,
+        "watchers_count": 33450,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 3005,
+        "open_issues_count": 3007,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -126,8 +126,15 @@
         ],
         "visibility": "public",
         "forks": 6552,
-        "open_issues": 3005,
-        "watchers": 33449,
-        "default_branch": "master"
+        "open_issues": 3007,
+        "watchers": 33450,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

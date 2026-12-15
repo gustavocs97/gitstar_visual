@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/MervinPraison/PraisonAI/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MervinPraison/PraisonAI/deployments",
         "created_at": "2024-03-19T16:45:25Z",
-        "updated_at": "2026-12-15T01:20:44Z",
-        "pushed_at": "2026-12-15T00:28:33Z",
+        "updated_at": "2026-12-15T02:52:06Z",
+        "pushed_at": "2026-12-15T02:22:30Z",
         "git_url": "git://github.com/MervinPraison/PraisonAI.git",
         "ssh_url": "git@github.com:MervinPraison/PraisonAI.git",
         "clone_url": "https://github.com/MervinPraison/PraisonAI.git",
         "svn_url": "https://github.com/MervinPraison/PraisonAI",
         "homepage": "https://praison.ai",
         "size": 145302,
-        "stargazers_count": 10474,
-        "watchers_count": 10474,
+        "stargazers_count": 10476,
+        "watchers_count": 10476,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 188,
+        "open_issues_count": 187,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,8 +125,15 @@
         ],
         "visibility": "public",
         "forks": 1890,
-        "open_issues": 188,
-        "watchers": 10474,
-        "default_branch": "main"
+        "open_issues": 187,
+        "watchers": 10476,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

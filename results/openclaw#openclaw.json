@@ -68,14 +68,14 @@
         "releases_url": "https://api.github.com/repos/openclaw/openclaw/releases{/id}",
         "deployments_url": "https://api.github.com/repos/openclaw/openclaw/deployments",
         "created_at": "2025-11-24T10:16:47Z",
-        "updated_at": "2026-12-15T01:51:28Z",
-        "pushed_at": "2026-12-15T02:15:01Z",
+        "updated_at": "2026-12-15T02:36:19Z",
+        "pushed_at": "2026-12-15T02:51:39Z",
         "git_url": "git://github.com/openclaw/openclaw.git",
         "ssh_url": "git@github.com:openclaw/openclaw.git",
         "clone_url": "https://github.com/openclaw/openclaw.git",
         "svn_url": "https://github.com/openclaw/openclaw",
         "homepage": "https://openclaw.ai",
-        "size": 23421664,
+        "size": 23405142,
         "stargazers_count": 396188,
         "watchers_count": 396188,
         "language": "TypeScript",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 83189,
+        "forks_count": 83190,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 10469,
+        "open_issues_count": 10464,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -112,9 +112,16 @@
             "personal"
         ],
         "visibility": "public",
-        "forks": 83189,
-        "open_issues": 10469,
+        "forks": 83190,
+        "open_issues": 10464,
         "watchers": 396188,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

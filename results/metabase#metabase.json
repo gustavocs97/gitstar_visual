@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/metabase/metabase/releases{/id}",
         "deployments_url": "https://api.github.com/repos/metabase/metabase/deployments",
         "created_at": "2015-02-02T19:25:47Z",
-        "updated_at": "2026-12-15T01:46:53Z",
-        "pushed_at": "2026-12-15T02:08:51Z",
+        "updated_at": "2026-12-15T02:19:01Z",
+        "pushed_at": "2026-12-15T02:49:54Z",
         "git_url": "git://github.com/metabase/metabase.git",
         "ssh_url": "git@github.com:metabase/metabase.git",
         "clone_url": "https://github.com/metabase/metabase.git",
         "svn_url": "https://github.com/metabase/metabase",
         "homepage": "https://metabase.com",
         "size": 2662267,
-        "stargazers_count": 50940,
-        "watchers_count": 50940,
+        "stargazers_count": 50941,
+        "watchers_count": 50941,
         "language": "Clojure",
         "has_issues": true,
         "has_projects": false,
@@ -125,7 +125,14 @@
         "visibility": "public",
         "forks": 7137,
         "open_issues": 4623,
-        "watchers": 50940,
-        "default_branch": "master"
+        "watchers": 50941,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

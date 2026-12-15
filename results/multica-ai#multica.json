@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/multica-ai/multica/releases{/id}",
         "deployments_url": "https://api.github.com/repos/multica-ai/multica/deployments",
         "created_at": "2026-01-13T17:59:46Z",
-        "updated_at": "2026-12-15T02:14:39Z",
+        "updated_at": "2026-12-15T02:41:24Z",
         "pushed_at": "2026-12-15T01:46:18Z",
         "git_url": "git://github.com/multica-ai/multica.git",
         "ssh_url": "git@github.com:multica-ai/multica.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/multica-ai/multica",
         "homepage": "https://multica.ai",
         "size": 389723,
-        "stargazers_count": 60461,
-        "watchers_count": 60461,
+        "stargazers_count": 60465,
+        "watchers_count": 60465,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2441,
+        "open_issues_count": 2443,
         "license": {
             "key": "other",
             "name": "Other",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 7937,
-        "open_issues": 2441,
-        "watchers": 60461,
-        "default_branch": "main"
+        "open_issues": 2443,
+        "watchers": 60465,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

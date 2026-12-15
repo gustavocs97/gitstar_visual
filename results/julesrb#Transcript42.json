@@ -101,6 +101,13 @@
         "forks": 4,
         "open_issues": 1,
         "watchers": 25,
-        "default_branch": "v2-nextjs"
+        "default_branch": "v2-nextjs",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

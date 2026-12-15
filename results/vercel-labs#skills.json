@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/vercel-labs/skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vercel-labs/skills/deployments",
         "created_at": "2026-01-14T21:31:18Z",
-        "updated_at": "2026-12-15T02:04:33Z",
-        "pushed_at": "2026-12-15T01:58:10Z",
+        "updated_at": "2026-12-15T02:37:20Z",
+        "pushed_at": "2026-12-15T02:41:36Z",
         "git_url": "git://github.com/vercel-labs/skills.git",
         "ssh_url": "git@github.com:vercel-labs/skills.git",
         "clone_url": "https://github.com/vercel-labs/skills.git",
         "svn_url": "https://github.com/vercel-labs/skills",
         "homepage": "https://skills.sh",
         "size": 3661,
-        "stargazers_count": 43697,
-        "watchers_count": 43697,
+        "stargazers_count": 43700,
+        "watchers_count": 43700,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 830,
+        "open_issues_count": 824,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 3922,
-        "open_issues": 830,
-        "watchers": 43697,
-        "default_branch": "main"
+        "open_issues": 824,
+        "watchers": 43700,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/enricoros/big-AGI.git",
         "svn_url": "https://github.com/enricoros/big-AGI",
         "homepage": "https://big-agi.com",
-        "size": 50611,
+        "size": 50646,
         "stargazers_count": 7182,
         "watchers_count": 7182,
         "language": "TypeScript",
@@ -127,6 +127,13 @@
         "forks": 1613,
         "open_issues": 184,
         "watchers": 7182,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

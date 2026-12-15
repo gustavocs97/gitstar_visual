@@ -107,6 +107,13 @@
         "forks": 198,
         "open_issues": 52,
         "watchers": 1743,
-        "default_branch": "emt"
+        "default_branch": "emt",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

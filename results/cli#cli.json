@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/cli/cli/releases{/id}",
         "deployments_url": "https://api.github.com/repos/cli/cli/deployments",
         "created_at": "2019-10-03T15:24:53Z",
-        "updated_at": "2026-12-14T23:05:50Z",
+        "updated_at": "2026-12-15T02:48:25Z",
         "pushed_at": "2026-12-14T20:15:51Z",
         "git_url": "git://github.com/cli/cli.git",
         "ssh_url": "git@github.com:cli/cli.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/cli/cli",
         "homepage": "https://cli.github.com",
         "size": 84826,
-        "stargazers_count": 47552,
-        "watchers_count": 47552,
+        "stargazers_count": 47554,
+        "watchers_count": 47554,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -111,7 +111,14 @@
         "visibility": "public",
         "forks": 9515,
         "open_issues": 1173,
-        "watchers": 47552,
-        "default_branch": "trunk"
+        "watchers": 47554,
+        "default_branch": "trunk",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

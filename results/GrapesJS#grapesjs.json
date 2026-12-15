@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/GrapesJS/grapesjs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/GrapesJS/grapesjs/deployments",
         "created_at": "2016-01-22T00:23:19Z",
-        "updated_at": "2026-12-15T00:14:55Z",
+        "updated_at": "2026-12-15T02:24:57Z",
         "pushed_at": "2026-11-29T00:00:45Z",
         "git_url": "git://github.com/GrapesJS/grapesjs.git",
         "ssh_url": "git@github.com:GrapesJS/grapesjs.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/GrapesJS/grapesjs",
         "homepage": "https://grapesjs.com",
         "size": 114737,
-        "stargazers_count": 26521,
-        "watchers_count": 26521,
+        "stargazers_count": 26523,
+        "watchers_count": 26523,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -119,7 +119,14 @@
         "visibility": "public",
         "forks": 4665,
         "open_issues": 30,
-        "watchers": 26521,
-        "default_branch": "dev"
+        "watchers": 26523,
+        "default_branch": "dev",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

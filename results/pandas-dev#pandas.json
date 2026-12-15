@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1779,
+        "open_issues_count": 1780,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -112,8 +112,15 @@
         ],
         "visibility": "public",
         "forks": 20852,
-        "open_issues": 1779,
+        "open_issues": 1780,
         "watchers": 50779,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

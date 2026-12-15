@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/TheAlgorithms/Python/releases{/id}",
         "deployments_url": "https://api.github.com/repos/TheAlgorithms/Python/deployments",
         "created_at": "2016-07-16T09:44:01Z",
-        "updated_at": "2026-12-15T00:27:06Z",
+        "updated_at": "2026-12-15T02:15:58Z",
         "pushed_at": "2026-12-08T10:48:34Z",
         "git_url": "git://github.com/TheAlgorithms/Python.git",
         "ssh_url": "git@github.com:TheAlgorithms/Python.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/TheAlgorithms/Python",
         "homepage": "https://thealgorithms.github.io/Python/",
         "size": 18343,
-        "stargazers_count": 226811,
-        "watchers_count": 226811,
+        "stargazers_count": 226810,
+        "watchers_count": 226810,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 51379,
+        "forks_count": 51380,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 197,
+        "open_issues_count": 198,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -119,9 +119,16 @@
             "sorts"
         ],
         "visibility": "public",
-        "forks": 51379,
-        "open_issues": 197,
-        "watchers": 226811,
-        "default_branch": "master"
+        "forks": 51380,
+        "open_issues": 198,
+        "watchers": 226810,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

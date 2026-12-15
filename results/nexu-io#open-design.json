@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nexu-io/open-design/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nexu-io/open-design/deployments",
         "created_at": "2026-04-28T04:25:20Z",
-        "updated_at": "2026-12-15T02:13:00Z",
+        "updated_at": "2026-12-15T02:52:19Z",
         "pushed_at": "2026-12-15T01:14:41Z",
         "git_url": "git://github.com/nexu-io/open-design.git",
         "ssh_url": "git@github.com:nexu-io/open-design.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/nexu-io/open-design",
         "homepage": "https://open-design.ai",
         "size": 3663609,
-        "stargazers_count": 112268,
-        "watchers_count": 112268,
+        "stargazers_count": 112270,
+        "watchers_count": 112270,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 12608,
+        "forks_count": 12609,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1609,
+        "open_issues_count": 1610,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -125,9 +125,16 @@
             "vibe-coding"
         ],
         "visibility": "public",
-        "forks": 12608,
-        "open_issues": 1609,
-        "watchers": 112268,
-        "default_branch": "main"
+        "forks": 12609,
+        "open_issues": 1610,
+        "watchers": 112270,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

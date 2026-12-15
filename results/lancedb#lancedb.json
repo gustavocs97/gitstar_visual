@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/lancedb/lancedb.git",
         "svn_url": "https://github.com/lancedb/lancedb",
         "homepage": "https://lancedb.com/docs",
-        "size": 79738,
+        "size": 79709,
         "stargazers_count": 12086,
         "watchers_count": 12086,
         "language": "Rust",
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 1254,
+        "forks_count": 1255,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,9 +113,16 @@
             "vector-database"
         ],
         "visibility": "public",
-        "forks": 1254,
+        "forks": 1255,
         "open_issues": 542,
         "watchers": 12086,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -113,6 +113,13 @@
         "forks": 626,
         "open_issues": 34,
         "watchers": 3340,
-        "default_branch": "chipsec2"
+        "default_branch": "chipsec2",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

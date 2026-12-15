@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/langflow-ai/langflow.git",
         "svn_url": "https://github.com/langflow-ai/langflow",
         "homepage": "http://www.langflow.org",
-        "size": 1818023,
+        "size": 1817769,
         "stargazers_count": 157283,
         "watchers_count": 157283,
         "language": "Python",
@@ -114,6 +114,13 @@
         "forks": 10521,
         "open_issues": 1494,
         "watchers": 157283,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

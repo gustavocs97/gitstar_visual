@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mvanhorn/last30days-skill/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mvanhorn/last30days-skill/deployments",
         "created_at": "2026-01-23T20:37:37Z",
-        "updated_at": "2026-12-15T02:14:10Z",
+        "updated_at": "2026-12-15T02:46:46Z",
         "pushed_at": "2026-12-14T16:04:10Z",
         "git_url": "git://github.com/mvanhorn/last30days-skill.git",
         "ssh_url": "git@github.com:mvanhorn/last30days-skill.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/mvanhorn/last30days-skill",
         "homepage": null,
         "size": 60875,
-        "stargazers_count": 84479,
-        "watchers_count": 84479,
+        "stargazers_count": 84488,
+        "watchers_count": 84488,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 7659,
+        "forks_count": 7661,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,9 +125,16 @@
             "youtube"
         ],
         "visibility": "public",
-        "forks": 7659,
+        "forks": 7661,
         "open_issues": 54,
-        "watchers": 84479,
-        "default_branch": "main"
+        "watchers": 84488,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

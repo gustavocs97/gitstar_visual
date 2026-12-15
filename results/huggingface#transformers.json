@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/huggingface/transformers/releases{/id}",
         "deployments_url": "https://api.github.com/repos/huggingface/transformers/deployments",
         "created_at": "2018-10-29T13:56:00Z",
-        "updated_at": "2026-12-15T01:52:56Z",
+        "updated_at": "2026-12-15T02:39:27Z",
         "pushed_at": "2026-12-14T23:31:15Z",
         "git_url": "git://github.com/huggingface/transformers.git",
         "ssh_url": "git@github.com:huggingface/transformers.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/huggingface/transformers",
         "homepage": "https://huggingface.co/transformers",
         "size": 596219,
-        "stargazers_count": 169830,
-        "watchers_count": 169830,
+        "stargazers_count": 169832,
+        "watchers_count": 169832,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1222,
+        "open_issues_count": 1223,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -125,8 +125,15 @@
         ],
         "visibility": "public",
         "forks": 35499,
-        "open_issues": 1222,
-        "watchers": 169830,
-        "default_branch": "main"
+        "open_issues": 1223,
+        "watchers": 169832,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1045,
+        "forks_count": 1046,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 57,
+        "open_issues_count": 58,
         "license": null,
         "allow_forking": true,
         "is_template": false,
@@ -116,9 +116,16 @@
             "webgl"
         ],
         "visibility": "public",
-        "forks": 1045,
-        "open_issues": 57,
+        "forks": 1046,
+        "open_issues": 58,
         "watchers": 15735,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

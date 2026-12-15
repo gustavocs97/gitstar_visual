@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ultraworkers/claw-code/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ultraworkers/claw-code/deployments",
         "created_at": "2026-03-31T08:58:08Z",
-        "updated_at": "2026-12-15T01:45:56Z",
+        "updated_at": "2026-12-15T02:34:11Z",
         "pushed_at": "2026-12-15T02:05:15Z",
         "git_url": "git://github.com/ultraworkers/claw-code.git",
         "ssh_url": "git@github.com:ultraworkers/claw-code.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/ultraworkers/claw-code",
         "homepage": "",
         "size": 27967,
-        "stargazers_count": 194485,
-        "watchers_count": 194485,
+        "stargazers_count": 194484,
+        "watchers_count": 194484,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 106717,
+        "forks_count": 106716,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -104,9 +104,16 @@
         "pull_request_creation_policy": "all",
         "topics": [],
         "visibility": "public",
-        "forks": 106717,
+        "forks": 106716,
         "open_issues": 1,
-        "watchers": 194485,
-        "default_branch": "main"
+        "watchers": 194484,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

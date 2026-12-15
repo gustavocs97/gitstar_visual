@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/angr/angr/deployments",
         "created_at": "2015-08-06T21:46:55Z",
         "updated_at": "2026-12-14T22:38:02Z",
-        "pushed_at": "2026-12-15T01:31:21Z",
+        "pushed_at": "2026-12-15T02:23:13Z",
         "git_url": "git://github.com/angr/angr.git",
         "ssh_url": "git@github.com:angr/angr.git",
         "clone_url": "https://github.com/angr/angr.git",
         "svn_url": "https://github.com/angr/angr",
         "homepage": "http://angr.io",
-        "size": 99641,
+        "size": 99679,
         "stargazers_count": 9509,
         "watchers_count": 9509,
         "language": "Python",
@@ -111,6 +111,13 @@
         "forks": 1289,
         "open_issues": 850,
         "watchers": 9509,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

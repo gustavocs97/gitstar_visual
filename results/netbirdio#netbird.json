@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/netbirdio/netbird/releases{/id}",
         "deployments_url": "https://api.github.com/repos/netbirdio/netbird/deployments",
         "created_at": "2021-04-14T12:27:20Z",
-        "updated_at": "2026-12-15T01:12:19Z",
-        "pushed_at": "2026-12-14T23:09:11Z",
+        "updated_at": "2026-12-15T02:48:27Z",
+        "pushed_at": "2026-12-15T02:48:39Z",
         "git_url": "git://github.com/netbirdio/netbird.git",
         "ssh_url": "git@github.com:netbirdio/netbird.git",
         "clone_url": "https://github.com/netbirdio/netbird.git",
         "svn_url": "https://github.com/netbirdio/netbird",
         "homepage": "https://netbird.io",
         "size": 190253,
-        "stargazers_count": 31787,
-        "watchers_count": 31787,
+        "stargazers_count": 31788,
+        "watchers_count": 31788,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -117,7 +117,14 @@
         "visibility": "public",
         "forks": 1934,
         "open_issues": 802,
-        "watchers": 31787,
-        "default_branch": "main"
+        "watchers": 31788,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

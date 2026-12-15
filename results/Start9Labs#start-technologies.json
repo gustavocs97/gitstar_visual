@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/Start9Labs/start-technologies/deployments",
         "created_at": "2020-11-13T23:08:38Z",
         "updated_at": "2026-12-14T09:54:24Z",
-        "pushed_at": "2026-12-15T01:39:07Z",
+        "pushed_at": "2026-12-15T02:32:16Z",
         "git_url": "git://github.com/Start9Labs/start-technologies.git",
         "ssh_url": "git@github.com:Start9Labs/start-technologies.git",
         "clone_url": "https://github.com/Start9Labs/start-technologies.git",
         "svn_url": "https://github.com/Start9Labs/start-technologies",
         "homepage": "https://start9.com",
-        "size": 166306,
+        "size": 166349,
         "stargazers_count": 2008,
         "watchers_count": 2008,
         "language": "Rust",
@@ -116,6 +116,13 @@
         "forks": 208,
         "open_issues": 349,
         "watchers": 2008,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

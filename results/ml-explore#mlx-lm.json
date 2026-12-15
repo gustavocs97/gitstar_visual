@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ml-explore/mlx-lm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ml-explore/mlx-lm/deployments",
         "created_at": "2025-03-11T16:38:30Z",
-        "updated_at": "2026-12-14T23:28:55Z",
+        "updated_at": "2026-12-15T02:50:37Z",
         "pushed_at": "2026-12-14T19:23:19Z",
         "git_url": "git://github.com/ml-explore/mlx-lm.git",
         "ssh_url": "git@github.com:ml-explore/mlx-lm.git",
@@ -110,6 +110,13 @@
         "forks": 1296,
         "open_issues": 367,
         "watchers": 7957,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

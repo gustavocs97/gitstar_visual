@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/RocketChat/Rocket.Chat.git",
         "svn_url": "https://github.com/RocketChat/Rocket.Chat",
         "homepage": "https://rocketchat.com",
-        "size": 2272203,
+        "size": 2271777,
         "stargazers_count": 46581,
         "watchers_count": 46581,
         "language": "TypeScript",
@@ -119,6 +119,13 @@
         "forks": 14252,
         "open_issues": 4662,
         "watchers": 46581,
-        "default_branch": "develop"
+        "default_branch": "develop",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/blender/blender/releases{/id}",
         "deployments_url": "https://api.github.com/repos/blender/blender/deployments",
         "created_at": "2019-10-09T12:47:28Z",
-        "updated_at": "2026-12-15T01:54:13Z",
+        "updated_at": "2026-12-15T02:51:19Z",
         "pushed_at": "2026-12-15T01:20:50Z",
         "git_url": "git://github.com/blender/blender.git",
         "ssh_url": "git@github.com:blender/blender.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/blender/blender",
         "homepage": "https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror",
         "size": 1486847,
-        "stargazers_count": 23614,
-        "watchers_count": 23614,
+        "stargazers_count": 23618,
+        "watchers_count": 23618,
         "language": "C++",
         "has_issues": false,
         "has_projects": false,
@@ -113,7 +113,14 @@
         "visibility": "public",
         "forks": 3883,
         "open_issues": 0,
-        "watchers": 23614,
-        "default_branch": "main"
+        "watchers": 23618,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

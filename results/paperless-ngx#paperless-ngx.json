@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/paperless-ngx/paperless-ngx/releases{/id}",
         "deployments_url": "https://api.github.com/repos/paperless-ngx/paperless-ngx/deployments",
         "created_at": "2022-02-12T21:56:52Z",
-        "updated_at": "2026-12-15T01:34:03Z",
-        "pushed_at": "2026-12-15T01:08:00Z",
+        "updated_at": "2026-12-15T02:40:35Z",
+        "pushed_at": "2026-12-15T02:51:35Z",
         "git_url": "git://github.com/paperless-ngx/paperless-ngx.git",
         "ssh_url": "git@github.com:paperless-ngx/paperless-ngx.git",
         "clone_url": "https://github.com/paperless-ngx/paperless-ngx.git",
         "svn_url": "https://github.com/paperless-ngx/paperless-ngx",
         "homepage": "http://docs.paperless-ngx.com/",
         "size": 241372,
-        "stargazers_count": 49318,
-        "watchers_count": 49318,
+        "stargazers_count": 49319,
+        "watchers_count": 49319,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -119,7 +119,14 @@
         "visibility": "public",
         "forks": 3533,
         "open_issues": 3,
-        "watchers": 49318,
-        "default_branch": "dev"
+        "watchers": 49319,
+        "default_branch": "dev",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

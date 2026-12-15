@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1085,
+        "forks_count": 1086,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,9 +109,16 @@
             "zerotier"
         ],
         "visibility": "public",
-        "forks": 1085,
+        "forks": 1086,
         "open_issues": 8,
         "watchers": 22132,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

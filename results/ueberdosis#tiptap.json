@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ueberdosis/tiptap/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ueberdosis/tiptap/deployments",
         "created_at": "2018-08-20T19:58:58Z",
-        "updated_at": "2026-12-15T01:34:23Z",
+        "updated_at": "2026-12-15T02:19:28Z",
         "pushed_at": "2026-12-14T20:20:14Z",
         "git_url": "git://github.com/ueberdosis/tiptap.git",
         "ssh_url": "git@github.com:ueberdosis/tiptap.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/ueberdosis/tiptap",
         "homepage": "https://tiptap.dev",
         "size": 94017,
-        "stargazers_count": 39303,
-        "watchers_count": 39303,
+        "stargazers_count": 39304,
+        "watchers_count": 39304,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -118,7 +118,14 @@
         "visibility": "public",
         "forks": 3244,
         "open_issues": 932,
-        "watchers": 39303,
-        "default_branch": "main"
+        "watchers": 39304,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

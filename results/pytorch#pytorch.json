@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/pytorch/pytorch/releases{/id}",
         "deployments_url": "https://api.github.com/repos/pytorch/pytorch/deployments",
         "created_at": "2016-08-13T05:26:41Z",
-        "updated_at": "2026-12-15T02:08:24Z",
-        "pushed_at": "2026-12-15T02:11:52Z",
+        "updated_at": "2026-12-15T02:37:47Z",
+        "pushed_at": "2026-12-15T02:51:10Z",
         "git_url": "git://github.com/pytorch/pytorch.git",
         "ssh_url": "org-21003710@github.com:pytorch/pytorch.git",
         "clone_url": "https://github.com/pytorch/pytorch.git",
         "svn_url": "https://github.com/pytorch/pytorch",
         "homepage": "https://pytorch.org",
-        "size": 1787079,
-        "stargazers_count": 106004,
-        "watchers_count": 106004,
+        "size": 1788881,
+        "stargazers_count": 106005,
+        "watchers_count": 106005,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 30668,
+        "forks_count": 30669,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,9 +113,16 @@
             "tensor"
         ],
         "visibility": "public",
-        "forks": 30668,
+        "forks": 30669,
         "open_issues": 19604,
-        "watchers": 106004,
-        "default_branch": "main"
+        "watchers": 106005,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

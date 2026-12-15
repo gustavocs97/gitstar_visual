@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/open-mercato/open-mercato/releases{/id}",
         "deployments_url": "https://api.github.com/repos/open-mercato/open-mercato/deployments",
         "created_at": "2025-09-10T13:27:45Z",
-        "updated_at": "2026-12-15T01:19:31Z",
-        "pushed_at": "2026-12-15T02:15:27Z",
+        "updated_at": "2026-12-15T02:24:36Z",
+        "pushed_at": "2026-12-15T02:44:42Z",
         "git_url": "git://github.com/open-mercato/open-mercato.git",
         "ssh_url": "git@github.com:open-mercato/open-mercato.git",
         "clone_url": "https://github.com/open-mercato/open-mercato.git",
         "svn_url": "https://github.com/open-mercato/open-mercato",
         "homepage": "https://www.openmercato.com/",
-        "size": 2213744,
-        "stargazers_count": 2024,
-        "watchers_count": 2024,
+        "size": 2214212,
+        "stargazers_count": 2026,
+        "watchers_count": 2026,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2025,
+        "open_issues_count": 2030,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -117,8 +117,15 @@
         ],
         "visibility": "public",
         "forks": 523,
-        "open_issues": 2025,
-        "watchers": 2024,
-        "default_branch": "main"
+        "open_issues": 2030,
+        "watchers": 2026,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

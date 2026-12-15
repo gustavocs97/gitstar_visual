@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ruvnet/RuView/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ruvnet/RuView/deployments",
         "created_at": "2025-06-07T04:32:30Z",
-        "updated_at": "2026-12-15T02:13:06Z",
+        "updated_at": "2026-12-15T02:51:32Z",
         "pushed_at": "2026-12-15T00:28:32Z",
         "git_url": "git://github.com/ruvnet/RuView.git",
         "ssh_url": "git@github.com:ruvnet/RuView.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/ruvnet/RuView",
         "homepage": "https://cognitum.one",
         "size": 429815,
-        "stargazers_count": 107414,
-        "watchers_count": 107414,
+        "stargazers_count": 107416,
+        "watchers_count": 107416,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -126,7 +126,14 @@
         "visibility": "public",
         "forks": 13988,
         "open_issues": 702,
-        "watchers": 107414,
-        "default_branch": "main"
+        "watchers": 107416,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

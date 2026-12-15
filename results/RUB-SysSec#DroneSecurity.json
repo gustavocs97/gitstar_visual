@@ -107,6 +107,13 @@
         "forks": 230,
         "open_issues": 21,
         "watchers": 1345,
-        "default_branch": "public_squash"
+        "default_branch": "public_squash",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

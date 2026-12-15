@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/xtekky/gpt4free/releases{/id}",
         "deployments_url": "https://api.github.com/repos/xtekky/gpt4free/deployments",
         "created_at": "2023-03-29T17:00:43Z",
-        "updated_at": "2026-12-15T01:50:58Z",
+        "updated_at": "2026-12-15T02:40:00Z",
         "pushed_at": "2026-12-14T15:22:31Z",
         "git_url": "git://github.com/xtekky/gpt4free.git",
         "ssh_url": "git@github.com:xtekky/gpt4free.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/xtekky/gpt4free",
         "homepage": "https://t.me/g4f_channel",
         "size": 318974,
-        "stargazers_count": 67211,
-        "watchers_count": 67211,
+        "stargazers_count": 67210,
+        "watchers_count": 67210,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 13408,
+        "forks_count": 13406,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,9 +125,16 @@
             "reverse-engineering"
         ],
         "visibility": "public",
-        "forks": 13408,
+        "forks": 13406,
         "open_issues": 3,
-        "watchers": 67211,
-        "default_branch": "main"
+        "watchers": 67210,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

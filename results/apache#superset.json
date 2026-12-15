@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/apache/superset.git",
         "svn_url": "https://github.com/apache/superset",
         "homepage": "https://superset.apache.org/",
-        "size": 1634546,
+        "size": 1634556,
         "stargazers_count": 75922,
         "watchers_count": 75922,
         "language": "Python",
@@ -126,6 +126,13 @@
         "forks": 18690,
         "open_issues": 570,
         "watchers": 75922,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

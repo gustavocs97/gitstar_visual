@@ -116,6 +116,13 @@
         "forks": 392,
         "open_issues": 1347,
         "watchers": 1703,
-        "default_branch": "2026.08-rc"
+        "default_branch": "2026.08-rc",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

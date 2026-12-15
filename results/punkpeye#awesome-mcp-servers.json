@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/punkpeye/awesome-mcp-servers/releases{/id}",
         "deployments_url": "https://api.github.com/repos/punkpeye/awesome-mcp-servers/deployments",
         "created_at": "2024-11-30T04:49:10Z",
-        "updated_at": "2026-12-15T02:13:00Z",
+        "updated_at": "2026-12-15T02:29:44Z",
         "pushed_at": "2026-12-14T13:08:38Z",
         "git_url": "git://github.com/punkpeye/awesome-mcp-servers.git",
         "ssh_url": "git@github.com:punkpeye/awesome-mcp-servers.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "homepage": "https://glama.ai/mcp/servers",
         "size": 679138,
-        "stargazers_count": 99183,
-        "watchers_count": 99183,
+        "stargazers_count": 99184,
+        "watchers_count": 99184,
         "language": null,
         "has_issues": false,
         "has_projects": false,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 22682,
+        "forks_count": 22684,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,9 +107,16 @@
             "mcp"
         ],
         "visibility": "public",
-        "forks": 22682,
+        "forks": 22684,
         "open_issues": 7374,
-        "watchers": 99183,
-        "default_branch": "main"
+        "watchers": 99184,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

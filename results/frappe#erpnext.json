@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/frappe/erpnext.git",
         "svn_url": "https://github.com/frappe/erpnext",
         "homepage": "https://frappe.io/erpnext",
-        "size": 2157058,
+        "size": 2157059,
         "stargazers_count": 42169,
         "watchers_count": 42169,
         "language": "Python",
@@ -124,6 +124,13 @@
         "forks": 13809,
         "open_issues": 1733,
         "watchers": 42169,
-        "default_branch": "develop"
+        "default_branch": "develop",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

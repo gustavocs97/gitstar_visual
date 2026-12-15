@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Vincentwei1021/video-shotcraft/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Vincentwei1021/video-shotcraft/deployments",
         "created_at": "2026-07-19T11:44:41Z",
-        "updated_at": "2026-12-15T02:07:22Z",
+        "updated_at": "2026-12-15T02:52:16Z",
         "pushed_at": "2026-12-14T07:24:28Z",
         "git_url": "git://github.com/Vincentwei1021/video-shotcraft.git",
         "ssh_url": "git@github.com:Vincentwei1021/video-shotcraft.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/Vincentwei1021/video-shotcraft",
         "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
         "size": 208596,
-        "stargazers_count": 27104,
-        "watchers_count": 27104,
+        "stargazers_count": 27112,
+        "watchers_count": 27112,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -121,7 +121,14 @@
         "visibility": "public",
         "forks": 2444,
         "open_issues": 4,
-        "watchers": 27104,
-        "default_branch": "main"
+        "watchers": 27112,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/meta/hhvm.git",
         "svn_url": "https://github.com/meta/hhvm",
         "homepage": "https://hhvm.com",
-        "size": 903278,
+        "size": 903275,
         "stargazers_count": 18702,
         "watchers_count": 18702,
         "language": "C++",
@@ -112,6 +112,13 @@
         "forks": 3063,
         "open_issues": 566,
         "watchers": 18702,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

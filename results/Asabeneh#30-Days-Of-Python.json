@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Asabeneh/30-Days-Of-Python/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Asabeneh/30-Days-Of-Python/deployments",
         "created_at": "2019-11-19T17:24:16Z",
-        "updated_at": "2026-12-15T02:09:56Z",
+        "updated_at": "2026-12-15T02:50:57Z",
         "pushed_at": "2026-09-30T08:10:34Z",
         "git_url": "git://github.com/Asabeneh/30-Days-Of-Python.git",
         "ssh_url": "git@github.com:Asabeneh/30-Days-Of-Python.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/Asabeneh/30-Days-Of-Python",
         "homepage": "",
         "size": 31550,
-        "stargazers_count": 80693,
-        "watchers_count": 80693,
+        "stargazers_count": 80695,
+        "watchers_count": 80695,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -116,7 +116,14 @@
         "visibility": "public",
         "forks": 14407,
         "open_issues": 262,
-        "watchers": 80693,
-        "default_branch": "master"
+        "watchers": 80695,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

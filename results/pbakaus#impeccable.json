@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/pbakaus/impeccable/releases{/id}",
         "deployments_url": "https://api.github.com/repos/pbakaus/impeccable/deployments",
         "created_at": "2025-11-16T01:52:04Z",
-        "updated_at": "2026-12-15T02:15:27Z",
-        "pushed_at": "2026-12-15T02:06:19Z",
+        "updated_at": "2026-12-15T02:45:47Z",
+        "pushed_at": "2026-12-15T02:50:43Z",
         "git_url": "git://github.com/pbakaus/impeccable.git",
         "ssh_url": "git@github.com:pbakaus/impeccable.git",
         "clone_url": "https://github.com/pbakaus/impeccable.git",
         "svn_url": "https://github.com/pbakaus/impeccable",
         "homepage": "https://impeccable.style",
         "size": 993593,
-        "stargazers_count": 126590,
-        "watchers_count": 126590,
+        "stargazers_count": 126597,
+        "watchers_count": 126597,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 79,
+        "open_issues_count": 75,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -111,8 +111,15 @@
         ],
         "visibility": "public",
         "forks": 7750,
-        "open_issues": 79,
-        "watchers": 126590,
-        "default_branch": "main"
+        "open_issues": 75,
+        "watchers": 126597,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

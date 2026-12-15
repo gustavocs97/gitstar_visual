@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/microsoft/vscode/releases{/id}",
         "deployments_url": "https://api.github.com/repos/microsoft/vscode/deployments",
         "created_at": "2015-09-03T20:23:38Z",
-        "updated_at": "2026-12-15T01:56:30Z",
+        "updated_at": "2026-12-15T02:17:20Z",
         "pushed_at": "2026-12-15T01:59:57Z",
         "git_url": "git://github.com/microsoft/vscode.git",
         "ssh_url": "git@github.com:microsoft/vscode.git",
         "clone_url": "https://github.com/microsoft/vscode.git",
         "svn_url": "https://github.com/microsoft/vscode",
         "homepage": "https://code.visualstudio.com",
-        "size": 1759097,
-        "stargazers_count": 195563,
-        "watchers_count": 195563,
+        "size": 1759145,
+        "stargazers_count": 195564,
+        "watchers_count": 195564,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 43819,
+        "forks_count": 43810,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 22042,
+        "open_issues_count": 22046,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,9 +110,16 @@
             "visual-studio-code"
         ],
         "visibility": "public",
-        "forks": 43819,
-        "open_issues": 22042,
-        "watchers": 195563,
-        "default_branch": "main"
+        "forks": 43810,
+        "open_issues": 22046,
+        "watchers": 195564,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

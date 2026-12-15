@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/lionsoul2014/ip2region.git",
         "svn_url": "https://github.com/lionsoul2014/ip2region",
         "homepage": "https://ip2region.net",
-        "size": 344438,
+        "size": 344413,
         "stargazers_count": 20050,
         "watchers_count": 20050,
         "language": "Go",
@@ -122,6 +122,13 @@
         "forks": 3125,
         "open_issues": 3,
         "watchers": 20050,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

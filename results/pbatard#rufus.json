@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/pbatard/rufus/releases{/id}",
         "deployments_url": "https://api.github.com/repos/pbatard/rufus/deployments",
         "created_at": "2011-11-19T19:12:05Z",
-        "updated_at": "2026-12-15T01:22:36Z",
+        "updated_at": "2026-12-15T02:33:32Z",
         "pushed_at": "2026-12-14T13:44:46Z",
         "git_url": "git://github.com/pbatard/rufus.git",
         "ssh_url": "git@github.com:pbatard/rufus.git",
@@ -128,6 +128,13 @@
         "forks": 3227,
         "open_issues": 13,
         "watchers": 38697,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

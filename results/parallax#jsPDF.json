@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/parallax/jsPDF/releases{/id}",
         "deployments_url": "https://api.github.com/repos/parallax/jsPDF/deployments",
         "created_at": "2009-12-06T14:56:32Z",
-        "updated_at": "2026-12-14T22:57:49Z",
+        "updated_at": "2026-12-15T02:38:18Z",
         "pushed_at": "2026-12-15T01:40:13Z",
         "git_url": "git://github.com/parallax/jsPDF.git",
         "ssh_url": "git@github.com:parallax/jsPDF.git",
         "clone_url": "https://github.com/parallax/jsPDF.git",
         "svn_url": "https://github.com/parallax/jsPDF",
         "homepage": "https://parall.ax/products/jspdf",
-        "size": 144221,
-        "stargazers_count": 31319,
-        "watchers_count": 31319,
+        "size": 144219,
+        "stargazers_count": 31320,
+        "watchers_count": 31320,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -108,7 +108,14 @@
         "visibility": "public",
         "forks": 4791,
         "open_issues": 125,
-        "watchers": 31319,
-        "default_branch": "master"
+        "watchers": 31320,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

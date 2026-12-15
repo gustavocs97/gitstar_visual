@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/ontola/atomic-server.git",
         "svn_url": "https://github.com/ontola/atomic-server",
         "homepage": "https://atomicserver.eu",
-        "size": 428120,
+        "size": 426076,
         "stargazers_count": 1650,
         "watchers_count": 1650,
         "language": "TypeScript",
@@ -118,6 +118,13 @@
         "forks": 89,
         "open_issues": 612,
         "watchers": 1650,
-        "default_branch": "develop"
+        "default_branch": "develop",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/OpenHands/OpenHands/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OpenHands/OpenHands/deployments",
         "created_at": "2024-03-13T03:33:31Z",
-        "updated_at": "2026-12-15T01:36:44Z",
+        "updated_at": "2026-12-15T02:40:40Z",
         "pushed_at": "2026-12-15T01:23:05Z",
         "git_url": "git://github.com/OpenHands/OpenHands.git",
         "ssh_url": "git@github.com:OpenHands/OpenHands.git",
         "clone_url": "https://github.com/OpenHands/OpenHands.git",
         "svn_url": "https://github.com/OpenHands/OpenHands",
         "homepage": "https://openhands.dev",
-        "size": 757143,
-        "stargazers_count": 95555,
-        "watchers_count": 95555,
+        "size": 757149,
+        "stargazers_count": 95556,
+        "watchers_count": 95556,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1389,
+        "open_issues_count": 1388,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,8 +115,15 @@
         ],
         "visibility": "public",
         "forks": 12840,
-        "open_issues": 1389,
-        "watchers": 95555,
-        "default_branch": "main"
+        "open_issues": 1388,
+        "watchers": 95556,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

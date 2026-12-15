@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/knadh/listmonk/deployments",
         "created_at": "2019-06-26T05:08:39Z",
         "updated_at": "2026-12-15T01:30:28Z",
-        "pushed_at": "2026-12-15T02:08:36Z",
+        "pushed_at": "2026-12-15T02:15:20Z",
         "git_url": "git://github.com/knadh/listmonk.git",
         "ssh_url": "git@github.com:knadh/listmonk.git",
         "clone_url": "https://github.com/knadh/listmonk.git",
@@ -121,6 +121,13 @@
         "forks": 2897,
         "open_issues": 70,
         "watchers": 24698,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

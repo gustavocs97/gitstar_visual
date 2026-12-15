@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/wazuh/wazuh.git",
         "svn_url": "https://github.com/wazuh/wazuh",
         "homepage": "https://wazuh.com/",
-        "size": 591995,
+        "size": 591999,
         "stargazers_count": 18219,
         "watchers_count": 18219,
         "language": "C++",
@@ -128,6 +128,13 @@
         "forks": 2681,
         "open_issues": 2888,
         "watchers": 18219,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

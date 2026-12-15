@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio.git",
         "svn_url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
         "homepage": null,
-        "size": 63173,
+        "size": 63193,
         "stargazers_count": 12003,
         "watchers_count": 12003,
         "language": "C#",
@@ -107,6 +107,13 @@
         "forks": 485,
         "open_issues": 189,
         "watchers": 12003,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

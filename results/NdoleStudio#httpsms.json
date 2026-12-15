@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NdoleStudio/httpsms/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NdoleStudio/httpsms/deployments",
         "created_at": "2022-05-29T14:02:55Z",
-        "updated_at": "2026-12-15T01:29:02Z",
+        "updated_at": "2026-12-15T02:51:38Z",
         "pushed_at": "2026-12-13T22:11:46Z",
         "git_url": "git://github.com/NdoleStudio/httpsms.git",
         "ssh_url": "git@github.com:NdoleStudio/httpsms.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/NdoleStudio/httpsms",
         "homepage": "https://httpsms.com",
         "size": 46722,
-        "stargazers_count": 7262,
-        "watchers_count": 7262,
+        "stargazers_count": 7263,
+        "watchers_count": 7263,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -115,7 +115,14 @@
         "visibility": "public",
         "forks": 1284,
         "open_issues": 4,
-        "watchers": 7262,
-        "default_branch": "main"
+        "watchers": 7263,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

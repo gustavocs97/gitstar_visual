@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/OpenCTI-Platform/opencti/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OpenCTI-Platform/opencti/deployments",
         "created_at": "2018-12-17T22:57:34Z",
-        "updated_at": "2026-12-15T01:34:24Z",
+        "updated_at": "2026-12-15T02:23:58Z",
         "pushed_at": "2026-12-15T02:01:24Z",
         "git_url": "git://github.com/OpenCTI-Platform/opencti.git",
         "ssh_url": "git@github.com:OpenCTI-Platform/opencti.git",
         "clone_url": "https://github.com/OpenCTI-Platform/opencti.git",
         "svn_url": "https://github.com/OpenCTI-Platform/opencti",
         "homepage": "https://opencti.io",
-        "size": 1007254,
-        "stargazers_count": 10623,
-        "watchers_count": 10623,
+        "size": 1007551,
+        "stargazers_count": 10624,
+        "watchers_count": 10624,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -114,7 +114,14 @@
         "visibility": "public",
         "forks": 1562,
         "open_issues": 2204,
-        "watchers": 10623,
-        "default_branch": "master"
+        "watchers": 10624,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

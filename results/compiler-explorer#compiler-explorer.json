@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/compiler-explorer/compiler-explorer.git",
         "svn_url": "https://github.com/compiler-explorer/compiler-explorer",
         "homepage": "https://godbolt.org",
-        "size": 142895,
+        "size": 142899,
         "stargazers_count": 19233,
         "watchers_count": 19233,
         "language": "TypeScript",
@@ -123,6 +123,13 @@
         "forks": 2202,
         "open_issues": 693,
         "watchers": 19233,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

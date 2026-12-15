@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/abiosoft/colima/releases{/id}",
         "deployments_url": "https://api.github.com/repos/abiosoft/colima/deployments",
         "created_at": "2021-09-04T09:52:22Z",
-        "updated_at": "2026-12-14T22:25:17Z",
+        "updated_at": "2026-12-15T02:16:46Z",
         "pushed_at": "2026-10-13T21:49:45Z",
         "git_url": "git://github.com/abiosoft/colima.git",
         "ssh_url": "git@github.com:abiosoft/colima.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/abiosoft/colima",
         "homepage": "https://colima.run",
         "size": 3300,
-        "stargazers_count": 32050,
-        "watchers_count": 32050,
+        "stargazers_count": 32051,
+        "watchers_count": 32051,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 661,
+        "forks_count": 662,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,9 +117,16 @@
             "nerdctl"
         ],
         "visibility": "public",
-        "forks": 661,
+        "forks": 662,
         "open_issues": 421,
-        "watchers": 32050,
-        "default_branch": "main"
+        "watchers": 32051,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

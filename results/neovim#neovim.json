@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/neovim/neovim/releases{/id}",
         "deployments_url": "https://api.github.com/repos/neovim/neovim/deployments",
         "created_at": "2014-01-31T13:39:22Z",
-        "updated_at": "2026-12-15T02:09:47Z",
+        "updated_at": "2026-12-15T02:32:21Z",
         "pushed_at": "2026-12-15T01:15:25Z",
         "git_url": "git://github.com/neovim/neovim.git",
         "ssh_url": "git@github.com:neovim/neovim.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/neovim/neovim",
         "homepage": "https://neovim.io",
         "size": 410574,
-        "stargazers_count": 104313,
-        "watchers_count": 104313,
+        "stargazers_count": 104315,
+        "watchers_count": 104315,
         "language": "Vim Script",
         "has_issues": true,
         "has_projects": false,
@@ -114,7 +114,14 @@
         "visibility": "public",
         "forks": 7364,
         "open_issues": 2020,
-        "watchers": 104313,
-        "default_branch": "master"
+        "watchers": 104315,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

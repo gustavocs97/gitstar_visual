@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/TabbyML/tabby/releases{/id}",
         "deployments_url": "https://api.github.com/repos/TabbyML/tabby/deployments",
         "created_at": "2023-03-16T09:18:01Z",
-        "updated_at": "2026-12-14T13:33:54Z",
+        "updated_at": "2026-12-15T02:25:25Z",
         "pushed_at": "2026-06-30T20:38:02Z",
         "git_url": "git://github.com/TabbyML/tabby.git",
         "ssh_url": "git@github.com:TabbyML/tabby.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/TabbyML/tabby",
         "homepage": "https://tabbyml.com",
         "size": 109305,
-        "stargazers_count": 33934,
-        "watchers_count": 33934,
+        "stargazers_count": 33935,
+        "watchers_count": 33935,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -116,7 +116,14 @@
         "visibility": "public",
         "forks": 1804,
         "open_issues": 355,
-        "watchers": 33934,
-        "default_branch": "main"
+        "watchers": 33935,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

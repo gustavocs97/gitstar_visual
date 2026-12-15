@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jekyll/jekyll/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jekyll/jekyll/deployments",
         "created_at": "2008-10-20T06:29:03Z",
-        "updated_at": "2026-12-14T17:17:34Z",
+        "updated_at": "2026-12-15T02:46:39Z",
         "pushed_at": "2026-10-13T18:44:40Z",
         "git_url": "git://github.com/jekyll/jekyll.git",
         "ssh_url": "git@github.com:jekyll/jekyll.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/jekyll/jekyll",
         "homepage": "https://jekyllrb.com",
         "size": 71705,
-        "stargazers_count": 51823,
-        "watchers_count": 51823,
+        "stargazers_count": 51824,
+        "watchers_count": 51824,
         "language": "Ruby",
         "has_issues": true,
         "has_projects": true,
@@ -113,7 +113,14 @@
         "visibility": "public",
         "forks": 10309,
         "open_issues": 306,
-        "watchers": 51823,
-        "default_branch": "master"
+        "watchers": 51824,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

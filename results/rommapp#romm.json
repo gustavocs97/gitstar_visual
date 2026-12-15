@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/rommapp/romm.git",
         "svn_url": "https://github.com/rommapp/romm",
         "homepage": "https://romm.app",
-        "size": 467231,
+        "size": 467227,
         "stargazers_count": 14681,
         "watchers_count": 14681,
         "language": "Python",
@@ -113,6 +113,13 @@
         "forks": 829,
         "open_issues": 200,
         "watchers": 14681,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

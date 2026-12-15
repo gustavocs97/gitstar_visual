@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/0xk1h0/ChatGPT_DAN/releases{/id}",
         "deployments_url": "https://api.github.com/repos/0xk1h0/ChatGPT_DAN/deployments",
         "created_at": "2023-02-15T09:48:18Z",
-        "updated_at": "2026-12-15T01:38:50Z",
+        "updated_at": "2026-12-15T02:26:02Z",
         "pushed_at": "2026-11-09T03:54:41Z",
         "git_url": "git://github.com/0xk1h0/ChatGPT_DAN.git",
         "ssh_url": "git@github.com:0xk1h0/ChatGPT_DAN.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/0xk1h0/ChatGPT_DAN",
         "homepage": "",
         "size": 69,
-        "stargazers_count": 13602,
-        "watchers_count": 13602,
+        "stargazers_count": 13603,
+        "watchers_count": 13603,
         "language": null,
         "has_issues": true,
         "has_projects": true,
@@ -107,7 +107,14 @@
         "visibility": "public",
         "forks": 1398,
         "open_issues": 93,
-        "watchers": 13602,
-        "default_branch": "main"
+        "watchers": 13603,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

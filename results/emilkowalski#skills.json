@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/emilkowalski/skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/emilkowalski/skills/deployments",
         "created_at": "2026-03-16T13:52:31Z",
-        "updated_at": "2026-12-15T02:14:21Z",
+        "updated_at": "2026-12-15T02:51:30Z",
         "pushed_at": "2026-12-13T12:40:03Z",
         "git_url": "git://github.com/emilkowalski/skills.git",
         "ssh_url": "git@github.com:emilkowalski/skills.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/emilkowalski/skills",
         "homepage": "https://aiforui.dev/skills",
         "size": 1088,
-        "stargazers_count": 65400,
-        "watchers_count": 65400,
+        "stargazers_count": 65404,
+        "watchers_count": 65404,
         "language": "Markdown",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3960,
+        "forks_count": 3961,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,9 +111,16 @@
             "design-engineering"
         ],
         "visibility": "public",
-        "forks": 3960,
+        "forks": 3961,
         "open_issues": 6,
-        "watchers": 65400,
-        "default_branch": "main"
+        "watchers": 65404,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

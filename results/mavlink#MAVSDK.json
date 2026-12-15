@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/mavlink/MAVSDK/deployments",
         "created_at": "2017-06-19T19:54:57Z",
         "updated_at": "2026-12-12T15:47:05Z",
-        "pushed_at": "2026-12-14T23:35:52Z",
+        "pushed_at": "2026-12-15T02:46:38Z",
         "git_url": "git://github.com/mavlink/MAVSDK.git",
         "ssh_url": "git@github.com:mavlink/MAVSDK.git",
         "clone_url": "https://github.com/mavlink/MAVSDK.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 17,
+        "open_issues_count": 16,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -111,8 +111,15 @@
         ],
         "visibility": "public",
         "forks": 672,
-        "open_issues": 17,
+        "open_issues": 16,
         "watchers": 974,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

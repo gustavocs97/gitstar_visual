@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/PrefectHQ/fastmcp/releases{/id}",
         "deployments_url": "https://api.github.com/repos/PrefectHQ/fastmcp/deployments",
         "created_at": "2024-11-30T01:47:40Z",
-        "updated_at": "2026-12-15T01:50:30Z",
-        "pushed_at": "2026-12-15T01:48:49Z",
+        "updated_at": "2026-12-15T02:41:02Z",
+        "pushed_at": "2026-12-15T02:51:07Z",
         "git_url": "git://github.com/PrefectHQ/fastmcp.git",
         "ssh_url": "git@github.com:PrefectHQ/fastmcp.git",
         "clone_url": "https://github.com/PrefectHQ/fastmcp.git",
         "svn_url": "https://github.com/PrefectHQ/fastmcp",
         "homepage": "https://gofastmcp.com",
-        "size": 78042,
-        "stargazers_count": 28986,
-        "watchers_count": 28986,
+        "size": 78026,
+        "stargazers_count": 28987,
+        "watchers_count": 28987,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 143,
+        "open_issues_count": 144,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -115,8 +115,15 @@
         ],
         "visibility": "public",
         "forks": 2737,
-        "open_issues": 143,
-        "watchers": 28986,
-        "default_branch": "main"
+        "open_issues": 144,
+        "watchers": 28987,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

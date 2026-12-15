@@ -114,6 +114,13 @@
         "forks": 1267,
         "open_issues": 65,
         "watchers": 5528,
-        "default_branch": "multi-device"
+        "default_branch": "multi-device",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

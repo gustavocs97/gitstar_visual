@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/Kong/insomnia/deployments",
         "created_at": "2016-04-23T03:54:26Z",
         "updated_at": "2026-12-15T02:09:38Z",
-        "pushed_at": "2026-12-15T01:05:29Z",
+        "pushed_at": "2026-12-15T02:43:02Z",
         "git_url": "git://github.com/Kong/insomnia.git",
         "ssh_url": "git@github.com:Kong/insomnia.git",
         "clone_url": "https://github.com/Kong/insomnia.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 929,
+        "open_issues_count": 930,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -116,8 +116,15 @@
         ],
         "visibility": "public",
         "forks": 2398,
-        "open_issues": 929,
+        "open_issues": 930,
         "watchers": 40224,
-        "default_branch": "develop"
+        "default_branch": "develop",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

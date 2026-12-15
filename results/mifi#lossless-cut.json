@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mifi/lossless-cut/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mifi/lossless-cut/deployments",
         "created_at": "2016-10-30T10:49:56Z",
-        "updated_at": "2026-12-15T01:17:28Z",
+        "updated_at": "2026-12-15T02:43:19Z",
         "pushed_at": "2026-12-14T10:42:01Z",
         "git_url": "git://github.com/mifi/lossless-cut.git",
         "ssh_url": "git@github.com:mifi/lossless-cut.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/mifi/lossless-cut",
         "homepage": "https://losslesscut.app/",
         "size": 27894,
-        "stargazers_count": 47095,
-        "watchers_count": 47095,
+        "stargazers_count": 47097,
+        "watchers_count": 47097,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -117,7 +117,14 @@
         "visibility": "public",
         "forks": 2441,
         "open_issues": 193,
-        "watchers": 47095,
-        "default_branch": "master"
+        "watchers": 47097,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

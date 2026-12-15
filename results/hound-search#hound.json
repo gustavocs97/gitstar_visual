@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/hound-search/hound/deployments",
         "created_at": "2015-01-07T19:38:37Z",
         "updated_at": "2026-12-14T03:03:02Z",
-        "pushed_at": "2026-12-15T02:02:07Z",
+        "pushed_at": "2026-12-15T02:46:56Z",
         "git_url": "git://github.com/hound-search/hound.git",
         "ssh_url": "git@github.com:hound-search/hound.git",
         "clone_url": "https://github.com/hound-search/hound.git",
@@ -109,6 +109,13 @@
         "forks": 607,
         "open_issues": 113,
         "watchers": 5907,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

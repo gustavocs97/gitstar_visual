@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/storytold/filmcraft/releases{/id}",
         "deployments_url": "https://api.github.com/repos/storytold/filmcraft/deployments",
         "created_at": "2026-09-30T13:41:20Z",
-        "updated_at": "2026-12-15T01:57:04Z",
-        "pushed_at": "2026-12-15T02:11:12Z",
+        "updated_at": "2026-12-15T02:21:09Z",
+        "pushed_at": "2026-12-15T02:29:34Z",
         "git_url": "git://github.com/storytold/filmcraft.git",
         "ssh_url": "git@github.com:storytold/filmcraft.git",
         "clone_url": "https://github.com/storytold/filmcraft.git",
         "svn_url": "https://github.com/storytold/filmcraft",
         "homepage": "https://getartcraft.com/apps/filmcraft",
-        "size": 62716,
-        "stargazers_count": 19923,
-        "watchers_count": 19923,
+        "size": 62613,
+        "stargazers_count": 19925,
+        "watchers_count": 19925,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2546,
+        "open_issues_count": 2545,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -112,8 +112,15 @@
         ],
         "visibility": "public",
         "forks": 7868,
-        "open_issues": 2546,
-        "watchers": 19923,
-        "default_branch": "main"
+        "open_issues": 2545,
+        "watchers": 19925,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

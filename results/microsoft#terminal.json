@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/microsoft/terminal.git",
         "svn_url": "https://github.com/microsoft/terminal",
         "homepage": "",
-        "size": 182802,
+        "size": 182806,
         "stargazers_count": 105659,
         "watchers_count": 105659,
         "language": "C++",
@@ -119,6 +119,13 @@
         "forks": 9771,
         "open_issues": 1788,
         "watchers": 105659,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

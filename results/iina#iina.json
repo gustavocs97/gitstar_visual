@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/iina/iina.git",
         "svn_url": "https://github.com/iina/iina",
         "homepage": "https://iina.io",
-        "size": 253108,
+        "size": 253147,
         "stargazers_count": 47534,
         "watchers_count": 47534,
         "language": "Swift",
@@ -114,6 +114,13 @@
         "forks": 3031,
         "open_issues": 2028,
         "watchers": 47534,
-        "default_branch": "develop"
+        "default_branch": "develop",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

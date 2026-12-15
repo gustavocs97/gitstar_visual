@@ -116,6 +116,13 @@
         "forks": 10847,
         "open_issues": 11,
         "watchers": 36557,
-        "default_branch": "doc-zh"
+        "default_branch": "doc-zh",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

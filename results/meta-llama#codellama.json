@@ -107,6 +107,13 @@
         "forks": 1920,
         "open_issues": 116,
         "watchers": 16184,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

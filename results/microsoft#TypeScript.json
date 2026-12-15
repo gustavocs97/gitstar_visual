@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 14368,
+        "forks_count": 14369,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 5353,
+        "open_issues_count": 5354,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -109,9 +109,16 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 14368,
-        "open_issues": 5353,
+        "forks": 14369,
+        "open_issues": 5354,
         "watchers": 112053,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

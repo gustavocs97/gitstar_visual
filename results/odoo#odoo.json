@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/odoo/odoo/deployments",
         "created_at": "2014-05-13T15:38:58Z",
         "updated_at": "2026-12-14T23:52:38Z",
-        "pushed_at": "2026-12-15T02:14:12Z",
+        "pushed_at": "2026-12-15T02:41:48Z",
         "git_url": "git://github.com/odoo/odoo.git",
         "ssh_url": "git@github.com:odoo/odoo.git",
         "clone_url": "https://github.com/odoo/odoo.git",
         "svn_url": "https://github.com/odoo/odoo",
         "homepage": "https://www.odoo.com",
-        "size": 18968314,
+        "size": 18968312,
         "stargazers_count": 56497,
         "watchers_count": 56497,
         "language": "Python",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 11784,
+        "open_issues_count": 11789,
         "license": {
             "key": "other",
             "name": "Other",
@@ -113,8 +113,15 @@
         ],
         "visibility": "public",
         "forks": 34563,
-        "open_issues": 11784,
+        "open_issues": 11789,
         "watchers": 56497,
-        "default_branch": "20.0"
+        "default_branch": "20.0",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

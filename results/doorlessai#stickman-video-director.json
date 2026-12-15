@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/doorlessai/stickman-video-director/releases{/id}",
         "deployments_url": "https://api.github.com/repos/doorlessai/stickman-video-director/deployments",
         "created_at": "2026-08-03T07:44:33Z",
-        "updated_at": "2026-12-15T01:56:40Z",
+        "updated_at": "2026-12-15T02:50:57Z",
         "pushed_at": "2026-12-14T07:45:26Z",
         "git_url": "git://github.com/doorlessai/stickman-video-director.git",
         "ssh_url": "git@github.com:doorlessai/stickman-video-director.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/doorlessai/stickman-video-director",
         "homepage": "https://doorlessai.github.io/stickman-video-director/",
         "size": 968656,
-        "stargazers_count": 11783,
-        "watchers_count": 11783,
+        "stargazers_count": 11788,
+        "watchers_count": 11788,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1952,
+        "forks_count": 1953,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,9 +125,16 @@
             "youtube-shorts"
         ],
         "visibility": "public",
-        "forks": 1952,
+        "forks": 1953,
         "open_issues": 1,
-        "watchers": 11783,
-        "default_branch": "main"
+        "watchers": 11788,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

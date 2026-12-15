@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/usememos/memos/releases{/id}",
         "deployments_url": "https://api.github.com/repos/usememos/memos/deployments",
         "created_at": "2021-12-08T15:30:18Z",
-        "updated_at": "2026-12-15T01:33:11Z",
+        "updated_at": "2026-12-15T02:41:16Z",
         "pushed_at": "2026-12-15T01:18:28Z",
         "git_url": "git://github.com/usememos/memos.git",
         "ssh_url": "git@github.com:usememos/memos.git",
         "clone_url": "https://github.com/usememos/memos.git",
         "svn_url": "https://github.com/usememos/memos",
         "homepage": "https://usememos.com",
-        "size": 51363,
-        "stargazers_count": 65091,
-        "watchers_count": 65091,
+        "size": 51390,
+        "stargazers_count": 65092,
+        "watchers_count": 65092,
         "language": "Go",
         "has_issues": true,
         "has_projects": false,
@@ -121,7 +121,14 @@
         "visibility": "public",
         "forks": 5069,
         "open_issues": 77,
-        "watchers": 65091,
-        "default_branch": "main"
+        "watchers": 65092,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

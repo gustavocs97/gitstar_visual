@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/agalwood/Motrix/releases{/id}",
         "deployments_url": "https://api.github.com/repos/agalwood/Motrix/deployments",
         "created_at": "2018-12-18T11:45:05Z",
-        "updated_at": "2026-12-15T02:07:30Z",
+        "updated_at": "2026-12-15T02:43:34Z",
         "pushed_at": "2026-12-15T02:13:40Z",
         "git_url": "git://github.com/agalwood/Motrix.git",
         "ssh_url": "git@github.com:agalwood/Motrix.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/agalwood/Motrix",
         "homepage": "https://motrix.app",
         "size": 99637,
-        "stargazers_count": 59651,
-        "watchers_count": 59651,
+        "stargazers_count": 59653,
+        "watchers_count": 59653,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -118,7 +118,14 @@
         "visibility": "public",
         "forks": 5228,
         "open_issues": 165,
-        "watchers": 59651,
-        "default_branch": "main"
+        "watchers": 59653,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

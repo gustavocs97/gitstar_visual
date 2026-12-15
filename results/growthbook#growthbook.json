@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/growthbook/growthbook/deployments",
         "created_at": "2021-05-07T23:11:51Z",
         "updated_at": "2026-12-14T19:38:29Z",
-        "pushed_at": "2026-12-15T01:49:02Z",
+        "pushed_at": "2026-12-15T02:28:48Z",
         "git_url": "git://github.com/growthbook/growthbook.git",
         "ssh_url": "git@github.com:growthbook/growthbook.git",
         "clone_url": "https://github.com/growthbook/growthbook.git",
         "svn_url": "https://github.com/growthbook/growthbook",
         "homepage": "https://www.growthbook.io",
-        "size": 325193,
+        "size": 325375,
         "stargazers_count": 8720,
         "watchers_count": 8720,
         "language": "TypeScript",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 998,
+        "open_issues_count": 997,
         "license": {
             "key": "other",
             "name": "Other",
@@ -126,8 +126,15 @@
         ],
         "visibility": "public",
         "forks": 944,
-        "open_issues": 998,
+        "open_issues": 997,
         "watchers": 8720,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -101,6 +101,13 @@
         "forks": 332,
         "open_issues": 4,
         "watchers": 910,
-        "default_branch": "myzap2.0"
+        "default_branch": "myzap2.0",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

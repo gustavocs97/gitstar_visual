@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/immersive-translate/immersive-translate/releases{/id}",
         "deployments_url": "https://api.github.com/repos/immersive-translate/immersive-translate/deployments",
         "created_at": "2022-12-07T12:35:35Z",
-        "updated_at": "2026-12-14T23:37:09Z",
+        "updated_at": "2026-12-15T02:23:20Z",
         "pushed_at": "2026-12-12T14:51:37Z",
         "git_url": "git://github.com/immersive-translate/immersive-translate.git",
         "ssh_url": "git@github.com:immersive-translate/immersive-translate.git",
@@ -106,6 +106,13 @@
         "forks": 1176,
         "open_issues": 317,
         "watchers": 20007,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

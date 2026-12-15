@@ -101,6 +101,13 @@
         "forks": 6,
         "open_issues": 1,
         "watchers": 91,
-        "default_branch": "badge"
+        "default_branch": "badge",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kholia/OSX-KVM/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kholia/OSX-KVM/deployments",
         "created_at": "2015-11-06T12:27:28Z",
-        "updated_at": "2026-12-14T21:42:46Z",
+        "updated_at": "2026-12-15T02:29:45Z",
         "pushed_at": "2026-01-26T07:36:59Z",
         "git_url": "git://github.com/kholia/OSX-KVM.git",
         "ssh_url": "git@github.com:kholia/OSX-KVM.git",
@@ -119,6 +119,13 @@
         "forks": 2054,
         "open_issues": 26,
         "watchers": 23891,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/gaia-solutions-on-demand/DFireDataset.git",
         "svn_url": "https://github.com/gaia-solutions-on-demand/DFireDataset",
         "homepage": "",
-        "size": 10627,
+        "size": 10630,
         "stargazers_count": 498,
         "watchers_count": 498,
         "language": "Python",
@@ -113,6 +113,13 @@
         "forks": 53,
         "open_issues": 0,
         "watchers": 498,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mjmirza/app-store-compliance/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mjmirza/app-store-compliance/deployments",
         "created_at": "2026-06-06T11:29:45Z",
-        "updated_at": "2026-12-15T02:08:32Z",
+        "updated_at": "2026-12-15T02:51:30Z",
         "pushed_at": "2026-12-05T11:51:35Z",
         "git_url": "git://github.com/mjmirza/app-store-compliance.git",
         "ssh_url": "git@github.com:mjmirza/app-store-compliance.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/mjmirza/app-store-compliance",
         "homepage": "https://mjmirza.github.io/app-store-compliance/",
         "size": 3703,
-        "stargazers_count": 11917,
-        "watchers_count": 11917,
+        "stargazers_count": 11919,
+        "watchers_count": 11919,
         "language": "Shell",
         "has_issues": true,
         "has_projects": true,
@@ -127,7 +127,14 @@
         "visibility": "public",
         "forks": 884,
         "open_issues": 36,
-        "watchers": 11917,
-        "default_branch": "main"
+        "watchers": 11919,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

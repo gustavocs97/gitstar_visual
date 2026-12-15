@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/react/react-native/releases{/id}",
         "deployments_url": "https://api.github.com/repos/react/react-native/deployments",
         "created_at": "2015-01-09T18:10:16Z",
-        "updated_at": "2026-12-15T01:48:04Z",
+        "updated_at": "2026-12-15T02:49:51Z",
         "pushed_at": "2026-12-14T23:27:17Z",
         "git_url": "git://github.com/react/react-native.git",
         "ssh_url": "git@github.com:react/react-native.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/react/react-native",
         "homepage": "https://reactnative.dev",
         "size": 1013695,
-        "stargazers_count": 127124,
-        "watchers_count": 127124,
+        "stargazers_count": 127126,
+        "watchers_count": 127126,
         "language": "C++",
         "has_issues": true,
         "has_projects": false,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 25498,
+        "forks_count": 25499,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1649,
+        "open_issues_count": 1650,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -113,9 +113,16 @@
             "react-native"
         ],
         "visibility": "public",
-        "forks": 25498,
-        "open_issues": 1649,
-        "watchers": 127124,
-        "default_branch": "main"
+        "forks": 25499,
+        "open_issues": 1650,
+        "watchers": 127126,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

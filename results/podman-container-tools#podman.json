@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/podman-container-tools/podman/releases{/id}",
         "deployments_url": "https://api.github.com/repos/podman-container-tools/podman/deployments",
         "created_at": "2017-11-01T15:01:27Z",
-        "updated_at": "2026-12-14T23:36:23Z",
+        "updated_at": "2026-12-15T02:31:12Z",
         "pushed_at": "2026-12-14T21:54:58Z",
         "git_url": "git://github.com/podman-container-tools/podman.git",
         "ssh_url": "git@github.com:podman-container-tools/podman.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/podman-container-tools/podman",
         "homepage": "https://podman.io",
         "size": 197517,
-        "stargazers_count": 33517,
-        "watchers_count": 33517,
+        "stargazers_count": 33519,
+        "watchers_count": 33519,
         "language": "Go",
         "has_issues": true,
         "has_projects": true,
@@ -112,7 +112,14 @@
         "visibility": "public",
         "forks": 3507,
         "open_issues": 997,
-        "watchers": 33517,
-        "default_branch": "main"
+        "watchers": 33519,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

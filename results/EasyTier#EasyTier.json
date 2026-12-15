@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/EasyTier/EasyTier/releases{/id}",
         "deployments_url": "https://api.github.com/repos/EasyTier/EasyTier/deployments",
         "created_at": "2023-09-29T17:03:53Z",
-        "updated_at": "2026-12-15T01:37:02Z",
+        "updated_at": "2026-12-15T02:45:12Z",
         "pushed_at": "2026-12-14T17:33:09Z",
         "git_url": "git://github.com/EasyTier/EasyTier.git",
         "ssh_url": "git@github.com:EasyTier/EasyTier.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/EasyTier/EasyTier",
         "homepage": "https://easytier.cn",
         "size": 43448,
-        "stargazers_count": 15565,
-        "watchers_count": 15565,
+        "stargazers_count": 15567,
+        "watchers_count": 15567,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -113,7 +113,14 @@
         "visibility": "public",
         "forks": 1626,
         "open_issues": 452,
-        "watchers": 15565,
-        "default_branch": "main"
+        "watchers": 15567,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

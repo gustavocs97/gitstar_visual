@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/estkme-group/openeuicc/releases{/id}",
         "deployments_url": "https://api.github.com/repos/estkme-group/openeuicc/deployments",
         "created_at": "2023-11-20T02:59:22Z",
-        "updated_at": "2026-12-14T12:18:05Z",
+        "updated_at": "2026-12-15T02:45:22Z",
         "pushed_at": "2026-12-12T17:04:53Z",
         "git_url": "git://github.com/estkme-group/openeuicc.git",
         "ssh_url": "git@github.com:estkme-group/openeuicc.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/estkme-group/openeuicc",
         "homepage": "https://gitea.angry.im/PeterCxy/OpenEUICC",
         "size": 2749,
-        "stargazers_count": 1157,
-        "watchers_count": 1157,
+        "stargazers_count": 1159,
+        "watchers_count": 1159,
         "language": "Kotlin",
         "has_issues": false,
         "has_projects": false,
@@ -106,7 +106,14 @@
         "visibility": "public",
         "forks": 138,
         "open_issues": 0,
-        "watchers": 1157,
-        "default_branch": "master"
+        "watchers": 1159,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

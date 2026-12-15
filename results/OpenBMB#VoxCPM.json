@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 5035,
+        "forks_count": 5036,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,9 +119,16 @@
             "voxcpm"
         ],
         "visibility": "public",
-        "forks": 5035,
+        "forks": 5036,
         "open_issues": 192,
         "watchers": 44133,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

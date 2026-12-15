@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/meta/astryx/releases{/id}",
         "deployments_url": "https://api.github.com/repos/meta/astryx/deployments",
         "created_at": "2026-01-09T16:20:32Z",
-        "updated_at": "2026-12-15T01:59:15Z",
-        "pushed_at": "2026-12-15T02:03:05Z",
+        "updated_at": "2026-12-15T02:39:55Z",
+        "pushed_at": "2026-12-15T02:50:54Z",
         "git_url": "git://github.com/meta/astryx.git",
         "ssh_url": "org-69631@github.com:meta/astryx.git",
         "clone_url": "https://github.com/meta/astryx.git",
         "svn_url": "https://github.com/meta/astryx",
         "homepage": "http://astryx.atmeta.com",
-        "size": 1473806,
-        "stargazers_count": 36279,
-        "watchers_count": 36279,
+        "size": 1473773,
+        "stargazers_count": 36280,
+        "watchers_count": 36280,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 910,
+        "open_issues_count": 912,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 2823,
-        "open_issues": 910,
-        "watchers": 36279,
-        "default_branch": "main"
+        "open_issues": 912,
+        "watchers": 36280,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

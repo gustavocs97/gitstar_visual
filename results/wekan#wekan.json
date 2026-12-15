@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/wekan/wekan.git",
         "svn_url": "https://github.com/wekan/wekan",
         "homepage": "https://wekan.fi",
-        "size": 665156,
+        "size": 666372,
         "stargazers_count": 21190,
         "watchers_count": 21190,
         "language": "JavaScript",
@@ -117,6 +117,13 @@
         "forks": 3001,
         "open_issues": 0,
         "watchers": 21190,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tiann/KernelSU/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tiann/KernelSU/deployments",
         "created_at": "2022-12-09T14:03:54Z",
-        "updated_at": "2026-12-15T02:14:46Z",
+        "updated_at": "2026-12-15T02:34:30Z",
         "pushed_at": "2026-12-15T01:15:06Z",
         "git_url": "git://github.com/tiann/KernelSU.git",
         "ssh_url": "git@github.com:tiann/KernelSU.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/tiann/KernelSU",
         "homepage": "https://kernelsu.org",
         "size": 30630,
-        "stargazers_count": 22009,
-        "watchers_count": 22009,
+        "stargazers_count": 22012,
+        "watchers_count": 22012,
         "language": "Kotlin",
         "has_issues": true,
         "has_projects": false,
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 5556,
+        "forks_count": 5558,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,9 +110,16 @@
             "su"
         ],
         "visibility": "public",
-        "forks": 5556,
+        "forks": 5558,
         "open_issues": 90,
-        "watchers": 22009,
-        "default_branch": "main"
+        "watchers": 22012,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

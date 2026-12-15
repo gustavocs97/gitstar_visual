@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/e2b-dev/awesome-ai-agents/releases{/id}",
         "deployments_url": "https://api.github.com/repos/e2b-dev/awesome-ai-agents/deployments",
         "created_at": "2023-06-19T00:20:06Z",
-        "updated_at": "2026-12-14T23:28:31Z",
+        "updated_at": "2026-12-15T02:26:54Z",
         "pushed_at": "2026-12-05T18:29:00Z",
         "git_url": "git://github.com/e2b-dev/awesome-ai-agents.git",
         "ssh_url": "git@github.com:e2b-dev/awesome-ai-agents.git",
@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 4083,
+        "forks_count": 4084,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -118,9 +118,16 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 4083,
+        "forks": 4084,
         "open_issues": 1553,
         "watchers": 31327,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

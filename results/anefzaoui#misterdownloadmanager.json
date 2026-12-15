@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases{/id}",
         "deployments_url": "https://api.github.com/repos/anefzaoui/misterdownloadmanager/deployments",
         "created_at": "2026-10-29T01:25:19Z",
-        "updated_at": "2026-12-15T02:15:05Z",
+        "updated_at": "2026-12-15T02:34:02Z",
         "pushed_at": "2026-12-15T01:18:53Z",
         "git_url": "git://github.com/anefzaoui/misterdownloadmanager.git",
         "ssh_url": "git@github.com:anefzaoui/misterdownloadmanager.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/anefzaoui/misterdownloadmanager",
         "homepage": "https://misterdownloadmanager.com",
         "size": 1963618,
-        "stargazers_count": 24502,
-        "watchers_count": 24502,
+        "stargazers_count": 24506,
+        "watchers_count": 24506,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 60,
+        "open_issues_count": 59,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -126,8 +126,15 @@
         ],
         "visibility": "public",
         "forks": 2048,
-        "open_issues": 60,
-        "watchers": 24502,
-        "default_branch": "main"
+        "open_issues": 59,
+        "watchers": 24506,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

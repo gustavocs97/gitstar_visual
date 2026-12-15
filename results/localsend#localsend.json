@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/localsend/localsend/releases{/id}",
         "deployments_url": "https://api.github.com/repos/localsend/localsend/deployments",
         "created_at": "2022-12-16T00:46:07Z",
-        "updated_at": "2026-12-15T02:14:39Z",
+        "updated_at": "2026-12-15T02:49:16Z",
         "pushed_at": "2026-12-14T16:11:33Z",
         "git_url": "git://github.com/localsend/localsend.git",
         "ssh_url": "git@github.com:localsend/localsend.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/localsend/localsend",
         "homepage": "https://localsend.org",
         "size": 24119,
-        "stargazers_count": 103947,
-        "watchers_count": 103947,
+        "stargazers_count": 103955,
+        "watchers_count": 103955,
         "language": "Dart",
         "has_issues": true,
         "has_projects": false,
@@ -111,7 +111,14 @@
         "visibility": "public",
         "forks": 6060,
         "open_issues": 1093,
-        "watchers": 103947,
-        "default_branch": "main"
+        "watchers": 103955,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

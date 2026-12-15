@@ -107,6 +107,13 @@
         "forks": 4,
         "open_issues": 0,
         "watchers": 49,
-        "default_branch": "add-cog"
+        "default_branch": "add-cog",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

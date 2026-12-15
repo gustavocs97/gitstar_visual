@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/turanszkij/WickedEngine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/turanszkij/WickedEngine/deployments",
         "created_at": "2015-06-20T13:35:19Z",
-        "updated_at": "2026-12-15T00:04:32Z",
+        "updated_at": "2026-12-15T02:23:16Z",
         "pushed_at": "2026-12-14T16:13:40Z",
         "git_url": "git://github.com/turanszkij/WickedEngine.git",
         "ssh_url": "git@github.com:turanszkij/WickedEngine.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/turanszkij/WickedEngine",
         "homepage": "https://wickedengine.net",
         "size": 1025525,
-        "stargazers_count": 7442,
-        "watchers_count": 7442,
+        "stargazers_count": 7443,
+        "watchers_count": 7443,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
@@ -122,7 +122,14 @@
         "visibility": "public",
         "forks": 819,
         "open_issues": 114,
-        "watchers": 7442,
-        "default_branch": "master"
+        "watchers": 7443,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

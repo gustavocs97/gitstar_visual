@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/unclecode/crawl4ai/releases{/id}",
         "deployments_url": "https://api.github.com/repos/unclecode/crawl4ai/deployments",
         "created_at": "2024-05-09T09:48:50Z",
-        "updated_at": "2026-12-15T02:11:26Z",
+        "updated_at": "2026-12-15T02:51:53Z",
         "pushed_at": "2026-12-14T10:23:20Z",
         "git_url": "git://github.com/unclecode/crawl4ai.git",
         "ssh_url": "git@github.com:unclecode/crawl4ai.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/unclecode/crawl4ai",
         "homepage": "https://crawl4ai.com/signin/?ref=github-about",
         "size": 152162,
-        "stargazers_count": 89014,
-        "watchers_count": 89014,
+        "stargazers_count": 89015,
+        "watchers_count": 89015,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -123,7 +123,14 @@
         "visibility": "public",
         "forks": 9314,
         "open_issues": 413,
-        "watchers": 89014,
-        "default_branch": "main"
+        "watchers": 89015,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/NousResearch/hermes-agent/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NousResearch/hermes-agent/deployments",
         "created_at": "2025-07-22T22:22:28Z",
-        "updated_at": "2026-12-15T02:10:36Z",
-        "pushed_at": "2026-12-15T02:15:23Z",
+        "updated_at": "2026-12-15T02:50:05Z",
+        "pushed_at": "2026-12-15T02:43:38Z",
         "git_url": "git://github.com/NousResearch/hermes-agent.git",
         "ssh_url": "git@github.com:NousResearch/hermes-agent.git",
         "clone_url": "https://github.com/NousResearch/hermes-agent.git",
         "svn_url": "https://github.com/NousResearch/hermes-agent",
         "homepage": "https://hermesagent.com",
         "size": 1757467,
-        "stargazers_count": 272337,
-        "watchers_count": 272337,
+        "stargazers_count": 272361,
+        "watchers_count": 272361,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 62455,
+        "forks_count": 62456,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 56297,
+        "open_issues_count": 56313,
         "license": {
             "key": "other",
             "name": "Other",
@@ -118,9 +118,16 @@
             "openai"
         ],
         "visibility": "public",
-        "forks": 62455,
-        "open_issues": 56297,
-        "watchers": 272337,
-        "default_branch": "main"
+        "forks": 62456,
+        "open_issues": 56313,
+        "watchers": 272361,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

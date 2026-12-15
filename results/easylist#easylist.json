@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/easylist/easylist/deployments",
         "created_at": "2016-05-15T18:01:18Z",
         "updated_at": "2026-12-13T14:23:26Z",
-        "pushed_at": "2026-12-15T02:10:39Z",
+        "pushed_at": "2026-12-15T02:42:13Z",
         "git_url": "git://github.com/easylist/easylist.git",
         "ssh_url": "git@github.com:easylist/easylist.git",
         "clone_url": "https://github.com/easylist/easylist.git",
         "svn_url": "https://github.com/easylist/easylist",
         "homepage": "https://easylist.to",
-        "size": 6568425,
+        "size": 6563422,
         "stargazers_count": 3250,
         "watchers_count": 3250,
         "language": "Adblock Filter List",
@@ -111,6 +111,13 @@
         "forks": 941,
         "open_issues": 1813,
         "watchers": 3250,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

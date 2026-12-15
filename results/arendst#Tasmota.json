@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/arendst/Tasmota/releases{/id}",
         "deployments_url": "https://api.github.com/repos/arendst/Tasmota/deployments",
         "created_at": "2017-01-28T13:37:08Z",
-        "updated_at": "2026-12-14T16:20:55Z",
+        "updated_at": "2026-12-15T02:47:51Z",
         "pushed_at": "2026-12-14T15:09:57Z",
         "git_url": "git://github.com/arendst/Tasmota.git",
         "ssh_url": "git@github.com:arendst/Tasmota.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/arendst/Tasmota",
         "homepage": "https://tasmota.github.io/docs",
         "size": 286832,
-        "stargazers_count": 25083,
-        "watchers_count": 25083,
+        "stargazers_count": 25084,
+        "watchers_count": 25084,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
@@ -120,7 +120,14 @@
         "visibility": "public",
         "forks": 5242,
         "open_issues": 27,
-        "watchers": 25083,
-        "default_branch": "development"
+        "watchers": 25084,
+        "default_branch": "development",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

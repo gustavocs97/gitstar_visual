@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/qgis/QGIS.git",
         "svn_url": "https://github.com/qgis/QGIS",
         "homepage": "https://qgis.org",
-        "size": 5751353,
+        "size": 5751330,
         "stargazers_count": 14996,
         "watchers_count": 14996,
         "language": "C++",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 5551,
+        "open_issues_count": 5550,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -105,8 +105,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 3616,
-        "open_issues": 5551,
+        "open_issues": 5550,
         "watchers": 14996,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

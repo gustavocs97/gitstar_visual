@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/browser-use/video-use/releases{/id}",
         "deployments_url": "https://api.github.com/repos/browser-use/video-use/deployments",
         "created_at": "2026-04-12T01:34:42Z",
-        "updated_at": "2026-12-15T01:46:07Z",
+        "updated_at": "2026-12-15T02:17:28Z",
         "pushed_at": "2026-10-08T22:17:01Z",
         "git_url": "git://github.com/browser-use/video-use.git",
         "ssh_url": "git@github.com:browser-use/video-use.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/browser-use/video-use",
         "homepage": "https://video-use.com",
         "size": 923,
-        "stargazers_count": 32364,
-        "watchers_count": 32364,
+        "stargazers_count": 32365,
+        "watchers_count": 32365,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -106,7 +106,14 @@
         "visibility": "public",
         "forks": 3746,
         "open_issues": 167,
-        "watchers": 32364,
-        "default_branch": "main"
+        "watchers": 32365,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

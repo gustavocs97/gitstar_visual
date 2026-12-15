@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/owasp-amass/amass/deployments",
         "created_at": "2018-07-10T16:05:08Z",
         "updated_at": "2026-12-15T00:25:37Z",
-        "pushed_at": "2026-12-14T05:05:50Z",
+        "pushed_at": "2026-12-15T02:49:19Z",
         "git_url": "git://github.com/owasp-amass/amass.git",
         "ssh_url": "git@github.com:owasp-amass/amass.git",
         "clone_url": "https://github.com/owasp-amass/amass.git",
@@ -121,6 +121,13 @@
         "forks": 2233,
         "open_issues": 273,
         "watchers": 15633,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

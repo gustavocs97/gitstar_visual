@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/LukeZGD/Legacy-iOS-Kit.git",
         "svn_url": "https://github.com/LukeZGD/Legacy-iOS-Kit",
         "homepage": "",
-        "size": 718383,
+        "size": 718384,
         "stargazers_count": 3307,
         "watchers_count": 3307,
         "language": "Shell",
@@ -107,6 +107,13 @@
         "forks": 316,
         "open_issues": 1,
         "watchers": 3307,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

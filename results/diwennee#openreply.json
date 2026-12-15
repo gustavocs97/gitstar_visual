@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2023,
+        "forks_count": 2025,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,9 +109,16 @@
             "manychat"
         ],
         "visibility": "public",
-        "forks": 2023,
+        "forks": 2025,
         "open_issues": 33,
         "watchers": 3821,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

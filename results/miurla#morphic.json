@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/miurla/morphic.git",
         "svn_url": "https://github.com/miurla/morphic",
         "homepage": "https://chat.morphic.sh",
-        "size": 11759,
+        "size": 11766,
         "stargazers_count": 9420,
         "watchers_count": 9420,
         "language": "TypeScript",
@@ -120,6 +120,13 @@
         "forks": 2381,
         "open_issues": 52,
         "watchers": 9420,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

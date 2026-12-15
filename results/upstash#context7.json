@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 3377,
+        "forks_count": 3378,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,9 +109,16 @@
             "vibe-coding"
         ],
         "visibility": "public",
-        "forks": 3377,
+        "forks": 3378,
         "open_issues": 133,
         "watchers": 66422,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

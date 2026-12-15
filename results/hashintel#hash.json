@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/hashintel/hash.git",
         "svn_url": "https://github.com/hashintel/hash",
         "homepage": "https://hash.dev",
-        "size": 763914,
+        "size": 763864,
         "stargazers_count": 1703,
         "watchers_count": 1703,
         "language": "TypeScript",
@@ -116,6 +116,13 @@
         "forks": 128,
         "open_issues": 171,
         "watchers": 1703,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

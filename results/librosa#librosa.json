@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1298,
+        "forks_count": 1299,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,9 +111,16 @@
             "scipy"
         ],
         "visibility": "public",
-        "forks": 1298,
+        "forks": 1299,
         "open_issues": 40,
         "watchers": 10098,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

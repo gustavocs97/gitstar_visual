@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/binwiederhier/ntfy.git",
         "svn_url": "https://github.com/binwiederhier/ntfy",
         "homepage": "https://ntfy.sh",
-        "size": 44766,
+        "size": 44773,
         "stargazers_count": 36110,
         "watchers_count": 36110,
         "language": "Go",
@@ -115,6 +115,13 @@
         "forks": 1808,
         "open_issues": 427,
         "watchers": 36110,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

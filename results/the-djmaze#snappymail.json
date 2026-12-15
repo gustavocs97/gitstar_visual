@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/the-djmaze/snappymail.git",
         "svn_url": "https://github.com/the-djmaze/snappymail",
         "homepage": "https://snappymail.eu",
-        "size": 82514,
+        "size": 82528,
         "stargazers_count": 1786,
         "watchers_count": 1786,
         "language": "PHP",
@@ -107,6 +107,13 @@
         "forks": 255,
         "open_issues": 90,
         "watchers": 1786,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

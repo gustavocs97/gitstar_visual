@@ -107,6 +107,13 @@
         "forks": 52,
         "open_issues": 30,
         "watchers": 395,
-        "default_branch": "multi-query-attention"
+        "default_branch": "multi-query-attention",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

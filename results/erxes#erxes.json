@@ -115,6 +115,13 @@
         "forks": 1352,
         "open_issues": 1225,
         "watchers": 4118,
-        "default_branch": "postgre"
+        "default_branch": "postgre",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

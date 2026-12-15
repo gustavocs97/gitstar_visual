@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/Imbad0202/academic-research-skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Imbad0202/academic-research-skills/deployments",
         "created_at": "2026-02-26T06:31:01Z",
-        "updated_at": "2026-12-15T02:15:28Z",
-        "pushed_at": "2026-12-15T01:57:30Z",
+        "updated_at": "2026-12-15T02:48:03Z",
+        "pushed_at": "2026-12-15T02:38:56Z",
         "git_url": "git://github.com/Imbad0202/academic-research-skills.git",
         "ssh_url": "git@github.com:Imbad0202/academic-research-skills.git",
         "clone_url": "https://github.com/Imbad0202/academic-research-skills.git",
         "svn_url": "https://github.com/Imbad0202/academic-research-skills",
         "homepage": "https://buymeacoffee.com/crucify020v",
         "size": 27484,
-        "stargazers_count": 60797,
-        "watchers_count": 60797,
+        "stargazers_count": 60805,
+        "watchers_count": 60805,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 57,
+        "open_issues_count": 58,
         "license": {
             "key": "other",
             "name": "Other",
@@ -114,8 +114,15 @@
         ],
         "visibility": "public",
         "forks": 4601,
-        "open_issues": 57,
-        "watchers": 60797,
-        "default_branch": "main"
+        "open_issues": 58,
+        "watchers": 60805,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

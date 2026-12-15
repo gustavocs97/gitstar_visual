@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OWASP/wstg/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OWASP/wstg/deployments",
         "created_at": "2017-05-14T23:20:40Z",
-        "updated_at": "2026-12-14T23:03:54Z",
+        "updated_at": "2026-12-15T02:48:46Z",
         "pushed_at": "2026-12-14T22:03:49Z",
         "git_url": "git://github.com/OWASP/wstg.git",
         "ssh_url": "git@github.com:OWASP/wstg.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/OWASP/wstg",
         "homepage": "https://owasp.org/www-project-web-security-testing-guide/",
         "size": 30750,
-        "stargazers_count": 10668,
-        "watchers_count": 10668,
+        "stargazers_count": 10669,
+        "watchers_count": 10669,
         "language": "CSS",
         "has_issues": true,
         "has_projects": false,
@@ -118,7 +118,14 @@
         "visibility": "public",
         "forks": 1778,
         "open_issues": 12,
-        "watchers": 10668,
-        "default_branch": "master"
+        "watchers": 10669,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

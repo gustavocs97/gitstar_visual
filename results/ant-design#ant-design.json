@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/ant-design/ant-design.git",
         "svn_url": "https://github.com/ant-design/ant-design",
         "homepage": "https://ant.design",
-        "size": 284111,
+        "size": 284118,
         "stargazers_count": 100592,
         "watchers_count": 100592,
         "language": "TypeScript",
@@ -115,6 +115,13 @@
         "forks": 54593,
         "open_issues": 1165,
         "watchers": 100592,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

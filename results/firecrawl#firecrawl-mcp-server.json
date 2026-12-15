@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/firecrawl/firecrawl-mcp-server/deployments",
         "created_at": "2024-12-06T07:50:27Z",
         "updated_at": "2026-12-15T01:26:49Z",
-        "pushed_at": "2026-12-15T01:01:23Z",
+        "pushed_at": "2026-12-15T02:52:00Z",
         "git_url": "git://github.com/firecrawl/firecrawl-mcp-server.git",
         "ssh_url": "git@github.com:firecrawl/firecrawl-mcp-server.git",
         "clone_url": "https://github.com/firecrawl/firecrawl-mcp-server.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 210,
+        "open_issues_count": 212,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -121,8 +121,15 @@
         ],
         "visibility": "public",
         "forks": 973,
-        "open_issues": 210,
+        "open_issues": 212,
         "watchers": 8065,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

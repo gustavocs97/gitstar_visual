@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/anthropics/claude-code/releases{/id}",
         "deployments_url": "https://api.github.com/repos/anthropics/claude-code/deployments",
         "created_at": "2025-02-22T17:41:21Z",
-        "updated_at": "2026-12-15T02:05:45Z",
-        "pushed_at": "2026-12-15T00:05:09Z",
+        "updated_at": "2026-12-15T02:42:18Z",
+        "pushed_at": "2026-12-15T02:44:35Z",
         "git_url": "git://github.com/anthropics/claude-code.git",
         "ssh_url": "git@github.com:anthropics/claude-code.git",
         "clone_url": "https://github.com/anthropics/claude-code.git",
         "svn_url": "https://github.com/anthropics/claude-code",
         "homepage": "https://code.claude.com/docs/en/overview",
         "size": 39158,
-        "stargazers_count": 159295,
-        "watchers_count": 159295,
+        "stargazers_count": 159296,
+        "watchers_count": 159296,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 12134,
+        "open_issues_count": 12141,
         "license": null,
         "allow_forking": true,
         "is_template": false,
@@ -99,8 +99,15 @@
         "topics": [],
         "visibility": "public",
         "forks": 25179,
-        "open_issues": 12134,
-        "watchers": 159295,
-        "default_branch": "main"
+        "open_issues": 12141,
+        "watchers": 159296,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

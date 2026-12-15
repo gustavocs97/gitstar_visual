@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/hpcaitech/ColossalAI.git",
         "svn_url": "https://github.com/hpcaitech/ColossalAI",
         "homepage": "https://www.colossalai.org",
-        "size": 69277,
+        "size": 69278,
         "stargazers_count": 41429,
         "watchers_count": 41429,
         "language": "Python",
@@ -120,6 +120,13 @@
         "forks": 4486,
         "open_issues": 374,
         "watchers": 41429,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

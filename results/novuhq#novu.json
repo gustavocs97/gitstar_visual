@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/novuhq/novu/releases{/id}",
         "deployments_url": "https://api.github.com/repos/novuhq/novu/deployments",
         "created_at": "2021-08-26T15:22:44Z",
-        "updated_at": "2026-12-14T22:26:27Z",
+        "updated_at": "2026-12-15T02:39:16Z",
         "pushed_at": "2026-12-14T15:34:33Z",
         "git_url": "git://github.com/novuhq/novu.git",
         "ssh_url": "git@github.com:novuhq/novu.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/novuhq/novu",
         "homepage": "https://go.novu.co/github",
         "size": 542464,
-        "stargazers_count": 40514,
-        "watchers_count": 40514,
+        "stargazers_count": 40513,
+        "watchers_count": 40513,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
@@ -122,7 +122,14 @@
         "visibility": "public",
         "forks": 4589,
         "open_issues": 88,
-        "watchers": 40514,
-        "default_branch": "next"
+        "watchers": 40513,
+        "default_branch": "next",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

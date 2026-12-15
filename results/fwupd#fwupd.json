@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/fwupd/fwupd/deployments",
         "created_at": "2015-02-26T15:52:25Z",
         "updated_at": "2026-12-15T01:51:12Z",
-        "pushed_at": "2026-12-14T22:27:20Z",
+        "pushed_at": "2026-12-15T02:15:45Z",
         "git_url": "git://github.com/fwupd/fwupd.git",
         "ssh_url": "git@github.com:fwupd/fwupd.git",
         "clone_url": "https://github.com/fwupd/fwupd.git",
@@ -112,6 +112,13 @@
         "forks": 671,
         "open_issues": 143,
         "watchers": 4263,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

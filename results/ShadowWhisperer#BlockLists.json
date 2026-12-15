@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/ShadowWhisperer/BlockLists/deployments",
         "created_at": "2020-02-14T15:25:56Z",
         "updated_at": "2026-12-15T00:44:59Z",
-        "pushed_at": "2026-12-14T17:37:20Z",
+        "pushed_at": "2026-12-15T02:35:53Z",
         "git_url": "git://github.com/ShadowWhisperer/BlockLists.git",
         "ssh_url": "git@github.com:ShadowWhisperer/BlockLists.git",
         "clone_url": "https://github.com/ShadowWhisperer/BlockLists.git",
@@ -123,6 +123,13 @@
         "forks": 50,
         "open_issues": 4,
         "watchers": 480,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

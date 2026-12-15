@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/ToolJet/ToolJet.git",
         "svn_url": "https://github.com/ToolJet/ToolJet",
         "homepage": "https://tooljet.com",
-        "size": 1828479,
+        "size": 1828495,
         "stargazers_count": 41384,
         "watchers_count": 41384,
         "language": "HTML",
@@ -126,6 +126,13 @@
         "forks": 5532,
         "open_issues": 993,
         "watchers": 41384,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

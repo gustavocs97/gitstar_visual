@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vercel-labs/agent-skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vercel-labs/agent-skills/deployments",
         "created_at": "2025-12-08T19:10:06Z",
-        "updated_at": "2026-12-15T02:15:00Z",
+        "updated_at": "2026-12-15T02:31:53Z",
         "pushed_at": "2026-12-11T12:34:38Z",
         "git_url": "git://github.com/vercel-labs/agent-skills.git",
         "ssh_url": "git@github.com:vercel-labs/agent-skills.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/vercel-labs/agent-skills",
         "homepage": "https://skills.sh/vercel-labs/agent-skills",
         "size": 11826,
-        "stargazers_count": 35937,
-        "watchers_count": 35937,
+        "stargazers_count": 35939,
+        "watchers_count": 35939,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -100,7 +100,14 @@
         "visibility": "public",
         "forks": 3153,
         "open_issues": 218,
-        "watchers": 35937,
-        "default_branch": "main"
+        "watchers": 35939,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -115,6 +115,13 @@
         "forks": 396,
         "open_issues": 54,
         "watchers": 2848,
-        "default_branch": "automatic1111-webui"
+        "default_branch": "automatic1111-webui",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

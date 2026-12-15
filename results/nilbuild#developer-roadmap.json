@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nilbuild/developer-roadmap/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nilbuild/developer-roadmap/deployments",
         "created_at": "2017-03-15T13:45:52Z",
-        "updated_at": "2026-12-15T02:05:49Z",
+        "updated_at": "2026-12-15T02:39:39Z",
         "pushed_at": "2026-12-14T12:30:38Z",
         "git_url": "git://github.com/nilbuild/developer-roadmap.git",
         "ssh_url": "git@github.com:nilbuild/developer-roadmap.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/nilbuild/developer-roadmap",
         "homepage": "https://roadmap.sh",
         "size": 365621,
-        "stargazers_count": 373838,
-        "watchers_count": 373838,
+        "stargazers_count": 373841,
+        "watchers_count": 373841,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 45508,
+        "forks_count": 45507,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,9 +123,16 @@
             "vue-roadmap"
         ],
         "visibility": "public",
-        "forks": 45508,
+        "forks": 45507,
         "open_issues": 0,
-        "watchers": 373838,
-        "default_branch": "master"
+        "watchers": 373841,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

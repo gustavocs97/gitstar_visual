@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/ahmedkhaleel2004/gitdiagram/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ahmedkhaleel2004/gitdiagram/deployments",
         "created_at": "2024-12-15T10:32:03Z",
-        "updated_at": "2026-12-15T02:10:43Z",
+        "updated_at": "2026-12-15T02:42:29Z",
         "pushed_at": "2026-12-15T01:51:12Z",
         "git_url": "git://github.com/ahmedkhaleel2004/gitdiagram.git",
         "ssh_url": "git@github.com:ahmedkhaleel2004/gitdiagram.git",
         "clone_url": "https://github.com/ahmedkhaleel2004/gitdiagram.git",
         "svn_url": "https://github.com/ahmedkhaleel2004/gitdiagram",
         "homepage": "https://gitdiagram.com",
-        "size": 72378,
-        "stargazers_count": 20062,
-        "watchers_count": 20062,
+        "size": 72450,
+        "stargazers_count": 20064,
+        "watchers_count": 20064,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": false,
@@ -123,7 +123,14 @@
         "visibility": "public",
         "forks": 1514,
         "open_issues": 58,
-        "watchers": 20062,
-        "default_branch": "main"
+        "watchers": 20064,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -123,6 +123,13 @@
         "forks": 1942,
         "open_issues": 482,
         "watchers": 6754,
-        "default_branch": "12.0/bugfixes"
+        "default_branch": "12.0/bugfixes",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

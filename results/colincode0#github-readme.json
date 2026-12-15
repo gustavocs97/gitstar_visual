@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/colincode0/github-readme.git",
         "svn_url": "https://github.com/colincode0/github-readme",
         "homepage": "",
-        "size": 1894,
+        "size": 1895,
         "stargazers_count": 65,
         "watchers_count": 65,
         "language": "Python",
@@ -101,6 +101,13 @@
         "forks": 37,
         "open_issues": 2,
         "watchers": 65,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

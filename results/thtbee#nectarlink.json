@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/thtbee/nectarlink/releases{/id}",
         "deployments_url": "https://api.github.com/repos/thtbee/nectarlink/deployments",
         "created_at": "2026-10-04T21:12:31Z",
-        "updated_at": "2026-12-15T02:13:35Z",
+        "updated_at": "2026-12-15T02:49:46Z",
         "pushed_at": "2026-12-14T21:16:56Z",
         "git_url": "git://github.com/thtbee/nectarlink.git",
         "ssh_url": "git@github.com:thtbee/nectarlink.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/thtbee/nectarlink",
         "homepage": "https://nectarlink.org",
         "size": 118690,
-        "stargazers_count": 9774,
-        "watchers_count": 9774,
+        "stargazers_count": 9777,
+        "watchers_count": 9777,
         "language": "Rust",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 101,
+        "open_issues_count": 105,
         "license": {
             "key": "other",
             "name": "Other",
@@ -117,8 +117,15 @@
         ],
         "visibility": "public",
         "forks": 769,
-        "open_issues": 101,
-        "watchers": 9774,
-        "default_branch": "main"
+        "open_issues": 105,
+        "watchers": 9777,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

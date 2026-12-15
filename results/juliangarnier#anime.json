@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/juliangarnier/anime/releases{/id}",
         "deployments_url": "https://api.github.com/repos/juliangarnier/anime/deployments",
         "created_at": "2016-03-13T21:37:45Z",
-        "updated_at": "2026-12-15T02:00:38Z",
+        "updated_at": "2026-12-15T02:41:42Z",
         "pushed_at": "2026-12-08T16:31:58Z",
         "git_url": "git://github.com/juliangarnier/anime.git",
         "ssh_url": "git@github.com:juliangarnier/anime.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/juliangarnier/anime",
         "homepage": "https://animejs.com",
         "size": 186431,
-        "stargazers_count": 75844,
-        "watchers_count": 75844,
+        "stargazers_count": 75849,
+        "watchers_count": 75849,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -114,7 +114,14 @@
         "visibility": "public",
         "forks": 5175,
         "open_issues": 133,
-        "watchers": 75844,
-        "default_branch": "master"
+        "watchers": 75849,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

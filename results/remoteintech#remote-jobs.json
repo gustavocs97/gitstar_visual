@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 3990,
+        "forks_count": 3989,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,9 +114,16 @@
             "remote-work"
         ],
         "visibility": "public",
-        "forks": 3990,
+        "forks": 3989,
         "open_issues": 17,
         "watchers": 41404,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

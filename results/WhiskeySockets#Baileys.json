@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/WhiskeySockets/Baileys.git",
         "svn_url": "https://github.com/WhiskeySockets/Baileys",
         "homepage": "https://baileys.wiki/",
-        "size": 243921,
+        "size": 243929,
         "stargazers_count": 11955,
         "watchers_count": 11955,
         "language": "TypeScript",
@@ -110,6 +110,13 @@
         "forks": 3608,
         "open_issues": 258,
         "watchers": 11955,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

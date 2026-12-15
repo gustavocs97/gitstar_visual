@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/ggml-org/llama.cpp/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ggml-org/llama.cpp/deployments",
         "created_at": "2023-03-10T18:58:00Z",
-        "updated_at": "2026-12-15T02:13:23Z",
-        "pushed_at": "2026-12-15T02:01:28Z",
+        "updated_at": "2026-12-15T02:41:00Z",
+        "pushed_at": "2026-12-15T02:48:42Z",
         "git_url": "git://github.com/ggml-org/llama.cpp.git",
         "ssh_url": "git@github.com:ggml-org/llama.cpp.git",
         "clone_url": "https://github.com/ggml-org/llama.cpp.git",
         "svn_url": "https://github.com/ggml-org/llama.cpp",
         "homepage": "https://llama.app",
-        "size": 552452,
-        "stargazers_count": 139209,
-        "watchers_count": 139209,
+        "size": 552363,
+        "stargazers_count": 139211,
+        "watchers_count": 139211,
         "language": "C++",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 27200,
+        "forks_count": 27201,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 3118,
+        "open_issues_count": 3125,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -106,9 +106,16 @@
             "ggml"
         ],
         "visibility": "public",
-        "forks": 27200,
-        "open_issues": 3118,
-        "watchers": 139209,
-        "default_branch": "master"
+        "forks": 27201,
+        "open_issues": 3125,
+        "watchers": 139211,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/momenbasel/PureMac/releases{/id}",
         "deployments_url": "https://api.github.com/repos/momenbasel/PureMac/deployments",
         "created_at": "2026-04-08T12:59:29Z",
-        "updated_at": "2026-12-15T01:03:09Z",
+        "updated_at": "2026-12-15T02:30:07Z",
         "pushed_at": "2026-12-14T04:51:45Z",
         "git_url": "git://github.com/momenbasel/PureMac.git",
         "ssh_url": "git@github.com:momenbasel/PureMac.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/momenbasel/PureMac",
         "homepage": "https://www.moamenbasel.com/PureMac/",
         "size": 19790,
-        "stargazers_count": 8539,
-        "watchers_count": 8539,
+        "stargazers_count": 8540,
+        "watchers_count": 8540,
         "language": "Swift",
         "has_issues": true,
         "has_projects": true,
@@ -126,7 +126,14 @@
         "visibility": "public",
         "forks": 489,
         "open_issues": 7,
-        "watchers": 8539,
-        "default_branch": "main"
+        "watchers": 8540,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

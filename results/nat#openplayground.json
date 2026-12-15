@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nat/openplayground/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nat/openplayground/deployments",
         "created_at": "2023-02-26T22:58:17Z",
-        "updated_at": "2026-12-11T16:19:27Z",
+        "updated_at": "2026-12-15T02:40:12Z",
         "pushed_at": "2026-02-06T04:56:49Z",
         "git_url": "git://github.com/nat/openplayground.git",
         "ssh_url": "git@github.com:nat/openplayground.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/nat/openplayground",
         "homepage": "",
         "size": 987,
-        "stargazers_count": 6336,
-        "watchers_count": 6336,
+        "stargazers_count": 6335,
+        "watchers_count": 6335,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -106,7 +106,14 @@
         "visibility": "public",
         "forks": 477,
         "open_issues": 104,
-        "watchers": 6336,
-        "default_branch": "main"
+        "watchers": 6335,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

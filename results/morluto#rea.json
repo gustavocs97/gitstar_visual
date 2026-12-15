@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/morluto/rea/releases{/id}",
         "deployments_url": "https://api.github.com/repos/morluto/rea/deployments",
         "created_at": "2026-04-14T00:51:32Z",
-        "updated_at": "2026-12-15T02:14:04Z",
-        "pushed_at": "2026-12-15T01:26:47Z",
+        "updated_at": "2026-12-15T02:52:13Z",
+        "pushed_at": "2026-12-15T02:21:13Z",
         "git_url": "git://github.com/morluto/rea.git",
         "ssh_url": "git@github.com:morluto/rea.git",
         "clone_url": "https://github.com/morluto/rea.git",
         "svn_url": "https://github.com/morluto/rea",
         "homepage": "https://rea.tools",
-        "size": 331642,
-        "stargazers_count": 499608,
-        "watchers_count": 499608,
+        "size": 326397,
+        "stargazers_count": 499642,
+        "watchers_count": 499642,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 119925,
+        "forks_count": 119926,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1143,
+        "open_issues_count": 1144,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,9 +125,16 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 119925,
-        "open_issues": 1143,
-        "watchers": 499608,
-        "default_branch": "main"
+        "forks": 119926,
+        "open_issues": 1144,
+        "watchers": 499642,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

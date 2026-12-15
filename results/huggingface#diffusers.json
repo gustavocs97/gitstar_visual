@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/huggingface/diffusers/deployments",
         "created_at": "2022-05-30T16:04:02Z",
         "updated_at": "2026-12-14T23:20:31Z",
-        "pushed_at": "2026-12-15T02:02:13Z",
+        "pushed_at": "2026-12-15T02:35:21Z",
         "git_url": "git://github.com/huggingface/diffusers.git",
         "ssh_url": "git@github.com:huggingface/diffusers.git",
         "clone_url": "https://github.com/huggingface/diffusers.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1751,
+        "open_issues_count": 1752,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -121,8 +121,15 @@
         ],
         "visibility": "public",
         "forks": 7572,
-        "open_issues": 1751,
+        "open_issues": 1752,
         "watchers": 35106,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

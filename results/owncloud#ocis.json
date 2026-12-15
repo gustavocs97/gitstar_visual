@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/owncloud/ocis/deployments",
         "created_at": "2019-08-15T09:15:18Z",
         "updated_at": "2026-12-14T04:47:10Z",
-        "pushed_at": "2026-12-14T18:37:29Z",
+        "pushed_at": "2026-12-15T02:39:54Z",
         "git_url": "git://github.com/owncloud/ocis.git",
         "ssh_url": "git@github.com:owncloud/ocis.git",
         "clone_url": "https://github.com/owncloud/ocis.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 636,
+        "open_issues_count": 638,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -115,8 +115,15 @@
         ],
         "visibility": "public",
         "forks": 296,
-        "open_issues": 636,
+        "open_issues": 638,
         "watchers": 2218,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

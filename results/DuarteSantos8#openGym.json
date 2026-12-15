@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/DuarteSantos8/openGym/releases{/id}",
         "deployments_url": "https://api.github.com/repos/DuarteSantos8/openGym/deployments",
         "created_at": "2026-07-18T20:41:24Z",
-        "updated_at": "2026-12-15T02:10:36Z",
+        "updated_at": "2026-12-15T02:33:44Z",
         "pushed_at": "2026-12-14T22:43:59Z",
         "git_url": "git://github.com/DuarteSantos8/openGym.git",
         "ssh_url": "git@github.com:DuarteSantos8/openGym.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/DuarteSantos8/openGym",
         "homepage": "https://opengym.ch",
         "size": 423157,
-        "stargazers_count": 26680,
-        "watchers_count": 26680,
+        "stargazers_count": 26685,
+        "watchers_count": 26685,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 359,
+        "open_issues_count": 361,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -126,8 +126,15 @@
         ],
         "visibility": "public",
         "forks": 3656,
-        "open_issues": 359,
-        "watchers": 26680,
-        "default_branch": "main"
+        "open_issues": 361,
+        "watchers": 26685,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

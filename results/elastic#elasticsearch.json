@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/elastic/elasticsearch/deployments",
         "created_at": "2010-02-08T13:20:56Z",
         "updated_at": "2026-12-15T02:03:23Z",
-        "pushed_at": "2026-12-15T02:10:44Z",
+        "pushed_at": "2026-12-15T02:36:42Z",
         "git_url": "git://github.com/elastic/elasticsearch.git",
         "ssh_url": "git@github.com:elastic/elasticsearch.git",
         "clone_url": "https://github.com/elastic/elasticsearch.git",
         "svn_url": "https://github.com/elastic/elasticsearch",
         "homepage": "https://www.elastic.co/products/elasticsearch",
-        "size": 1926370,
+        "size": 1926777,
         "stargazers_count": 79509,
         "watchers_count": 79509,
         "language": "Java",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 6908,
+        "open_issues_count": 6910,
         "license": {
             "key": "other",
             "name": "Other",
@@ -109,8 +109,15 @@
         ],
         "visibility": "public",
         "forks": 26164,
-        "open_issues": 6908,
+        "open_issues": 6910,
         "watchers": 79509,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

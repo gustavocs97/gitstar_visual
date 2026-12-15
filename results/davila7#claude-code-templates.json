@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/davila7/claude-code-templates/releases{/id}",
         "deployments_url": "https://api.github.com/repos/davila7/claude-code-templates/deployments",
         "created_at": "2025-07-04T01:26:26Z",
-        "updated_at": "2026-12-15T00:25:07Z",
-        "pushed_at": "2026-12-15T01:19:35Z",
+        "updated_at": "2026-12-15T02:49:57Z",
+        "pushed_at": "2026-12-15T02:35:24Z",
         "git_url": "git://github.com/davila7/claude-code-templates.git",
         "ssh_url": "git@github.com:davila7/claude-code-templates.git",
         "clone_url": "https://github.com/davila7/claude-code-templates.git",
         "svn_url": "https://github.com/davila7/claude-code-templates",
         "homepage": "https://www.aitmpl.com",
         "size": 347009,
-        "stargazers_count": 35011,
-        "watchers_count": 35011,
+        "stargazers_count": 35012,
+        "watchers_count": 35012,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 4381,
+        "forks_count": 4382,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 805,
+        "open_issues_count": 804,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,9 +115,16 @@
             "registry"
         ],
         "visibility": "public",
-        "forks": 4381,
-        "open_issues": 805,
-        "watchers": 35011,
-        "default_branch": "main"
+        "forks": 4382,
+        "open_issues": 804,
+        "watchers": 35012,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

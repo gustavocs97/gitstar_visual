@@ -128,6 +128,13 @@
         "forks": 161,
         "open_issues": 0,
         "watchers": 997,
-        "default_branch": "iKy"
+        "default_branch": "iKy",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

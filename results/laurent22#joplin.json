@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/laurent22/joplin.git",
         "svn_url": "https://github.com/laurent22/joplin",
         "homepage": "https://joplinapp.org",
-        "size": 679953,
+        "size": 679954,
         "stargazers_count": 57615,
         "watchers_count": 57615,
         "language": "TypeScript",
@@ -126,6 +126,13 @@
         "forks": 6539,
         "open_issues": 677,
         "watchers": 57615,
-        "default_branch": "dev"
+        "default_branch": "dev",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

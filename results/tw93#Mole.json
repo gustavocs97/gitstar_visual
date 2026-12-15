@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tw93/Mole/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tw93/Mole/deployments",
         "created_at": "2025-09-23T06:38:40Z",
-        "updated_at": "2026-12-15T02:02:39Z",
+        "updated_at": "2026-12-15T02:45:10Z",
         "pushed_at": "2026-12-15T00:19:45Z",
         "git_url": "git://github.com/tw93/Mole.git",
         "ssh_url": "git@github.com:tw93/Mole.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/tw93/Mole",
         "homepage": "https://mole.fit",
         "size": 336439,
-        "stargazers_count": 78146,
-        "watchers_count": 78146,
+        "stargazers_count": 78149,
+        "watchers_count": 78149,
         "language": "Shell",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 7,
+        "open_issues_count": 10,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -126,8 +126,15 @@
         ],
         "visibility": "public",
         "forks": 2850,
-        "open_issues": 7,
-        "watchers": 78146,
-        "default_branch": "main"
+        "open_issues": 10,
+        "watchers": 78149,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

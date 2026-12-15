@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 16402,
+        "forks_count": 16401,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 581,
+        "open_issues_count": 580,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -124,9 +124,16 @@
             "ugv"
         ],
         "visibility": "public",
-        "forks": 16402,
-        "open_issues": 581,
+        "forks": 16401,
+        "open_issues": 580,
         "watchers": 13233,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

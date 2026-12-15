@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/domlysz/BlenderGIS/releases{/id}",
         "deployments_url": "https://api.github.com/repos/domlysz/BlenderGIS/deployments",
         "created_at": "2014-05-08T14:48:25Z",
-        "updated_at": "2026-12-15T01:22:49Z",
+        "updated_at": "2026-12-15T02:21:45Z",
         "pushed_at": "2025-12-20T18:19:10Z",
         "git_url": "git://github.com/domlysz/BlenderGIS.git",
         "ssh_url": "git@github.com:domlysz/BlenderGIS.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/domlysz/BlenderGIS",
         "homepage": "",
         "size": 3952,
-        "stargazers_count": 9858,
-        "watchers_count": 9858,
+        "stargazers_count": 9859,
+        "watchers_count": 9859,
         "language": "Python",
         "has_issues": true,
         "has_projects": true,
@@ -126,7 +126,14 @@
         "visibility": "public",
         "forks": 1561,
         "open_issues": 323,
-        "watchers": 9858,
-        "default_branch": "master"
+        "watchers": 9859,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

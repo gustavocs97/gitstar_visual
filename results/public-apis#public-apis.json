@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/public-apis/public-apis/releases{/id}",
         "deployments_url": "https://api.github.com/repos/public-apis/public-apis/deployments",
         "created_at": "2016-03-20T23:49:42Z",
-        "updated_at": "2026-12-15T02:02:53Z",
+        "updated_at": "2026-12-15T02:49:31Z",
         "pushed_at": "2026-12-13T19:53:29Z",
         "git_url": "git://github.com/public-apis/public-apis.git",
         "ssh_url": "git@github.com:public-apis/public-apis.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/public-apis/public-apis",
         "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
         "size": 26445,
-        "stargazers_count": 504866,
-        "watchers_count": 504866,
+        "stargazers_count": 504871,
+        "watchers_count": 504871,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 3608,
+        "open_issues_count": 3607,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -119,8 +119,15 @@
         ],
         "visibility": "public",
         "forks": 57332,
-        "open_issues": 3608,
-        "watchers": 504866,
-        "default_branch": "master"
+        "open_issues": 3607,
+        "watchers": 504871,
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

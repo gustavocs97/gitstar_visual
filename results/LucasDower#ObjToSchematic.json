@@ -113,6 +113,13 @@
         "forks": 64,
         "open_issues": 47,
         "watchers": 538,
-        "default_branch": "ots-1.0"
+        "default_branch": "ots-1.0",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/SpecterOps/BloodHound.git",
         "svn_url": "https://github.com/SpecterOps/BloodHound",
         "homepage": "https://specterops.io/bloodhound-enterprise/",
-        "size": 3677206,
+        "size": 3677229,
         "stargazers_count": 3672,
         "watchers_count": 3672,
         "language": "Go",
@@ -107,6 +107,13 @@
         "forks": 409,
         "open_issues": 103,
         "watchers": 3672,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

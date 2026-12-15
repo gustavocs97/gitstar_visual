@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/apache/nuttx.git",
         "svn_url": "https://github.com/apache/nuttx",
         "homepage": "https://nuttx.apache.org/",
-        "size": 465768,
+        "size": 466087,
         "stargazers_count": 4167,
         "watchers_count": 4167,
         "language": "C",
@@ -114,6 +114,13 @@
         "forks": 1815,
         "open_issues": 739,
         "watchers": 4167,
-        "default_branch": "master"
+        "default_branch": "master",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

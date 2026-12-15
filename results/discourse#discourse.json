@@ -69,13 +69,13 @@
         "deployments_url": "https://api.github.com/repos/discourse/discourse/deployments",
         "created_at": "2013-01-12T00:25:55Z",
         "updated_at": "2026-12-15T01:00:12Z",
-        "pushed_at": "2026-12-15T02:00:23Z",
+        "pushed_at": "2026-12-15T02:48:09Z",
         "git_url": "git://github.com/discourse/discourse.git",
         "ssh_url": "git@github.com:discourse/discourse.git",
         "clone_url": "https://github.com/discourse/discourse.git",
         "svn_url": "https://github.com/discourse/discourse",
         "homepage": "https://www.discourse.org",
-        "size": 1332883,
+        "size": 1333068,
         "stargazers_count": 48195,
         "watchers_count": 48195,
         "language": "Ruby",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 347,
+        "open_issues_count": 348,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -113,8 +113,15 @@
         ],
         "visibility": "public",
         "forks": 9064,
-        "open_issues": 347,
+        "open_issues": 348,
         "watchers": 48195,
-        "default_branch": "main"
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

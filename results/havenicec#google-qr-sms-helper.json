@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/havenicec/google-qr-sms-helper/releases{/id}",
         "deployments_url": "https://api.github.com/repos/havenicec/google-qr-sms-helper/deployments",
         "created_at": "2026-10-26T10:44:47Z",
-        "updated_at": "2026-12-15T02:03:08Z",
+        "updated_at": "2026-12-15T02:31:20Z",
         "pushed_at": "2026-10-28T15:43:15Z",
         "git_url": "git://github.com/havenicec/google-qr-sms-helper.git",
         "ssh_url": "git@github.com:havenicec/google-qr-sms-helper.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/havenicec/google-qr-sms-helper",
         "homepage": null,
         "size": 99,
-        "stargazers_count": 11538,
-        "watchers_count": 11538,
+        "stargazers_count": 11542,
+        "watchers_count": 11542,
         "language": "JavaScript",
         "has_issues": true,
         "has_projects": true,
@@ -112,7 +112,14 @@
         "visibility": "public",
         "forks": 1589,
         "open_issues": 106,
-        "watchers": 11538,
-        "default_branch": "main"
+        "watchers": 11542,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

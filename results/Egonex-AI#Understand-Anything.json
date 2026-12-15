@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Egonex-AI/Understand-Anything/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Egonex-AI/Understand-Anything/deployments",
         "created_at": "2026-03-15T02:30:51Z",
-        "updated_at": "2026-12-15T02:15:33Z",
+        "updated_at": "2026-12-15T02:32:34Z",
         "pushed_at": "2026-12-13T19:53:50Z",
         "git_url": "git://github.com/Egonex-AI/Understand-Anything.git",
         "ssh_url": "git@github.com:Egonex-AI/Understand-Anything.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/Egonex-AI/Understand-Anything",
         "homepage": "https://understand-anything.com/",
         "size": 35778,
-        "stargazers_count": 96424,
-        "watchers_count": 96424,
+        "stargazers_count": 96425,
+        "watchers_count": 96425,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 8201,
+        "forks_count": 8200,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,9 +122,16 @@
             "vibe-coding"
         ],
         "visibility": "public",
-        "forks": 8201,
+        "forks": 8200,
         "open_issues": 390,
-        "watchers": 96424,
-        "default_branch": "main"
+        "watchers": 96425,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

@@ -68,16 +68,16 @@
         "releases_url": "https://api.github.com/repos/goauthentik/authentik/releases{/id}",
         "deployments_url": "https://api.github.com/repos/goauthentik/authentik/deployments",
         "created_at": "2019-12-30T09:19:48Z",
-        "updated_at": "2026-12-15T01:50:40Z",
-        "pushed_at": "2026-12-15T01:42:29Z",
+        "updated_at": "2026-12-15T02:24:45Z",
+        "pushed_at": "2026-12-15T02:39:31Z",
         "git_url": "git://github.com/goauthentik/authentik.git",
         "ssh_url": "git@github.com:goauthentik/authentik.git",
         "clone_url": "https://github.com/goauthentik/authentik.git",
         "svn_url": "https://github.com/goauthentik/authentik",
         "homepage": "https://goauthentik.io",
-        "size": 814464,
-        "stargazers_count": 26675,
-        "watchers_count": 26675,
+        "size": 822054,
+        "stargazers_count": 26676,
+        "watchers_count": 26676,
         "language": "Python",
         "has_issues": true,
         "has_projects": false,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1000,
+        "open_issues_count": 1002,
         "license": {
             "key": "other",
             "name": "Other",
@@ -123,8 +123,15 @@
         ],
         "visibility": "public",
         "forks": 2180,
-        "open_issues": 1000,
-        "watchers": 26675,
-        "default_branch": "main"
+        "open_issues": 1002,
+        "watchers": 26676,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

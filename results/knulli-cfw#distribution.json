@@ -107,6 +107,13 @@
         "forks": 75,
         "open_issues": 179,
         "watchers": 1010,
-        "default_branch": "knulli-main"
+        "default_branch": "knulli-main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

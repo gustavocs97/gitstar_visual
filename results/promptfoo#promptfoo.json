@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/promptfoo/promptfoo/releases{/id}",
         "deployments_url": "https://api.github.com/repos/promptfoo/promptfoo/deployments",
         "created_at": "2023-04-28T15:48:49Z",
-        "updated_at": "2026-12-15T02:07:12Z",
+        "updated_at": "2026-12-15T02:30:48Z",
         "pushed_at": "2026-12-14T23:52:27Z",
         "git_url": "git://github.com/promptfoo/promptfoo.git",
         "ssh_url": "git@github.com:promptfoo/promptfoo.git",
@@ -76,8 +76,8 @@
         "svn_url": "https://github.com/promptfoo/promptfoo",
         "homepage": "https://promptfoo.dev",
         "size": 858214,
-        "stargazers_count": 28406,
-        "watchers_count": 28406,
+        "stargazers_count": 28409,
+        "watchers_count": 28409,
         "language": "TypeScript",
         "has_issues": true,
         "has_projects": true,
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1104,
+        "open_issues_count": 1106,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -124,8 +124,15 @@
         ],
         "visibility": "public",
         "forks": 3035,
-        "open_issues": 1104,
-        "watchers": 28406,
-        "default_branch": "main"
+        "open_issues": 1106,
+        "watchers": 28409,
+        "default_branch": "main",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }

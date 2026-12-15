@@ -101,6 +101,13 @@
         "forks": 77,
         "open_issues": 0,
         "watchers": 463,
-        "default_branch": "gh-pages"
+        "default_branch": "gh-pages",
+        "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": false
+        }
     }
 }
