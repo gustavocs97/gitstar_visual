@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2092,
+        "forks_count": 2093,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "pathfinding"
         ],
         "visibility": "public",
-        "forks": 2092,
+        "forks": 2093,
         "open_issues": 939,
         "watchers": 9410,
         "default_branch": "1.21.4",

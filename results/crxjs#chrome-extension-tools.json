@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 245,
+        "forks_count": 244,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "vitejs"
         ],
         "visibility": "public",
-        "forks": 245,
+        "forks": 244,
         "open_issues": 22,
         "watchers": 4191,
         "default_branch": "main",

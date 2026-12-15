@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 12,
+        "open_issues_count": 13,
         "license": {
             "key": "cc-by-sa-4.0",
             "name": "Creative Commons Attribution Share Alike 4.0 International",
@@ -117,7 +117,7 @@
         ],
         "visibility": "public",
         "forks": 1778,
-        "open_issues": 12,
+        "open_issues": 13,
         "watchers": 10670,
         "default_branch": "master",
         "permissions": {

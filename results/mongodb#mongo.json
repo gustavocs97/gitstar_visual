@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/mongodb/mongo.git",
         "svn_url": "https://github.com/mongodb/mongo",
         "homepage": "https://www.mongodb.com/",
-        "size": 1477642,
+        "size": 1477660,
         "stargazers_count": 28748,
         "watchers_count": 28748,
         "language": "C++",

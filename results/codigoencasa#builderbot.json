@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 960,
+        "forks_count": 959,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "whatsapp-bot"
         ],
         "visibility": "public",
-        "forks": 960,
+        "forks": 959,
         "open_issues": 18,
         "watchers": 2974,
         "default_branch": "builderbot",

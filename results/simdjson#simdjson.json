@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/simdjson/simdjson.git",
         "svn_url": "https://github.com/simdjson/simdjson",
         "homepage": "https://simdjson.org",
-        "size": 118583,
+        "size": 118477,
         "stargazers_count": 24866,
         "watchers_count": 24866,
         "language": "C++",

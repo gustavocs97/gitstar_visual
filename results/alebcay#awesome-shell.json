@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/alebcay/awesome-shell/releases{/id}",
         "deployments_url": "https://api.github.com/repos/alebcay/awesome-shell/deployments",
         "created_at": "2014-07-07T01:57:42Z",
-        "updated_at": "2026-12-14T22:20:11Z",
+        "updated_at": "2026-12-15T03:34:00Z",
         "pushed_at": "2025-08-28T14:40:51Z",
         "git_url": "git://github.com/alebcay/awesome-shell.git",
         "ssh_url": "git@github.com:alebcay/awesome-shell.git",

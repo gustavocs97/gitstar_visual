@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 4255,
+        "forks_count": 4256,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "videogeneration"
         ],
         "visibility": "public",
-        "forks": 4255,
+        "forks": 4256,
         "open_issues": 402,
         "watchers": 17645,
         "default_branch": "main",

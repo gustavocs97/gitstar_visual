@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1808,
+        "forks_count": 1807,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "rest-api"
         ],
         "visibility": "public",
-        "forks": 1808,
+        "forks": 1807,
         "open_issues": 427,
         "watchers": 36111,
         "default_branch": "main",

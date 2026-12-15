@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1306,
+        "forks_count": 1305,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "minecraft-launcher"
         ],
         "visibility": "public",
-        "forks": 1306,
+        "forks": 1305,
         "open_issues": 559,
         "watchers": 11203,
         "default_branch": "main",

@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/github/advisory-database/deployments",
         "created_at": "2022-02-11T22:59:38Z",
         "updated_at": "2026-12-14T19:09:57Z",
-        "pushed_at": "2026-12-15T01:04:50Z",
+        "pushed_at": "2026-12-15T03:38:55Z",
         "git_url": "git://github.com/github/advisory-database.git",
         "ssh_url": "git@github.com:github/advisory-database.git",
         "clone_url": "https://github.com/github/advisory-database.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2311,
+        "open_issues_count": 2312,
         "license": {
             "key": "cc-by-4.0",
             "name": "Creative Commons Attribution 4.0 International",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 1006,
-        "open_issues": 2311,
+        "open_issues": 2312,
         "watchers": 2596,
         "default_branch": "main",
         "permissions": {

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/nfrastack/db-backup.git",
         "svn_url": "https://github.com/nfrastack/db-backup",
         "homepage": "https://nfrastack.com/db-backup",
-        "size": 1732,
+        "size": 1892,
         "stargazers_count": 1569,
         "watchers_count": 1569,
         "language": "Go",

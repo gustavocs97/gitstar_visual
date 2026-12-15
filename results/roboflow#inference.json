@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/roboflow/inference.git",
         "svn_url": "https://github.com/roboflow/inference",
         "homepage": "https://inference.roboflow.com",
-        "size": 510389,
+        "size": 510391,
         "stargazers_count": 2519,
         "watchers_count": 2519,
         "language": "Python",

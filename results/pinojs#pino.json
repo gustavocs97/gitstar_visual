@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1045,
+        "forks_count": 1044,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "pino"
         ],
         "visibility": "public",
-        "forks": 1045,
+        "forks": 1044,
         "open_issues": 180,
         "watchers": 18339,
         "default_branch": "main",

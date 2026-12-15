@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/penpot/penpot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/penpot/penpot/deployments",
         "created_at": "2015-12-29T22:09:07Z",
-        "updated_at": "2026-12-15T02:47:12Z",
+        "updated_at": "2026-12-15T03:36:49Z",
         "pushed_at": "2026-12-15T01:56:33Z",
         "git_url": "git://github.com/penpot/penpot.git",
         "ssh_url": "git@github.com:penpot/penpot.git",

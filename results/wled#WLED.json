@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/wled/WLED.git",
         "svn_url": "https://github.com/wled/WLED",
         "homepage": "https://kno.wled.ge",
-        "size": 72226,
+        "size": 72127,
         "stargazers_count": 19227,
         "watchers_count": 19227,
         "language": "C++",

@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1788,
+        "open_issues_count": 1789,
         "license": {
             "key": "vim",
             "name": "Vim License",
@@ -110,7 +110,7 @@
         ],
         "visibility": "public",
         "forks": 6252,
-        "open_issues": 1788,
+        "open_issues": 1789,
         "watchers": 41373,
         "default_branch": "master",
         "permissions": {

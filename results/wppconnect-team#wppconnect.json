@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 601,
+        "forks_count": 600,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "wppconnect"
         ],
         "visibility": "public",
-        "forks": 601,
+        "forks": 600,
         "open_issues": 32,
         "watchers": 3557,
         "default_branch": "master",

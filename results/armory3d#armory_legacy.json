@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 391,
+        "open_issues_count": 392,
         "license": {
             "key": "zlib",
             "name": "zlib License",
@@ -111,7 +111,7 @@
         ],
         "visibility": "public",
         "forks": 358,
-        "open_issues": 391,
+        "open_issues": 392,
         "watchers": 3377,
         "default_branch": "main",
         "permissions": {

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/grpc-ecosystem/grpc-gateway.git",
         "svn_url": "https://github.com/grpc-ecosystem/grpc-gateway",
         "homepage": "https://grpc-ecosystem.github.io/grpc-gateway/",
-        "size": 17076,
+        "size": 16730,
         "stargazers_count": 20014,
         "watchers_count": 20014,
         "language": "Go",

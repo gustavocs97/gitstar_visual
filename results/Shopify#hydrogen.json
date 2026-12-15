@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/Shopify/hydrogen.git",
         "svn_url": "https://github.com/Shopify/hydrogen",
         "homepage": "https://hydrogen.shopify.dev",
-        "size": 104079,
+        "size": 104081,
         "stargazers_count": 2194,
         "watchers_count": 2194,
         "language": "TypeScript",

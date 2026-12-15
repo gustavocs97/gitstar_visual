@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2593,
+        "forks_count": 2592,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "simd"
         ],
         "visibility": "public",
-        "forks": 2593,
+        "forks": 2592,
         "open_issues": 530,
         "watchers": 14042,
         "default_branch": "bleeding-jumbo",

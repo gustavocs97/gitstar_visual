@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/esphome/esphome/deployments",
         "created_at": "2018-04-06T23:23:25Z",
         "updated_at": "2026-12-15T02:54:08Z",
-        "pushed_at": "2026-12-15T02:35:56Z",
+        "pushed_at": "2026-12-15T03:45:00Z",
         "git_url": "git://github.com/esphome/esphome.git",
         "ssh_url": "git@github.com:esphome/esphome.git",
         "clone_url": "https://github.com/esphome/esphome.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 710,
+        "open_issues_count": 707,
         "license": {
             "key": "other",
             "name": "Other",
@@ -116,7 +116,7 @@
         ],
         "visibility": "public",
         "forks": 5887,
-        "open_issues": 710,
+        "open_issues": 707,
         "watchers": 12290,
         "default_branch": "dev",
         "permissions": {

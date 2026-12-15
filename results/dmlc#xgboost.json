@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/dmlc/xgboost.git",
         "svn_url": "https://github.com/dmlc/xgboost",
         "homepage": "https://xgboost.readthedocs.io/",
-        "size": 39630,
+        "size": 39616,
         "stargazers_count": 29078,
         "watchers_count": 29078,
         "language": "C++",

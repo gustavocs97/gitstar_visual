@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 32552,
+        "forks_count": 32553,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,7 +119,7 @@
             "vercel"
         ],
         "visibility": "public",
-        "forks": 32552,
+        "forks": 32553,
         "open_issues": 4226,
         "watchers": 144024,
         "default_branch": "canary",

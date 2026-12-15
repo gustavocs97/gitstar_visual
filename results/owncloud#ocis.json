@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/owncloud/ocis.git",
         "svn_url": "https://github.com/owncloud/ocis",
         "homepage": "https://doc.owncloud.com/ocis/",
-        "size": 860976,
+        "size": 861462,
         "stargazers_count": 2218,
         "watchers_count": 2218,
         "language": "Go",

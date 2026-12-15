@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/pytorch/pytorch/deployments",
         "created_at": "2016-08-13T05:26:41Z",
         "updated_at": "2026-12-15T02:37:47Z",
-        "pushed_at": "2026-12-15T03:07:16Z",
+        "pushed_at": "2026-12-15T03:40:23Z",
         "git_url": "git://github.com/pytorch/pytorch.git",
         "ssh_url": "org-21003710@github.com:pytorch/pytorch.git",
         "clone_url": "https://github.com/pytorch/pytorch.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 30669,
+        "forks_count": 30671,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 19607,
+        "open_issues_count": 19609,
         "license": {
             "key": "other",
             "name": "Other",
@@ -113,8 +113,8 @@
             "tensor"
         ],
         "visibility": "public",
-        "forks": 30669,
-        "open_issues": 19607,
+        "forks": 30671,
+        "open_issues": 19609,
         "watchers": 106005,
         "default_branch": "main",
         "permissions": {

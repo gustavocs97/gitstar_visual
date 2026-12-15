@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/matomo-org/matomo.git",
         "svn_url": "https://github.com/matomo-org/matomo",
         "homepage": "https://matomo.org/",
-        "size": 407260,
+        "size": 407344,
         "stargazers_count": 22098,
         "watchers_count": 22098,
         "language": "PHP",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2387,
+        "open_issues_count": 2388,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -121,7 +121,7 @@
         ],
         "visibility": "public",
         "forks": 2954,
-        "open_issues": 2387,
+        "open_issues": 2388,
         "watchers": 22098,
         "default_branch": "6.x-dev",
         "permissions": {

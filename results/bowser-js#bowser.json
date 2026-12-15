@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 493,
+        "forks_count": 492,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "useragentparser"
         ],
         "visibility": "public",
-        "forks": 493,
+        "forks": 492,
         "open_issues": 74,
         "watchers": 5772,
         "default_branch": "master",

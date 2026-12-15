@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/stride3d/stride/deployments",
         "created_at": "2018-06-08T05:25:16Z",
         "updated_at": "2026-12-14T19:25:35Z",
-        "pushed_at": "2026-12-14T15:49:50Z",
+        "pushed_at": "2026-12-15T03:38:53Z",
         "git_url": "git://github.com/stride3d/stride.git",
         "ssh_url": "git@github.com:stride3d/stride.git",
         "clone_url": "https://github.com/stride3d/stride.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 676,
+        "open_issues_count": 675,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,7 +115,7 @@
         ],
         "visibility": "public",
         "forks": 1206,
-        "open_issues": 676,
+        "open_issues": 675,
         "watchers": 8002,
         "default_branch": "master",
         "permissions": {

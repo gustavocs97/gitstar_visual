@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2381,
+        "forks_count": 2380,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "vercel-ai-sdk"
         ],
         "visibility": "public",
-        "forks": 2381,
+        "forks": 2380,
         "open_issues": 52,
         "watchers": 9420,
         "default_branch": "main",
