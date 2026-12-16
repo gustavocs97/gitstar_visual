@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 614,
+        "forks_count": 613,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "yara-rules"
         ],
         "visibility": "public",
-        "forks": 614,
+        "forks": 613,
         "open_issues": 17,
         "watchers": 3816,
         "default_branch": "master",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Cog-Creators/Red-DiscordBot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Cog-Creators/Red-DiscordBot/deployments",
         "created_at": "2016-01-02T09:27:12Z",
-        "updated_at": "2026-12-14T03:10:17Z",
+        "updated_at": "2026-12-15T15:15:54Z",
         "pushed_at": "2026-12-15T01:30:15Z",
         "git_url": "git://github.com/Cog-Creators/Red-DiscordBot.git",
         "ssh_url": "git@github.com:Cog-Creators/Red-DiscordBot.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2537,
+        "forks_count": 2538,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 292,
+        "open_issues_count": 293,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -115,8 +115,8 @@
             "trivia"
         ],
         "visibility": "public",
-        "forks": 2537,
-        "open_issues": 292,
+        "forks": 2538,
+        "open_issues": 293,
         "watchers": 5791,
         "default_branch": "V3/develop",
         "permissions": {

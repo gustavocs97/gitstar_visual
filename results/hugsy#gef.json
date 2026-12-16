@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 851,
+        "forks_count": 850,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "sparc"
         ],
         "visibility": "public",
-        "forks": 851,
+        "forks": 850,
         "open_issues": 10,
         "watchers": 8469,
         "default_branch": "main",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hackerxphantom/WA_CRASHER/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hackerxphantom/WA_CRASHER/deployments",
         "created_at": "2022-05-22T09:56:14Z",
-        "updated_at": "2026-12-14T09:47:07Z",
+        "updated_at": "2026-12-15T17:09:57Z",
         "pushed_at": "2024-06-05T06:39:33Z",
         "git_url": "git://github.com/hackerxphantom/WA_CRASHER.git",
         "ssh_url": "git@github.com:hackerxphantom/WA_CRASHER.git",

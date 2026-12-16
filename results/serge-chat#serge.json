@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/serge-chat/serge/releases{/id}",
         "deployments_url": "https://api.github.com/repos/serge-chat/serge/deployments",
         "created_at": "2023-03-19T08:33:29Z",
-        "updated_at": "2026-12-12T01:32:29Z",
+        "updated_at": "2026-12-15T22:38:21Z",
         "pushed_at": "2025-11-21T08:07:36Z",
         "git_url": "git://github.com/serge-chat/serge.git",
         "ssh_url": "git@github.com:serge-chat/serge.git",

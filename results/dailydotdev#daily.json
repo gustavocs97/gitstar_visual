@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dailydotdev/daily/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dailydotdev/daily/deployments",
         "created_at": "2017-11-10T07:30:51Z",
-        "updated_at": "2026-12-14T21:13:23Z",
+        "updated_at": "2026-12-15T11:39:41Z",
         "pushed_at": "2026-12-13T15:18:10Z",
         "git_url": "git://github.com/dailydotdev/daily.git",
         "ssh_url": "git@github.com:dailydotdev/daily.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 10,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 579,
-        "open_issues": 9,
+        "open_issues": 10,
         "watchers": 20187,
         "default_branch": "master",
         "permissions": {

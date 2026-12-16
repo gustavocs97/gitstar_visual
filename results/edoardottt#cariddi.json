@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/edoardottt/cariddi/releases{/id}",
         "deployments_url": "https://api.github.com/repos/edoardottt/cariddi/deployments",
         "created_at": "2021-04-27T19:54:43Z",
-        "updated_at": "2026-12-14T11:08:59Z",
+        "updated_at": "2026-12-15T14:00:04Z",
         "pushed_at": "2026-12-03T14:35:27Z",
         "git_url": "git://github.com/edoardottt/cariddi.git",
         "ssh_url": "git@github.com:edoardottt/cariddi.git",

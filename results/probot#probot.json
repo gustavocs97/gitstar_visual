@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1052,
+        "forks_count": 1051,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 54,
+        "open_issues_count": 53,
         "license": {
             "key": "isc",
             "name": "ISC License",
@@ -107,8 +107,8 @@
             "probot"
         ],
         "visibility": "public",
-        "forks": 1052,
-        "open_issues": 54,
+        "forks": 1051,
+        "open_issues": 53,
         "watchers": 9656,
         "default_branch": "master",
         "permissions": {

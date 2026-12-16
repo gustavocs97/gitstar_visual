@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/catdad/canvas-confetti/releases{/id}",
         "deployments_url": "https://api.github.com/repos/catdad/canvas-confetti/deployments",
         "created_at": "2018-01-26T03:38:52Z",
-        "updated_at": "2026-12-14T16:35:17Z",
+        "updated_at": "2026-12-16T01:25:23Z",
         "pushed_at": "2025-10-25T05:17:21Z",
         "git_url": "git://github.com/catdad/canvas-confetti.git",
         "ssh_url": "git@github.com:catdad/canvas-confetti.git",

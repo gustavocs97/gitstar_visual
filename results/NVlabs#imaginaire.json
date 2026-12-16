@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/NVlabs/imaginaire/releases{/id}",
         "deployments_url": "https://api.github.com/repos/NVlabs/imaginaire/deployments",
         "created_at": "2020-07-15T01:17:40Z",
-        "updated_at": "2026-12-10T08:56:25Z",
+        "updated_at": "2026-12-15T19:12:26Z",
         "pushed_at": "2022-11-29T10:24:50Z",
         "git_url": "git://github.com/NVlabs/imaginaire.git",
         "ssh_url": "git@github.com:NVlabs/imaginaire.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/microsoft/monaco-editor/releases{/id}",
         "deployments_url": "https://api.github.com/repos/microsoft/monaco-editor/deployments",
         "created_at": "2016-06-07T16:56:31Z",
-        "updated_at": "2026-12-14T16:50:26Z",
+        "updated_at": "2026-12-16T01:16:34Z",
         "pushed_at": "2026-12-14T19:34:47Z",
         "git_url": "git://github.com/microsoft/monaco-editor.git",
         "ssh_url": "git@github.com:microsoft/monaco-editor.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 4189,
+        "forks_count": 4191,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 931,
+        "open_issues_count": 940,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,8 +110,8 @@
             "vscode"
         ],
         "visibility": "public",
-        "forks": 4189,
-        "open_issues": 931,
+        "forks": 4191,
+        "open_issues": 940,
         "watchers": 47058,
         "default_branch": "main",
         "permissions": {

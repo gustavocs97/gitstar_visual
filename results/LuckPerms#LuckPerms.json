@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 713,
+        "forks_count": 714,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 101,
+        "open_issues_count": 102,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -114,8 +114,8 @@
             "sponge"
         ],
         "visibility": "public",
-        "forks": 713,
-        "open_issues": 101,
+        "forks": 714,
+        "open_issues": 102,
         "watchers": 2331,
         "default_branch": "master",
         "permissions": {

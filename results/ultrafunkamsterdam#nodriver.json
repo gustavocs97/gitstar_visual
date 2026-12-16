@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ultrafunkamsterdam/nodriver/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ultrafunkamsterdam/nodriver/deployments",
         "created_at": "2024-02-20T12:19:28Z",
-        "updated_at": "2026-12-15T01:57:44Z",
+        "updated_at": "2026-12-15T23:37:57Z",
         "pushed_at": "2026-10-26T13:47:13Z",
         "git_url": "git://github.com/ultrafunkamsterdam/nodriver.git",
         "ssh_url": "git@github.com:ultrafunkamsterdam/nodriver.git",

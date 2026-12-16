@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/junegunn/vim-plug/releases{/id}",
         "deployments_url": "https://api.github.com/repos/junegunn/vim-plug/deployments",
         "created_at": "2013-09-10T14:58:51Z",
-        "updated_at": "2026-12-14T23:05:44Z",
+        "updated_at": "2026-12-15T18:38:31Z",
         "pushed_at": "2026-11-07T13:10:26Z",
         "git_url": "git://github.com/junegunn/vim-plug.git",
         "ssh_url": "git@github.com:junegunn/vim-plug.git",

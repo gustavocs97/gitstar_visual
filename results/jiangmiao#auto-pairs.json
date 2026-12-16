@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jiangmiao/auto-pairs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jiangmiao/auto-pairs/deployments",
         "created_at": "2011-05-22T16:13:57Z",
-        "updated_at": "2026-12-13T19:27:47Z",
+        "updated_at": "2026-12-15T18:38:35Z",
         "pushed_at": "2024-07-08T10:03:35Z",
         "git_url": "git://github.com/jiangmiao/auto-pairs.git",
         "ssh_url": "git@github.com:jiangmiao/auto-pairs.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/RyanNielson/awesome-unity/releases{/id}",
         "deployments_url": "https://api.github.com/repos/RyanNielson/awesome-unity/deployments",
         "created_at": "2014-07-25T01:22:07Z",
-        "updated_at": "2026-12-14T22:58:18Z",
+        "updated_at": "2026-12-15T22:36:09Z",
         "pushed_at": "2025-01-22T15:47:15Z",
         "git_url": "git://github.com/RyanNielson/awesome-unity.git",
         "ssh_url": "git@github.com:RyanNielson/awesome-unity.git",

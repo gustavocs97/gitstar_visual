@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 763,
+        "forks_count": 762,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "webui"
         ],
         "visibility": "public",
-        "forks": 763,
+        "forks": 762,
         "open_issues": 214,
         "watchers": 3923,
         "default_branch": "develop",

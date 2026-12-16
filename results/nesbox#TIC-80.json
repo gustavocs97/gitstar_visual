@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/nesbox/TIC-80/deployments",
         "created_at": "2017-01-03T13:40:19Z",
         "updated_at": "2026-12-14T23:36:20Z",
-        "pushed_at": "2026-12-13T20:22:24Z",
+        "pushed_at": "2026-12-15T17:05:22Z",
         "git_url": "git://github.com/nesbox/TIC-80.git",
         "ssh_url": "git@github.com:nesbox/TIC-80.git",
         "clone_url": "https://github.com/nesbox/TIC-80.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 675,
+        "forks_count": 674,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 176,
+        "open_issues_count": 177,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -114,8 +114,8 @@
             "tiny"
         ],
         "visibility": "public",
-        "forks": 675,
-        "open_issues": 176,
+        "forks": 674,
+        "open_issues": 177,
         "watchers": 6245,
         "default_branch": "main",
         "permissions": {

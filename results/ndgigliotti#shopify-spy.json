@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 56,
+        "forks_count": 57,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "woocommerce-scraper"
         ],
         "visibility": "public",
-        "forks": 56,
+        "forks": 57,
         "open_issues": 12,
         "watchers": 130,
         "default_branch": "master",

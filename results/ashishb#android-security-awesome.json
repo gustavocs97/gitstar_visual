@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ashishb/android-security-awesome/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ashishb/android-security-awesome/deployments",
         "created_at": "2014-07-22T19:30:51Z",
-        "updated_at": "2026-12-14T09:20:35Z",
+        "updated_at": "2026-12-15T20:30:35Z",
         "pushed_at": "2026-12-14T16:23:37Z",
         "git_url": "git://github.com/ashishb/android-security-awesome.git",
         "ssh_url": "git@github.com:ashishb/android-security-awesome.git",

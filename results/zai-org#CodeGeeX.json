@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zai-org/CodeGeeX/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zai-org/CodeGeeX/deployments",
         "created_at": "2022-09-17T14:06:29Z",
-        "updated_at": "2026-12-15T03:23:24Z",
+        "updated_at": "2026-12-15T08:06:28Z",
         "pushed_at": "2024-08-13T05:59:38Z",
         "git_url": "git://github.com/zai-org/CodeGeeX.git",
         "ssh_url": "git@github.com:zai-org/CodeGeeX.git",

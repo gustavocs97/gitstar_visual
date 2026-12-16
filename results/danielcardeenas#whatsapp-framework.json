@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 345,
+        "forks_count": 343,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "whatsapp-framework"
         ],
         "visibility": "public",
-        "forks": 345,
+        "forks": 343,
         "open_issues": 147,
         "watchers": 1189,
         "default_branch": "master",

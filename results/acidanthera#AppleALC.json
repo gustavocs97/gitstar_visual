@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1105,
+        "forks_count": 1104,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 25,
+        "open_issues_count": 26,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -106,8 +106,8 @@
             "applealc"
         ],
         "visibility": "public",
-        "forks": 1105,
-        "open_issues": 25,
+        "forks": 1104,
+        "open_issues": 26,
         "watchers": 3596,
         "default_branch": "master",
         "permissions": {

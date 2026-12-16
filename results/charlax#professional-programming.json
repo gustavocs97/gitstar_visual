@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 4032,
+        "forks_count": 4030,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -118,7 +118,7 @@
             "software-engineering"
         ],
         "visibility": "public",
-        "forks": 4032,
+        "forks": 4030,
         "open_issues": 8,
         "watchers": 51735,
         "default_branch": "master",
