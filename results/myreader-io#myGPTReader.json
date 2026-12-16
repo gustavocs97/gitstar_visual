@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 426,
+        "forks_count": 425,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -117,7 +117,7 @@
             "slack-bot"
         ],
         "visibility": "public",
-        "forks": 426,
+        "forks": 425,
         "open_issues": 15,
         "watchers": 4390,
         "default_branch": "main",

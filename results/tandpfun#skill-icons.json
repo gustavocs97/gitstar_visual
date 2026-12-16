@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/tandpfun/skill-icons/releases{/id}",
         "deployments_url": "https://api.github.com/repos/tandpfun/skill-icons/deployments",
         "created_at": "2022-03-02T05:27:58Z",
-        "updated_at": "2026-12-15T23:29:11Z",
+        "updated_at": "2026-12-16T13:56:27Z",
         "pushed_at": "2026-02-27T03:42:02Z",
         "git_url": "git://github.com/tandpfun/skill-icons.git",
         "ssh_url": "git@github.com:tandpfun/skill-icons.git",

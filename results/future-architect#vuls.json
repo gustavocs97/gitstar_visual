@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/future-architect/vuls/releases{/id}",
         "deployments_url": "https://api.github.com/repos/future-architect/vuls/deployments",
         "created_at": "2016-03-27T02:29:09Z",
-        "updated_at": "2026-12-15T22:56:38Z",
+        "updated_at": "2026-12-16T12:24:43Z",
         "pushed_at": "2026-12-15T03:58:19Z",
         "git_url": "git://github.com/future-architect/vuls.git",
         "ssh_url": "git@github.com:future-architect/vuls.git",

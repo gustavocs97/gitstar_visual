@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/go-kratos/kratos/releases{/id}",
         "deployments_url": "https://api.github.com/repos/go-kratos/kratos/deployments",
         "created_at": "2019-01-10T10:42:31Z",
-        "updated_at": "2026-12-15T17:52:55Z",
+        "updated_at": "2026-12-16T12:24:45Z",
         "pushed_at": "2026-12-01T18:45:17Z",
         "git_url": "git://github.com/go-kratos/kratos.git",
         "ssh_url": "git@github.com:go-kratos/kratos.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 4172,
+        "forks_count": 4173,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 108,
+        "open_issues_count": 109,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -119,8 +119,8 @@
             "protobuf"
         ],
         "visibility": "public",
-        "forks": 4172,
-        "open_issues": 108,
+        "forks": 4173,
+        "open_issues": 109,
         "watchers": 26060,
         "default_branch": "main",
         "permissions": {

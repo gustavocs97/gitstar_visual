@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MrTuxx/SocialPwned/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MrTuxx/SocialPwned/deployments",
         "created_at": "2020-04-07T22:25:38Z",
-        "updated_at": "2026-12-12T22:40:30Z",
+        "updated_at": "2026-12-16T13:49:11Z",
         "pushed_at": "2025-01-28T19:07:29Z",
         "git_url": "git://github.com/MrTuxx/SocialPwned.git",
         "ssh_url": "git@github.com:MrTuxx/SocialPwned.git",

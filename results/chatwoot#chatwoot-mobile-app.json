@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 579,
+        "forks_count": 580,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 96,
+        "open_issues_count": 97,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,8 +111,8 @@
             "react-native"
         ],
         "visibility": "public",
-        "forks": 579,
-        "open_issues": 96,
+        "forks": 580,
+        "open_issues": 97,
         "watchers": 1116,
         "default_branch": "develop",
         "permissions": {

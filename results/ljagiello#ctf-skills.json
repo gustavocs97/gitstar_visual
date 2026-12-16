@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ljagiello/ctf-skills/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ljagiello/ctf-skills/deployments",
         "created_at": "2026-02-01T23:49:52Z",
-        "updated_at": "2026-12-16T00:03:13Z",
+        "updated_at": "2026-12-16T14:37:48Z",
         "pushed_at": "2026-12-14T22:31:16Z",
         "git_url": "git://github.com/ljagiello/ctf-skills.git",
         "ssh_url": "git@github.com:ljagiello/ctf-skills.git",

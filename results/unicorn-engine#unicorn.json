@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/unicorn-engine/unicorn/releases{/id}",
         "deployments_url": "https://api.github.com/repos/unicorn-engine/unicorn/deployments",
         "created_at": "2015-08-20T16:35:45Z",
-        "updated_at": "2026-12-16T00:26:10Z",
+        "updated_at": "2026-12-16T14:17:01Z",
         "pushed_at": "2026-11-10T13:58:02Z",
         "git_url": "git://github.com/unicorn-engine/unicorn.git",
         "ssh_url": "git@github.com:unicorn-engine/unicorn.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1626,
+        "forks_count": 1627,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 291,
+        "open_issues_count": 294,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -123,8 +123,8 @@
             "x86-64"
         ],
         "visibility": "public",
-        "forks": 1626,
-        "open_issues": 291,
+        "forks": 1627,
+        "open_issues": 294,
         "watchers": 9672,
         "default_branch": "master",
         "permissions": {

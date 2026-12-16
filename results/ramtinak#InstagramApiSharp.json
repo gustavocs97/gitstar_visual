@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ramtinak/InstagramApiSharp/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ramtinak/InstagramApiSharp/deployments",
         "created_at": "2018-05-15T23:28:43Z",
-        "updated_at": "2026-12-15T23:08:03Z",
+        "updated_at": "2026-12-16T06:47:18Z",
         "pushed_at": "2025-05-18T11:40:18Z",
         "git_url": "git://github.com/ramtinak/InstagramApiSharp.git",
         "ssh_url": "git@github.com:ramtinak/InstagramApiSharp.git",

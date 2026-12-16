@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dilame/instagram-private-api/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dilame/instagram-private-api/deployments",
         "created_at": "2016-06-09T12:14:48Z",
-        "updated_at": "2026-12-16T00:04:05Z",
+        "updated_at": "2026-12-16T11:01:45Z",
         "pushed_at": "2024-08-09T15:15:55Z",
         "git_url": "git://github.com/dilame/instagram-private-api.git",
         "ssh_url": "git@github.com:dilame/instagram-private-api.git",

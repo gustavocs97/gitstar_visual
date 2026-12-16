@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 381,
+        "forks_count": 383,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,7 +106,7 @@
             "hacktoberfest"
         ],
         "visibility": "public",
-        "forks": 381,
+        "forks": 383,
         "open_issues": 430,
         "watchers": 2620,
         "default_branch": "master",

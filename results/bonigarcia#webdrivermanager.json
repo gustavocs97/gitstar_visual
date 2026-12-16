@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/bonigarcia/webdrivermanager/releases{/id}",
         "deployments_url": "https://api.github.com/repos/bonigarcia/webdrivermanager/deployments",
         "created_at": "2015-03-15T19:52:36Z",
-        "updated_at": "2026-12-08T18:47:34Z",
+        "updated_at": "2026-12-16T14:32:58Z",
         "pushed_at": "2026-12-14T06:12:52Z",
         "git_url": "git://github.com/bonigarcia/webdrivermanager.git",
         "ssh_url": "git@github.com:bonigarcia/webdrivermanager.git",

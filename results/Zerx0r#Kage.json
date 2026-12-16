@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 284,
+        "forks_count": 283,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -115,7 +115,7 @@
             "vue-electron"
         ],
         "visibility": "public",
-        "forks": 284,
+        "forks": 283,
         "open_issues": 19,
         "watchers": 1235,
         "default_branch": "master",

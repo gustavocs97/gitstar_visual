@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/continuedev/continue/releases{/id}",
         "deployments_url": "https://api.github.com/repos/continuedev/continue/deployments",
         "created_at": "2023-05-24T03:39:39Z",
-        "updated_at": "2026-12-16T00:04:44Z",
+        "updated_at": "2026-12-16T14:08:19Z",
         "pushed_at": "2026-12-09T10:05:43Z",
         "git_url": "git://github.com/continuedev/continue.git",
         "ssh_url": "git@github.com:continuedev/continue.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 5638,
+        "forks_count": 5639,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 875,
+        "open_issues_count": 877,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -110,8 +110,8 @@
             "open-source"
         ],
         "visibility": "public",
-        "forks": 5638,
-        "open_issues": 875,
+        "forks": 5639,
+        "open_issues": 877,
         "watchers": 36689,
         "default_branch": "main",
         "permissions": {

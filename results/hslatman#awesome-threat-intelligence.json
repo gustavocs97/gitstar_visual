@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hslatman/awesome-threat-intelligence/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hslatman/awesome-threat-intelligence/deployments",
         "created_at": "2015-12-21T11:31:04Z",
-        "updated_at": "2026-12-15T22:04:43Z",
+        "updated_at": "2026-12-16T07:33:12Z",
         "pushed_at": "2026-10-30T13:48:16Z",
         "git_url": "git://github.com/hslatman/awesome-threat-intelligence.git",
         "ssh_url": "git@github.com:hslatman/awesome-threat-intelligence.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1937,
+        "forks_count": 1939,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 213,
+        "open_issues_count": 214,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -109,8 +109,8 @@
             "security"
         ],
         "visibility": "public",
-        "forks": 1937,
-        "open_issues": 213,
+        "forks": 1939,
+        "open_issues": 214,
         "watchers": 10945,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 137,
+        "forks_count": 136,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "vivagraph"
         ],
         "visibility": "public",
-        "forks": 137,
+        "forks": 136,
         "open_issues": 0,
         "watchers": 352,
         "default_branch": "master",

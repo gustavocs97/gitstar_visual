@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/alphacep/vosk-api/releases{/id}",
         "deployments_url": "https://api.github.com/repos/alphacep/vosk-api/deployments",
         "created_at": "2019-09-03T17:48:42Z",
-        "updated_at": "2026-12-15T13:56:42Z",
+        "updated_at": "2026-12-16T12:09:20Z",
         "pushed_at": "2026-12-15T21:35:17Z",
         "git_url": "git://github.com/alphacep/vosk-api.git",
         "ssh_url": "git@github.com:alphacep/vosk-api.git",

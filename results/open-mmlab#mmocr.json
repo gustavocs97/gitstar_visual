@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 776,
+        "forks_count": 775,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "text-recognition"
         ],
         "visibility": "public",
-        "forks": 776,
+        "forks": 775,
         "open_issues": 193,
         "watchers": 4738,
         "default_branch": "main",

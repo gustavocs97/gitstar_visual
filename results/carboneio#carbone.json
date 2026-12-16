@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/carboneio/carbone/releases{/id}",
         "deployments_url": "https://api.github.com/repos/carboneio/carbone/deployments",
         "created_at": "2017-03-31T15:42:59Z",
-        "updated_at": "2026-12-15T18:48:28Z",
+        "updated_at": "2026-12-16T08:00:21Z",
         "pushed_at": "2026-11-12T11:42:16Z",
         "git_url": "git://github.com/carboneio/carbone.git",
         "ssh_url": "git@github.com:carboneio/carbone.git",

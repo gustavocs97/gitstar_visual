@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 3772,
+        "forks_count": 3771,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "jekyll-theme"
         ],
         "visibility": "public",
-        "forks": 3772,
+        "forks": 3771,
         "open_issues": 102,
         "watchers": 9261,
         "default_branch": "main",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 139,
+        "forks_count": 140,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "zphisher"
         ],
         "visibility": "public",
-        "forks": 139,
+        "forks": 140,
         "open_issues": 25,
         "watchers": 1392,
         "default_branch": "main",

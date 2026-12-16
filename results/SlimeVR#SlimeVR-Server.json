@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 267,
+        "forks_count": 269,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "vrchat"
         ],
         "visibility": "public",
-        "forks": 267,
+        "forks": 269,
         "open_issues": 96,
         "watchers": 1064,
         "default_branch": "main",

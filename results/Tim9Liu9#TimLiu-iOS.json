@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3743,
+        "forks_count": 3742,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "xcode-plugin"
         ],
         "visibility": "public",
-        "forks": 3743,
+        "forks": 3742,
         "open_issues": 2,
         "watchers": 11675,
         "default_branch": "master",

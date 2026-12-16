@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 208,
+        "forks_count": 209,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "qt"
         ],
         "visibility": "public",
-        "forks": 208,
+        "forks": 209,
         "open_issues": 56,
         "watchers": 1725,
         "default_branch": "1.8.0",

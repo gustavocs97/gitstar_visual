@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 382,
+        "forks_count": 381,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "reverse-shell"
         ],
         "visibility": "public",
-        "forks": 382,
+        "forks": 381,
         "open_issues": 56,
         "watchers": 1781,
         "default_branch": "master",

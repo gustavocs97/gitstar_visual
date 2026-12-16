@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 10,
+        "forks_count": 9,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "windows-tools"
         ],
         "visibility": "public",
-        "forks": 10,
+        "forks": 9,
         "open_issues": 0,
         "watchers": 306,
         "default_branch": "main",

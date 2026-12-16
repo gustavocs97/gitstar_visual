@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 925,
+        "forks_count": 924,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "tkinter-widgets"
         ],
         "visibility": "public",
-        "forks": 925,
+        "forks": 924,
         "open_issues": 7,
         "watchers": 10253,
         "default_branch": "master",

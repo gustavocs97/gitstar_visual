@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 47,
+        "forks_count": 48,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "sveltekit"
         ],
         "visibility": "public",
-        "forks": 47,
+        "forks": 48,
         "open_issues": 18,
         "watchers": 844,
         "default_branch": "main",

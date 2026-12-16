@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 739,
+        "forks_count": 738,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "tickettool"
         ],
         "visibility": "public",
-        "forks": 739,
+        "forks": 738,
         "open_issues": 70,
         "watchers": 1506,
         "default_branch": "main",

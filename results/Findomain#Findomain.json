@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Findomain/Findomain/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Findomain/Findomain/deployments",
         "created_at": "2019-04-14T18:38:54Z",
-        "updated_at": "2026-12-16T01:12:48Z",
+        "updated_at": "2026-12-16T10:02:02Z",
         "pushed_at": "2026-12-14T23:12:02Z",
         "git_url": "git://github.com/Findomain/Findomain.git",
         "ssh_url": "git@github.com:Findomain/Findomain.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 403,
+        "forks_count": 404,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 11,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -109,8 +109,8 @@
             "subdomains"
         ],
         "visibility": "public",
-        "forks": 403,
-        "open_issues": 9,
+        "forks": 404,
+        "open_issues": 11,
         "watchers": 3857,
         "default_branch": "master",
         "permissions": {

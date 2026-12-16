@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 567,
+        "forks_count": 568,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 272,
+        "open_issues_count": 273,
         "license": {
             "key": "lgpl-2.1",
             "name": "GNU Lesser General Public License v2.1",
@@ -107,8 +107,8 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 567,
-        "open_issues": 272,
+        "forks": 568,
+        "open_issues": 273,
         "watchers": 975,
         "default_branch": "master",
         "permissions": {

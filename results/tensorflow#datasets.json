@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1602,
+        "forks_count": 1601,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 692,
+        "open_issues_count": 693,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -112,8 +112,8 @@
             "tensorflow"
         ],
         "visibility": "public",
-        "forks": 1602,
-        "open_issues": 692,
+        "forks": 1601,
+        "open_issues": 693,
         "watchers": 4614,
         "default_branch": "master",
         "permissions": {
