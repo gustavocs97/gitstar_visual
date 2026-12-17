@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/netflie/whatsapp-cloud-api/deployments",
         "created_at": "2022-05-22T17:59:30Z",
         "updated_at": "2026-12-07T23:29:41Z",
-        "pushed_at": "2026-08-01T17:33:00Z",
+        "pushed_at": "2026-12-17T11:35:53Z",
         "git_url": "git://github.com/netflie/whatsapp-cloud-api.git",
         "ssh_url": "git@github.com:netflie/whatsapp-cloud-api.git",
         "clone_url": "https://github.com/netflie/whatsapp-cloud-api.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 11,
+        "open_issues_count": 2,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -113,7 +113,7 @@
         ],
         "visibility": "public",
         "forks": 237,
-        "open_issues": 11,
+        "open_issues": 2,
         "watchers": 694,
         "default_branch": "main",
         "permissions": {

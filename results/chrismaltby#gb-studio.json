@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/chrismaltby/gb-studio/releases{/id}",
         "deployments_url": "https://api.github.com/repos/chrismaltby/gb-studio/deployments",
         "created_at": "2019-04-17T13:14:32Z",
-        "updated_at": "2026-12-16T08:14:31Z",
+        "updated_at": "2026-12-17T03:13:28Z",
         "pushed_at": "2026-12-03T15:22:00Z",
         "git_url": "git://github.com/chrismaltby/gb-studio.git",
         "ssh_url": "git@github.com:chrismaltby/gb-studio.git",

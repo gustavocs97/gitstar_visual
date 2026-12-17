@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 330,
+        "forks_count": 331,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "socmint"
         ],
         "visibility": "public",
-        "forks": 330,
+        "forks": 331,
         "open_issues": 26,
         "watchers": 3224,
         "default_branch": "main",

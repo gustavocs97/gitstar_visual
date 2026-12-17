@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 251,
+        "forks_count": 250,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "talking-face-generation"
         ],
         "visibility": "public",
-        "forks": 251,
+        "forks": 250,
         "open_issues": 134,
         "watchers": 1805,
         "default_branch": "main",

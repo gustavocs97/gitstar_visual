@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 40,
+        "forks_count": 41,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "spigot"
         ],
         "visibility": "public",
-        "forks": 40,
+        "forks": 41,
         "open_issues": 84,
         "watchers": 198,
         "default_branch": "master",

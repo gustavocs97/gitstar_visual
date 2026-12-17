@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/margelo/react-native-vision-camera/releases{/id}",
         "deployments_url": "https://api.github.com/repos/margelo/react-native-vision-camera/deployments",
         "created_at": "2021-02-19T14:59:44Z",
-        "updated_at": "2026-12-15T08:44:46Z",
+        "updated_at": "2026-12-17T08:59:23Z",
         "pushed_at": "2026-12-15T14:33:00Z",
         "git_url": "git://github.com/margelo/react-native-vision-camera.git",
         "ssh_url": "git@github.com:margelo/react-native-vision-camera.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 155,
+        "open_issues_count": 154,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 1407,
-        "open_issues": 155,
+        "open_issues": 154,
         "watchers": 9690,
         "default_branch": "main",
         "permissions": {

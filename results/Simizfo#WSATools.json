@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 194,
+        "forks_count": 193,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "windows-subsystem-for-android"
         ],
         "visibility": "public",
-        "forks": 194,
+        "forks": 193,
         "open_issues": 46,
         "watchers": 850,
         "default_branch": "main",

@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 196,
+        "forks_count": 197,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "threat-intelligence"
         ],
         "visibility": "public",
-        "forks": 196,
-        "open_issues": 2,
+        "forks": 197,
+        "open_issues": 3,
         "watchers": 1905,
         "default_branch": "master",
         "permissions": {

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/everdox/InfinityHook/releases{/id}",
         "deployments_url": "https://api.github.com/repos/everdox/InfinityHook/deployments",
         "created_at": "2019-07-17T01:01:52Z",
-        "updated_at": "2026-12-10T18:02:16Z",
+        "updated_at": "2026-12-16T17:38:56Z",
         "pushed_at": "2023-05-09T16:15:37Z",
         "git_url": "git://github.com/everdox/InfinityHook.git",
         "ssh_url": "git@github.com:everdox/InfinityHook.git",

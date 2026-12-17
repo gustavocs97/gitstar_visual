@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 403,
+        "forks_count": 404,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "workshops"
         ],
         "visibility": "public",
-        "forks": 403,
+        "forks": 404,
         "open_issues": 199,
         "watchers": 1638,
         "default_branch": "main",

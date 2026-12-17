@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Heydon/inclusive-design-checklist/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Heydon/inclusive-design-checklist/deployments",
         "created_at": "2017-11-12T10:51:08Z",
-        "updated_at": "2026-12-14T22:37:12Z",
+        "updated_at": "2026-12-16T22:06:28Z",
         "pushed_at": "2020-06-11T11:48:40Z",
         "git_url": "git://github.com/Heydon/inclusive-design-checklist.git",
         "ssh_url": "git@github.com:Heydon/inclusive-design-checklist.git",

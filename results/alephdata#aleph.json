@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 369,
+        "forks_count": 370,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 369,
+        "forks": 370,
         "open_issues": 371,
         "watchers": 2533,
         "default_branch": "develop",

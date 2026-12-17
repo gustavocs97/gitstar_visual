@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1433,
+        "forks_count": 1432,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "vim-plugins"
         ],
         "visibility": "public",
-        "forks": 1433,
+        "forks": 1432,
         "open_issues": 41,
         "watchers": 20089,
         "default_branch": "master",

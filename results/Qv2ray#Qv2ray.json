@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Qv2ray/Qv2ray/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Qv2ray/Qv2ray/deployments",
         "created_at": "2019-06-15T01:51:08Z",
-        "updated_at": "2026-12-15T23:13:26Z",
+        "updated_at": "2026-12-17T06:23:10Z",
         "pushed_at": "2026-10-29T15:08:19Z",
         "git_url": "git://github.com/Qv2ray/Qv2ray.git",
         "ssh_url": "git@github.com:Qv2ray/Qv2ray.git",

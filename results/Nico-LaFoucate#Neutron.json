@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Nico-LaFoucate/Neutron/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Nico-LaFoucate/Neutron/deployments",
         "created_at": "2026-10-08T17:05:16Z",
-        "updated_at": "2026-12-16T06:39:13Z",
+        "updated_at": "2026-12-16T23:32:56Z",
         "pushed_at": "2026-12-16T00:44:49Z",
         "git_url": "git://github.com/Nico-LaFoucate/Neutron.git",
         "ssh_url": "git@github.com:Nico-LaFoucate/Neutron.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 5,
+        "open_issues_count": 6,
         "license": {
             "key": "lgpl-2.1",
             "name": "GNU Lesser General Public License v2.1",
@@ -116,7 +116,7 @@
         ],
         "visibility": "public",
         "forks": 4,
-        "open_issues": 5,
+        "open_issues": 6,
         "watchers": 168,
         "default_branch": "main",
         "permissions": {

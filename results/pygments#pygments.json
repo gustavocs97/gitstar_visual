@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1021,
+        "forks_count": 1022,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 938,
+        "open_issues_count": 941,
         "license": {
             "key": "bsd-2-clause",
             "name": "BSD 2-Clause \"Simplified\" License",
@@ -107,8 +107,8 @@
             "syntax-highlighting"
         ],
         "visibility": "public",
-        "forks": 1021,
-        "open_issues": 938,
+        "forks": 1022,
+        "open_issues": 941,
         "watchers": 2233,
         "default_branch": "master",
         "permissions": {

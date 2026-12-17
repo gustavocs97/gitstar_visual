@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dylanaraps/pure-bash-bible/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dylanaraps/pure-bash-bible/deployments",
         "created_at": "2018-06-13T01:39:33Z",
-        "updated_at": "2026-12-16T07:50:34Z",
+        "updated_at": "2026-12-16T22:07:29Z",
         "pushed_at": "2023-11-28T03:26:23Z",
         "git_url": "git://github.com/dylanaraps/pure-bash-bible.git",
         "ssh_url": "git@github.com:dylanaraps/pure-bash-bible.git",

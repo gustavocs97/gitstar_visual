@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 248,
+        "forks_count": 247,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "telegram-bot"
         ],
         "visibility": "public",
-        "forks": 248,
+        "forks": 247,
         "open_issues": 55,
         "watchers": 2451,
         "default_branch": "main",

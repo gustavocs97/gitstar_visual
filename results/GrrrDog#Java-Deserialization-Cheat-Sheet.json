@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 593,
+        "forks_count": 594,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -102,7 +102,7 @@
             "pentesting"
         ],
         "visibility": "public",
-        "forks": 593,
+        "forks": 594,
         "open_issues": 3,
         "watchers": 3189,
         "default_branch": "master",

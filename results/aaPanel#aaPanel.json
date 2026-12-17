@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/aaPanel/aaPanel/releases{/id}",
         "deployments_url": "https://api.github.com/repos/aaPanel/aaPanel/deployments",
         "created_at": "2019-06-20T08:16:32Z",
-        "updated_at": "2026-12-16T09:47:18Z",
+        "updated_at": "2026-12-16T22:28:12Z",
         "pushed_at": "2026-12-02T08:11:23Z",
         "git_url": "git://github.com/aaPanel/aaPanel.git",
         "ssh_url": "git@github.com:aaPanel/aaPanel.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 101,
+        "open_issues_count": 103,
         "license": {
             "key": "other",
             "name": "Other",
@@ -117,7 +117,7 @@
         ],
         "visibility": "public",
         "forks": 770,
-        "open_issues": 101,
+        "open_issues": 103,
         "watchers": 3095,
         "default_branch": "master",
         "permissions": {

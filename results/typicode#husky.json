@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/typicode/husky/releases{/id}",
         "deployments_url": "https://api.github.com/repos/typicode/husky/deployments",
         "created_at": "2014-06-23T12:14:21Z",
-        "updated_at": "2026-12-16T05:28:21Z",
+        "updated_at": "2026-12-16T22:02:04Z",
         "pushed_at": "2026-03-19T23:03:16Z",
         "git_url": "git://github.com/typicode/husky.git",
         "ssh_url": "git@github.com:typicode/husky.git",

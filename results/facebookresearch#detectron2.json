@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/facebookresearch/detectron2/releases{/id}",
         "deployments_url": "https://api.github.com/repos/facebookresearch/detectron2/deployments",
         "created_at": "2019-09-05T21:30:20Z",
-        "updated_at": "2026-12-16T11:34:29Z",
+        "updated_at": "2026-12-17T06:25:12Z",
         "pushed_at": "2026-12-08T16:38:42Z",
         "git_url": "git://github.com/facebookresearch/detectron2.git",
         "ssh_url": "org-16943930@github.com:facebookresearch/detectron2.git",

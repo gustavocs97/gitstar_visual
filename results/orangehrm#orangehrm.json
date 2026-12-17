@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/orangehrm/orangehrm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/orangehrm/orangehrm/deployments",
         "created_at": "2017-01-05T06:37:42Z",
-        "updated_at": "2026-12-14T03:25:04Z",
+        "updated_at": "2026-12-17T07:47:27Z",
         "pushed_at": "2026-12-15T04:43:51Z",
         "git_url": "git://github.com/orangehrm/orangehrm.git",
         "ssh_url": "git@github.com:orangehrm/orangehrm.git",

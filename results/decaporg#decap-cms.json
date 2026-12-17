@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/decaporg/decap-cms/releases{/id}",
         "deployments_url": "https://api.github.com/repos/decaporg/decap-cms/deployments",
         "created_at": "2015-01-20T05:47:47Z",
-        "updated_at": "2026-12-16T04:17:46Z",
+        "updated_at": "2026-12-17T08:39:42Z",
         "pushed_at": "2026-12-16T15:39:28Z",
         "git_url": "git://github.com/decaporg/decap-cms.git",
         "ssh_url": "git@github.com:decaporg/decap-cms.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 3145,
+        "forks_count": 3146,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 377,
+        "open_issues_count": 374,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -118,8 +118,8 @@
             "static-site-generator"
         ],
         "visibility": "public",
-        "forks": 3145,
-        "open_issues": 377,
+        "forks": 3146,
+        "open_issues": 374,
         "watchers": 19514,
         "default_branch": "main",
         "permissions": {

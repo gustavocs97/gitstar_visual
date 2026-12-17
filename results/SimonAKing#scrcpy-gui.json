@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/SimonAKing/scrcpy-gui/releases{/id}",
         "deployments_url": "https://api.github.com/repos/SimonAKing/scrcpy-gui/deployments",
         "created_at": "2019-08-26T05:35:50Z",
-        "updated_at": "2026-12-16T15:56:37Z",
+        "updated_at": "2026-12-16T22:09:25Z",
         "pushed_at": "2026-12-05T18:57:59Z",
         "git_url": "git://github.com/SimonAKing/scrcpy-gui.git",
         "ssh_url": "git@github.com:SimonAKing/scrcpy-gui.git",

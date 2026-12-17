@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 404,
+        "forks_count": 405,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "wordlists"
         ],
         "visibility": "public",
-        "forks": 404,
+        "forks": 405,
         "open_issues": 1,
         "watchers": 2447,
         "default_branch": "main",

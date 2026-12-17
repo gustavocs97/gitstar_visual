@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 636,
+        "forks_count": 635,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -105,7 +105,7 @@
             "virtualization"
         ],
         "visibility": "public",
-        "forks": 636,
+        "forks": 635,
         "open_issues": 3,
         "watchers": 8004,
         "default_branch": "main",

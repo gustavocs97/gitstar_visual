@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 218,
+        "forks_count": 219,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "rpm-filter"
         ],
         "visibility": "public",
-        "forks": 218,
+        "forks": 219,
         "open_issues": 21,
         "watchers": 919,
         "default_branch": "master",

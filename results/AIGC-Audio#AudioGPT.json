@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/AIGC-Audio/AudioGPT/releases{/id}",
         "deployments_url": "https://api.github.com/repos/AIGC-Audio/AudioGPT/deployments",
         "created_at": "2023-03-16T07:12:18Z",
-        "updated_at": "2026-12-16T04:07:35Z",
+        "updated_at": "2026-12-16T22:11:15Z",
         "pushed_at": "2024-07-06T21:35:18Z",
         "git_url": "git://github.com/AIGC-Audio/AudioGPT.git",
         "ssh_url": "git@github.com:AIGC-Audio/AudioGPT.git",
