@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/remotion-dev/github-unwrapped/releases{/id}",
         "deployments_url": "https://api.github.com/repos/remotion-dev/github-unwrapped/deployments",
         "created_at": "2023-09-14T07:30:42Z",
-        "updated_at": "2026-12-17T00:05:42Z",
+        "updated_at": "2026-12-18T06:18:22Z",
         "pushed_at": "2026-12-08T14:45:23Z",
         "git_url": "git://github.com/remotion-dev/github-unwrapped.git",
         "ssh_url": "git@github.com:remotion-dev/github-unwrapped.git",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 581,
+        "forks_count": 580,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "react-native"
         ],
         "visibility": "public",
-        "forks": 581,
+        "forks": 580,
         "open_issues": 97,
         "watchers": 1116,
         "default_branch": "develop",

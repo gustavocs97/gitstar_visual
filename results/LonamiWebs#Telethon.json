@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1658,
+        "forks_count": 1659,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,7 +112,7 @@
             "telethon"
         ],
         "visibility": "public",
-        "forks": 1658,
+        "forks": 1659,
         "open_issues": 1,
         "watchers": 12063,
         "default_branch": "v1",

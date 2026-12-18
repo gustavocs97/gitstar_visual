@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mikeroyal/Apple-Silicon-Guide/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mikeroyal/Apple-Silicon-Guide/deployments",
         "created_at": "2021-10-24T21:35:58Z",
-        "updated_at": "2026-12-10T16:39:03Z",
+        "updated_at": "2026-12-18T02:33:49Z",
         "pushed_at": "2025-06-27T02:08:26Z",
         "git_url": "git://github.com/mikeroyal/Apple-Silicon-Guide.git",
         "ssh_url": "git@github.com:mikeroyal/Apple-Silicon-Guide.git",

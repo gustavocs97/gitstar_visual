@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/asus-linux-drivers/asus-numberpad-driver/releases{/id}",
         "deployments_url": "https://api.github.com/repos/asus-linux-drivers/asus-numberpad-driver/deployments",
         "created_at": "2022-04-27T21:43:25Z",
-        "updated_at": "2026-12-12T12:16:08Z",
+        "updated_at": "2026-12-17T17:45:53Z",
         "pushed_at": "2026-12-13T09:10:41Z",
         "git_url": "git://github.com/asus-linux-drivers/asus-numberpad-driver.git",
         "ssh_url": "git@github.com:asus-linux-drivers/asus-numberpad-driver.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 46,
+        "forks_count": 47,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 6,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -125,8 +125,8 @@
             "x11"
         ],
         "visibility": "public",
-        "forks": 46,
-        "open_issues": 2,
+        "forks": 47,
+        "open_issues": 6,
         "watchers": 460,
         "default_branch": "master",
         "permissions": {

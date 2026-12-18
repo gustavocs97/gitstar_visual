@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 279,
+        "forks_count": 280,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,7 +106,7 @@
             "audio-generation"
         ],
         "visibility": "public",
-        "forks": 279,
+        "forks": 280,
         "open_issues": 87,
         "watchers": 2925,
         "default_branch": "main",

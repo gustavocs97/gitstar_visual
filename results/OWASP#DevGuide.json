@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 412,
+        "forks_count": 413,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "owasp-developer-guide"
         ],
         "visibility": "public",
-        "forks": 412,
+        "forks": 413,
         "open_issues": 12,
         "watchers": 2200,
         "default_branch": "main",

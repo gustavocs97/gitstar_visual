@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 849,
+        "forks_count": 850,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "zxing"
         ],
         "visibility": "public",
-        "forks": 849,
+        "forks": 850,
         "open_issues": 193,
         "watchers": 3013,
         "default_branch": "master",

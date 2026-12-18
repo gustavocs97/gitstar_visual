@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 81,
+        "forks_count": 82,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 18,
+        "open_issues_count": 19,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -123,8 +123,8 @@
             "website"
         ],
         "visibility": "public",
-        "forks": 81,
-        "open_issues": 18,
+        "forks": 82,
+        "open_issues": 19,
         "watchers": 1239,
         "default_branch": "main",
         "permissions": {

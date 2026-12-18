@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 86,
+        "forks_count": 87,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "router-hacking"
         ],
         "visibility": "public",
-        "forks": 86,
+        "forks": 87,
         "open_issues": 3,
         "watchers": 571,
         "default_branch": "main",

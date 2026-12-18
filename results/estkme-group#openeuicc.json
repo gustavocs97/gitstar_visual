@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/estkme-group/openeuicc/releases{/id}",
         "deployments_url": "https://api.github.com/repos/estkme-group/openeuicc/deployments",
         "created_at": "2023-11-20T02:59:22Z",
-        "updated_at": "2026-12-16T14:34:51Z",
+        "updated_at": "2026-12-18T06:43:31Z",
         "pushed_at": "2026-12-12T17:04:53Z",
         "git_url": "git://github.com/estkme-group/openeuicc.git",
         "ssh_url": "git@github.com:estkme-group/openeuicc.git",

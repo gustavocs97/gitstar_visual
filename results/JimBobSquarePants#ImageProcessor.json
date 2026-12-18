@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 488,
+        "forks_count": 489,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -114,7 +114,7 @@
             "webp"
         ],
         "visibility": "public",
-        "forks": 488,
+        "forks": 489,
         "open_issues": 3,
         "watchers": 2484,
         "default_branch": "release/3.0.0",

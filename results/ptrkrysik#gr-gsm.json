@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ptrkrysik/gr-gsm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ptrkrysik/gr-gsm/deployments",
         "created_at": "2014-02-20T22:59:38Z",
-        "updated_at": "2026-12-14T09:20:33Z",
+        "updated_at": "2026-12-17T21:00:22Z",
         "pushed_at": "2026-11-13T17:58:22Z",
         "git_url": "git://github.com/ptrkrysik/gr-gsm.git",
         "ssh_url": "git@github.com:ptrkrysik/gr-gsm.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zsh-users/zsh-syntax-highlighting/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zsh-users/zsh-syntax-highlighting/deployments",
         "created_at": "2010-12-25T17:28:55Z",
-        "updated_at": "2026-12-17T10:57:15Z",
+        "updated_at": "2026-12-18T03:06:25Z",
         "pushed_at": "2026-12-12T08:23:59Z",
         "git_url": "git://github.com/zsh-users/zsh-syntax-highlighting.git",
         "ssh_url": "git@github.com:zsh-users/zsh-syntax-highlighting.git",

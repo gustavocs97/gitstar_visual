@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 901,
+        "forks_count": 902,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "twemoji"
         ],
         "visibility": "public",
-        "forks": 901,
+        "forks": 902,
         "open_issues": 220,
         "watchers": 9394,
         "default_branch": "main",

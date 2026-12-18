@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 108,
+        "forks_count": 107,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -101,7 +101,7 @@
             "osint"
         ],
         "visibility": "public",
-        "forks": 108,
+        "forks": 107,
         "open_issues": 3,
         "watchers": 922,
         "default_branch": "master",

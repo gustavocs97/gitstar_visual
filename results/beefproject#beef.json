@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/beefproject/beef/releases{/id}",
         "deployments_url": "https://api.github.com/repos/beefproject/beef/deployments",
         "created_at": "2011-11-23T06:53:25Z",
-        "updated_at": "2026-12-17T10:01:57Z",
+        "updated_at": "2026-12-17T17:41:36Z",
         "pushed_at": "2026-12-16T13:02:11Z",
         "git_url": "git://github.com/beefproject/beef.git",
         "ssh_url": "git@github.com:beefproject/beef.git",

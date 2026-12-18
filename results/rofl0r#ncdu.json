@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/rofl0r/ncdu/releases{/id}",
         "deployments_url": "https://api.github.com/repos/rofl0r/ncdu/deployments",
         "created_at": "2012-05-10T15:16:15Z",
-        "updated_at": "2026-12-16T10:04:38Z",
+        "updated_at": "2026-12-17T17:35:30Z",
         "pushed_at": "2020-10-25T12:53:17Z",
         "git_url": "git://github.com/rofl0r/ncdu.git",
         "ssh_url": "git@github.com:rofl0r/ncdu.git",

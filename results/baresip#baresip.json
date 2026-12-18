@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 553,
+        "forks_count": 552,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "webrtc"
         ],
         "visibility": "public",
-        "forks": 553,
+        "forks": 552,
         "open_issues": 14,
         "watchers": 2299,
         "default_branch": "main",

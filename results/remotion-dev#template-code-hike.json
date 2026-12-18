@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/remotion-dev/template-code-hike/releases{/id}",
         "deployments_url": "https://api.github.com/repos/remotion-dev/template-code-hike/deployments",
         "created_at": "2024-06-11T14:37:42Z",
-        "updated_at": "2026-12-13T23:55:12Z",
+        "updated_at": "2026-12-18T06:17:27Z",
         "pushed_at": "2026-11-23T09:58:05Z",
         "git_url": "git://github.com/remotion-dev/template-code-hike.git",
         "ssh_url": "git@github.com:remotion-dev/template-code-hike.git",

@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1,
+        "open_issues_count": 2,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 18,
-        "open_issues": 1,
+        "open_issues": 2,
         "watchers": 94,
         "default_branch": "master",
         "permissions": {

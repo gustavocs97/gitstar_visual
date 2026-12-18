@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 4930,
+        "forks_count": 4929,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "unreal-engine"
         ],
         "visibility": "public",
-        "forks": 4930,
+        "forks": 4929,
         "open_issues": 783,
         "watchers": 18686,
         "default_branch": "main",

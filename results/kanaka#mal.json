@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 2717,
+        "forks_count": 2716,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "webassembly"
         ],
         "visibility": "public",
-        "forks": 2717,
+        "forks": 2716,
         "open_issues": 61,
         "watchers": 10790,
         "default_branch": "master",

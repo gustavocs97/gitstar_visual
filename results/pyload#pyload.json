@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/pyload/pyload/releases{/id}",
         "deployments_url": "https://api.github.com/repos/pyload/pyload/deployments",
         "created_at": "2013-02-10T13:12:02Z",
-        "updated_at": "2026-12-16T23:29:02Z",
+        "updated_at": "2026-12-17T16:40:14Z",
         "pushed_at": "2026-12-14T23:38:04Z",
         "git_url": "git://github.com/pyload/pyload.git",
         "ssh_url": "git@github.com:pyload/pyload.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 762,
+        "forks_count": 763,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 214,
+        "open_issues_count": 215,
         "license": {
             "key": "other",
             "name": "Other",
@@ -122,8 +122,8 @@
             "webui"
         ],
         "visibility": "public",
-        "forks": 762,
-        "open_issues": 214,
+        "forks": 763,
+        "open_issues": 215,
         "watchers": 3924,
         "default_branch": "develop",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 753,
+        "forks_count": 752,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "wysiwyg-html-editor"
         ],
         "visibility": "public",
-        "forks": 753,
+        "forks": 752,
         "open_issues": 53,
         "watchers": 1795,
         "default_branch": "main",

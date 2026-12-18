@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2221,
+        "forks_count": 2220,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -111,7 +111,7 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 2221,
+        "forks": 2220,
         "open_issues": 256,
         "watchers": 35165,
         "default_branch": "master",

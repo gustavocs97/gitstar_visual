@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 440,
+        "forks_count": 441,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "naturalearthdata"
         ],
         "visibility": "public",
-        "forks": 440,
+        "forks": 441,
         "open_issues": 471,
         "watchers": 2315,
         "default_branch": "master",

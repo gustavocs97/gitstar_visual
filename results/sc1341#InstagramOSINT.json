@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 276,
+        "forks_count": 277,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,7 +109,7 @@
             "osinttool"
         ],
         "visibility": "public",
-        "forks": 276,
+        "forks": 277,
         "open_issues": 0,
         "watchers": 1722,
         "default_branch": "master",

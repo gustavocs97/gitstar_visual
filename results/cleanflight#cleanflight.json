@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1361,
+        "forks_count": 1360,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "quadcopter"
         ],
         "visibility": "public",
-        "forks": 1361,
+        "forks": 1360,
         "open_issues": 3,
         "watchers": 2736,
         "default_branch": "master",
