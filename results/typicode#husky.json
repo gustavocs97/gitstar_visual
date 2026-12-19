@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/typicode/husky/releases{/id}",
         "deployments_url": "https://api.github.com/repos/typicode/husky/deployments",
         "created_at": "2014-06-23T12:14:21Z",
-        "updated_at": "2026-12-17T19:46:25Z",
+        "updated_at": "2026-12-19T08:52:26Z",
         "pushed_at": "2026-03-19T23:03:16Z",
         "git_url": "git://github.com/typicode/husky.git",
         "ssh_url": "git@github.com:typicode/husky.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 1107,
+        "forks_count": 1108,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 112,
+        "open_issues_count": 113,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "pre-commit"
         ],
         "visibility": "public",
-        "forks": 1107,
-        "open_issues": 112,
+        "forks": 1108,
+        "open_issues": 113,
         "watchers": 35421,
         "default_branch": "main",
         "permissions": {

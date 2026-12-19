@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 20,
+        "forks_count": 21,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 11,
+        "open_issues_count": 13,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,8 +108,8 @@
             "shopify"
         ],
         "visibility": "public",
-        "forks": 20,
-        "open_issues": 11,
+        "forks": 21,
+        "open_issues": 13,
         "watchers": 81,
         "default_branch": "main",
         "permissions": {

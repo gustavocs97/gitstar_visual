@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 69,
+        "forks_count": 70,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 31,
+        "open_issues_count": 33,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -119,8 +119,8 @@
             "sso-solution"
         ],
         "visibility": "public",
-        "forks": 69,
-        "open_issues": 31,
+        "forks": 70,
+        "open_issues": 33,
         "watchers": 229,
         "default_branch": "main",
         "permissions": {

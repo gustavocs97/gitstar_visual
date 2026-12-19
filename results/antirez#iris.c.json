@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/antirez/iris.c/releases{/id}",
         "deployments_url": "https://api.github.com/repos/antirez/iris.c/deployments",
         "created_at": "2026-01-18T17:55:48Z",
-        "updated_at": "2026-12-18T01:10:27Z",
+        "updated_at": "2026-12-18T16:49:21Z",
         "pushed_at": "2026-12-17T08:59:34Z",
         "git_url": "git://github.com/antirez/iris.c.git",
         "ssh_url": "git@github.com:antirez/iris.c.git",

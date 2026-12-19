@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ufrisk/pcileech-fpga/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ufrisk/pcileech-fpga/deployments",
         "created_at": "2017-10-11T09:56:30Z",
-        "updated_at": "2026-12-17T23:40:01Z",
+        "updated_at": "2026-12-18T20:42:29Z",
         "pushed_at": "2026-11-28T15:32:43Z",
         "git_url": "git://github.com/ufrisk/pcileech-fpga.git",
         "ssh_url": "git@github.com:ufrisk/pcileech-fpga.git",

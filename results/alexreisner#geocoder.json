@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1198,
+        "forks_count": 1199,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 53,
+        "open_issues_count": 54,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "geocoding-requests"
         ],
         "visibility": "public",
-        "forks": 1198,
-        "open_issues": 53,
+        "forks": 1199,
+        "open_issues": 54,
         "watchers": 6449,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 346,
+        "forks_count": 347,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "tts"
         ],
         "visibility": "public",
-        "forks": 346,
+        "forks": 347,
         "open_issues": 16,
         "watchers": 2198,
         "default_branch": "main",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/spite/THREE.MeshLine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/spite/THREE.MeshLine/deployments",
         "created_at": "2015-11-20T23:12:16Z",
-        "updated_at": "2026-12-11T17:49:22Z",
+        "updated_at": "2026-12-19T08:30:45Z",
         "pushed_at": "2026-10-20T23:37:58Z",
         "git_url": "git://github.com/spite/THREE.MeshLine.git",
         "ssh_url": "git@github.com:spite/THREE.MeshLine.git",

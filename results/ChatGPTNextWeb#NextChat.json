@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ChatGPTNextWeb/NextChat/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ChatGPTNextWeb/NextChat/deployments",
         "created_at": "2023-03-10T18:27:54Z",
-        "updated_at": "2026-12-18T11:29:08Z",
+        "updated_at": "2026-12-19T08:48:24Z",
         "pushed_at": "2026-10-20T10:19:31Z",
         "git_url": "git://github.com/ChatGPTNextWeb/NextChat.git",
         "ssh_url": "git@github.com:ChatGPTNextWeb/NextChat.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 58206,
+        "forks_count": 58197,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 895,
+        "open_issues_count": 894,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -123,8 +123,8 @@
             "webui"
         ],
         "visibility": "public",
-        "forks": 58206,
-        "open_issues": 895,
+        "forks": 58197,
+        "open_issues": 894,
         "watchers": 88973,
         "default_branch": "main",
         "permissions": {

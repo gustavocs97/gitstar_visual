@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 120,
+        "forks_count": 121,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 10,
         "license": {
             "key": "cc-by-4.0",
             "name": "Creative Commons Attribution 4.0 International",
@@ -112,8 +112,8 @@
             "vst3"
         ],
         "visibility": "public",
-        "forks": 120,
-        "open_issues": 9,
+        "forks": 121,
+        "open_issues": 10,
         "watchers": 3078,
         "default_branch": "master",
         "permissions": {

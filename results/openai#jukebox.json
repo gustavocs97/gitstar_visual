@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1437,
+        "forks_count": 1436,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,7 +112,7 @@
             "vq-vae"
         ],
         "visibility": "public",
-        "forks": 1437,
+        "forks": 1436,
         "open_issues": 206,
         "watchers": 8023,
         "default_branch": "master",

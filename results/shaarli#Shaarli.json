@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/shaarli/Shaarli/releases{/id}",
         "deployments_url": "https://api.github.com/repos/shaarli/Shaarli/deployments",
         "created_at": "2014-07-26T14:10:30Z",
-        "updated_at": "2026-12-17T19:26:32Z",
+        "updated_at": "2026-12-18T15:03:46Z",
         "pushed_at": "2026-12-16T17:55:26Z",
         "git_url": "git://github.com/shaarli/Shaarli.git",
         "ssh_url": "git@github.com:shaarli/Shaarli.git",

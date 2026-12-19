@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/rapid7/metasploitable3/releases{/id}",
         "deployments_url": "https://api.github.com/repos/rapid7/metasploitable3/deployments",
         "created_at": "2016-08-29T19:41:22Z",
-        "updated_at": "2026-12-17T17:54:31Z",
+        "updated_at": "2026-12-18T18:05:13Z",
         "pushed_at": "2025-02-13T14:49:38Z",
         "git_url": "git://github.com/rapid7/metasploitable3.git",
         "ssh_url": "git@github.com:rapid7/metasploitable3.git",

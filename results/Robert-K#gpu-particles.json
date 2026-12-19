@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 91,
+        "forks_count": 90,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "vfx"
         ],
         "visibility": "public",
-        "forks": 91,
+        "forks": 90,
         "open_issues": 1,
         "watchers": 753,
         "default_branch": "master",

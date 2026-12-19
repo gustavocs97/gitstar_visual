@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Wisser/Jailer/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Wisser/Jailer/deployments",
         "created_at": "2011-06-20T13:28:18Z",
-        "updated_at": "2026-12-14T12:59:28Z",
+        "updated_at": "2026-12-19T01:33:02Z",
         "pushed_at": "2026-12-14T11:08:15Z",
         "git_url": "git://github.com/Wisser/Jailer.git",
         "ssh_url": "git@github.com:Wisser/Jailer.git",

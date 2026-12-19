@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/nrfconnect/sdk-zephyr.git",
         "svn_url": "https://github.com/nrfconnect/sdk-zephyr",
         "homepage": "https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/zephyr/index.html",
-        "size": 862967,
+        "size": 863006,
         "stargazers_count": 450,
         "watchers_count": 450,
         "language": "C",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 52,
+        "open_issues_count": 57,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 825,
-        "open_issues": 52,
+        "open_issues": 57,
         "watchers": 450,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1918,
+        "forks_count": 1919,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "terraform-provider"
         ],
         "visibility": "public",
-        "forks": 1918,
+        "forks": 1919,
         "open_issues": 2343,
         "watchers": 2680,
         "default_branch": "main",

@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/opensim/opensim.git",
         "svn_url": "https://github.com/opensim/opensim",
         "homepage": "http://opensimulator.org/",
-        "size": 426218,
+        "size": 426588,
         "stargazers_count": 302,
         "watchers_count": 302,
         "language": "C#",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 16,
+        "open_issues_count": 17,
         "license": {
             "key": "other",
             "name": "Other",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 203,
-        "open_issues": 16,
+        "open_issues": 17,
         "watchers": 302,
         "default_branch": "master",
         "permissions": {

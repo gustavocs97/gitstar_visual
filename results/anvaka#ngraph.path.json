@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 190,
+        "forks_count": 191,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 19,
+        "open_issues_count": 20,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,8 +111,8 @@
             "pathfinder"
         ],
         "visibility": "public",
-        "forks": 190,
-        "open_issues": 19,
+        "forks": 191,
+        "open_issues": 20,
         "watchers": 3135,
         "default_branch": "main",
         "permissions": {

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/s41r4j/phomber/releases{/id}",
         "deployments_url": "https://api.github.com/repos/s41r4j/phomber/deployments",
         "created_at": "2021-08-25T08:00:47Z",
-        "updated_at": "2026-12-17T12:30:56Z",
+        "updated_at": "2026-12-18T22:32:43Z",
         "pushed_at": "2026-11-20T10:41:42Z",
         "git_url": "git://github.com/s41r4j/phomber.git",
         "ssh_url": "git@github.com:s41r4j/phomber.git",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1173,
+        "forks_count": 1172,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "sql-injection"
         ],
         "visibility": "public",
-        "forks": 1173,
+        "forks": 1172,
         "open_issues": 4,
         "watchers": 4005,
         "default_branch": "master",

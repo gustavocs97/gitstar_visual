@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1050,
+        "forks_count": 1051,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "whatsapp"
         ],
         "visibility": "public",
-        "forks": 1050,
+        "forks": 1051,
         "open_issues": 30,
         "watchers": 2099,
         "default_branch": "master",

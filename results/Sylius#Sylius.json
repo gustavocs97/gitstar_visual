@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2174,
+        "forks_count": 2175,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 282,
+        "open_issues_count": 284,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -121,8 +121,8 @@
             "symfony-bundle"
         ],
         "visibility": "public",
-        "forks": 2174,
-        "open_issues": 282,
+        "forks": 2175,
+        "open_issues": 284,
         "watchers": 8584,
         "default_branch": "2.3",
         "permissions": {

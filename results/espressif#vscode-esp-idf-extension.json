@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/espressif/vscode-esp-idf-extension.git",
         "svn_url": "https://github.com/espressif/vscode-esp-idf-extension",
         "homepage": "https://docs.espressif.com/projects/vscode-esp-idf-extension/en/latest/",
-        "size": 48000,
+        "size": 47994,
         "stargazers_count": 1497,
         "watchers_count": 1497,
         "language": "TypeScript",

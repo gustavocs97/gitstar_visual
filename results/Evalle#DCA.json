@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 696,
+        "forks_count": 695,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -118,7 +118,7 @@
             "swarm"
         ],
         "visibility": "public",
-        "forks": 696,
+        "forks": 695,
         "open_issues": 1,
         "watchers": 1413,
         "default_branch": "master",

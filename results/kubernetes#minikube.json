@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kubernetes/minikube/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kubernetes/minikube/deployments",
         "created_at": "2016-04-15T22:38:35Z",
-        "updated_at": "2026-12-18T08:03:27Z",
+        "updated_at": "2026-12-19T08:34:31Z",
         "pushed_at": "2026-12-17T21:55:44Z",
         "git_url": "git://github.com/kubernetes/minikube.git",
         "ssh_url": "git@github.com:kubernetes/minikube.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 5438,
+        "forks_count": 5439,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 698,
+        "open_issues_count": 709,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -111,8 +111,8 @@
             "minikube"
         ],
         "visibility": "public",
-        "forks": 5438,
-        "open_issues": 698,
+        "forks": 5439,
+        "open_issues": 709,
         "watchers": 32311,
         "default_branch": "master",
         "permissions": {

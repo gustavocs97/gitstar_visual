@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 237,
+        "forks_count": 236,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "whatsappcloudapi"
         ],
         "visibility": "public",
-        "forks": 237,
+        "forks": 236,
         "open_issues": 1,
         "watchers": 694,
         "default_branch": "main",

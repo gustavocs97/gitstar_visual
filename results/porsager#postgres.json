@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 420,
+        "forks_count": 422,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 8,
+        "open_issues_count": 11,
         "license": {
             "key": "unlicense",
             "name": "The Unlicense",
@@ -113,8 +113,8 @@
             "postgresql"
         ],
         "visibility": "public",
-        "forks": 420,
-        "open_issues": 8,
+        "forks": 422,
+        "open_issues": 11,
         "watchers": 8776,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 3867,
+        "forks_count": 3866,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "tfjs"
         ],
         "visibility": "public",
-        "forks": 3867,
+        "forks": 3866,
         "open_issues": 479,
         "watchers": 17996,
         "default_branch": "master",

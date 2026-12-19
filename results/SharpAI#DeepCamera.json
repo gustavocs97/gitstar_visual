@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 492,
+        "forks_count": 493,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "vlm"
         ],
         "visibility": "public",
-        "forks": 492,
+        "forks": 493,
         "open_issues": 18,
         "watchers": 3166,
         "default_branch": "master",

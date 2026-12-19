@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 305,
+        "forks_count": 304,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "subdomain-scanner"
         ],
         "visibility": "public",
-        "forks": 305,
+        "forks": 304,
         "open_issues": 0,
         "watchers": 2306,
         "default_branch": "main",
