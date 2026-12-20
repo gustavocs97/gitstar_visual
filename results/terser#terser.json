@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 527,
+        "forks_count": 526,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "uglifyjs"
         ],
         "visibility": "public",
-        "forks": 527,
+        "forks": 526,
         "open_issues": 426,
         "watchers": 9378,
         "default_branch": "master",

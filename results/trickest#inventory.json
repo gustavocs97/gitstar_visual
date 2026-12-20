@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 281,
+        "forks_count": 282,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "threat-intelligence"
         ],
         "visibility": "public",
-        "forks": 281,
+        "forks": 282,
         "open_issues": 10,
         "watchers": 1620,
         "default_branch": "main",

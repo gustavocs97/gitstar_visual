@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 380,
+        "forks_count": 381,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "whatsbot"
         ],
         "visibility": "public",
-        "forks": 380,
+        "forks": 381,
         "open_issues": 13,
         "watchers": 333,
         "default_branch": "main",

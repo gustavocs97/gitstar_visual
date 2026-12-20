@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2051,
+        "forks_count": 2050,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "webdriver"
         ],
         "visibility": "public",
-        "forks": 2051,
+        "forks": 2050,
         "open_issues": 9,
         "watchers": 9029,
         "default_branch": "main",

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 700,
+        "forks_count": 701,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "stalking"
         ],
         "visibility": "public",
-        "forks": 700,
+        "forks": 701,
         "open_issues": 41,
         "watchers": 5311,
         "default_branch": "master",

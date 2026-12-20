@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 64,
+        "forks_count": 65,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 23,
+        "open_issues_count": 26,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -120,8 +120,8 @@
             "uav"
         ],
         "visibility": "public",
-        "forks": 64,
-        "open_issues": 23,
+        "forks": 65,
+        "open_issues": 26,
         "watchers": 197,
         "default_branch": "master",
         "permissions": {

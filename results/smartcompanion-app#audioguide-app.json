@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 7,
+        "forks_count": 8,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "stenciljs"
         ],
         "visibility": "public",
-        "forks": 7,
+        "forks": 8,
         "open_issues": 7,
         "watchers": 52,
         "default_branch": "main",

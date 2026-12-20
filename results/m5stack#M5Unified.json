@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 132,
+        "forks_count": 133,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "m5stack"
         ],
         "visibility": "public",
-        "forks": 132,
+        "forks": 133,
         "open_issues": 62,
         "watchers": 744,
         "default_branch": "master",

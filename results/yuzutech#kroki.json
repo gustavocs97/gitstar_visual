@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 341,
+        "forks_count": 342,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 127,
+        "open_issues_count": 128,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -125,8 +125,8 @@
             "wavedrom"
         ],
         "visibility": "public",
-        "forks": 341,
-        "open_issues": 127,
+        "forks": 342,
+        "open_issues": 128,
         "watchers": 4442,
         "default_branch": "main",
         "permissions": {

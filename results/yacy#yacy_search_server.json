@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 501,
+        "forks_count": 500,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 251,
+        "open_issues_count": 252,
         "license": {
             "key": "other",
             "name": "Other",
@@ -118,8 +118,8 @@
             "webseearch-engine"
         ],
         "visibility": "public",
-        "forks": 501,
-        "open_issues": 251,
+        "forks": 500,
+        "open_issues": 252,
         "watchers": 4123,
         "default_branch": "master",
         "permissions": {

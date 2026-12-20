@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/lm-sys/FastChat/releases{/id}",
         "deployments_url": "https://api.github.com/repos/lm-sys/FastChat/deployments",
         "created_at": "2023-03-19T00:18:02Z",
-        "updated_at": "2026-12-19T02:21:42Z",
+        "updated_at": "2026-12-19T14:47:01Z",
         "pushed_at": "2026-05-01T00:25:53Z",
         "git_url": "git://github.com/lm-sys/FastChat.git",
         "ssh_url": "git@github.com:lm-sys/FastChat.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1039,
+        "open_issues_count": 1040,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 4761,
-        "open_issues": 1039,
+        "open_issues": 1040,
         "watchers": 39552,
         "default_branch": "main",
         "permissions": {

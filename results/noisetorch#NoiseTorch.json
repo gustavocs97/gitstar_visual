@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 257,
+        "forks_count": 256,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "voice-activity-detection"
         ],
         "visibility": "public",
-        "forks": 257,
+        "forks": 256,
         "open_issues": 69,
         "watchers": 10367,
         "default_branch": "master",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 241,
+        "forks_count": 240,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -108,7 +108,7 @@
             "wordpress"
         ],
         "visibility": "public",
-        "forks": 241,
+        "forks": 240,
         "open_issues": 65,
         "watchers": 2923,
         "default_branch": "dev",

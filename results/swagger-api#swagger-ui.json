@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 9244,
+        "forks_count": 9243,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -120,7 +120,7 @@
             "swagger-ui"
         ],
         "visibility": "public",
-        "forks": 9244,
+        "forks": 9243,
         "open_issues": 1173,
         "watchers": 29111,
         "default_branch": "main",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 4761,
+        "forks_count": 4760,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "tensorflow"
         ],
         "visibility": "public",
-        "forks": 4761,
+        "forks": 4760,
         "open_issues": 553,
         "watchers": 14367,
         "default_branch": "master",

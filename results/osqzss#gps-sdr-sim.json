@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/osqzss/gps-sdr-sim/releases{/id}",
         "deployments_url": "https://api.github.com/repos/osqzss/gps-sdr-sim/deployments",
         "created_at": "2015-06-15T01:03:14Z",
-        "updated_at": "2026-12-16T23:59:18Z",
+        "updated_at": "2026-12-19T21:50:54Z",
         "pushed_at": "2025-01-26T22:54:32Z",
         "git_url": "git://github.com/osqzss/gps-sdr-sim.git",
         "ssh_url": "git@github.com:osqzss/gps-sdr-sim.git",

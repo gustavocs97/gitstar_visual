@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3079,
+        "forks_count": 3078,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "owncloud-android"
         ],
         "visibility": "public",
-        "forks": 3079,
+        "forks": 3078,
         "open_issues": 204,
         "watchers": 4188,
         "default_branch": "master",

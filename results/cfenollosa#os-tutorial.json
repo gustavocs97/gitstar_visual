@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/cfenollosa/os-tutorial/releases{/id}",
         "deployments_url": "https://api.github.com/repos/cfenollosa/os-tutorial/deployments",
         "created_at": "2014-09-29T08:39:34Z",
-        "updated_at": "2026-12-19T07:40:10Z",
+        "updated_at": "2026-12-19T20:29:24Z",
         "pushed_at": "2026-02-04T09:33:56Z",
         "git_url": "git://github.com/cfenollosa/os-tutorial.git",
         "ssh_url": "git@github.com:cfenollosa/os-tutorial.git",

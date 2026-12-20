@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/TheLastBen/fast-stable-diffusion/deployments",
         "created_at": "2022-09-21T08:43:40Z",
         "updated_at": "2026-12-18T05:55:38Z",
-        "pushed_at": "2025-11-29T05:43:05Z",
+        "pushed_at": "2026-12-20T10:43:27Z",
         "git_url": "git://github.com/TheLastBen/fast-stable-diffusion.git",
         "ssh_url": "git@github.com:TheLastBen/fast-stable-diffusion.git",
         "clone_url": "https://github.com/TheLastBen/fast-stable-diffusion.git",
@@ -91,11 +91,11 @@
         "disabled": false,
         "open_issues_count": 1382,
         "license": {
-            "key": "mit",
-            "name": "MIT License",
-            "spdx_id": "MIT",
-            "url": "https://api.github.com/licenses/mit",
-            "node_id": "MDc6TGljZW5zZTEz"
+            "key": "other",
+            "name": "Other",
+            "spdx_id": "NOASSERTION",
+            "url": null,
+            "node_id": "MDc6TGljZW5zZTA="
         },
         "allow_forking": true,
         "is_template": false,

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 146,
+        "forks_count": 147,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "vcenter"
         ],
         "visibility": "public",
-        "forks": 146,
+        "forks": 147,
         "open_issues": 0,
         "watchers": 1283,
         "default_branch": "main",

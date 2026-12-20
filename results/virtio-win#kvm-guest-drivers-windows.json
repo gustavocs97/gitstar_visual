@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 522,
+        "forks_count": 524,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 214,
+        "open_issues_count": 215,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -125,8 +125,8 @@
             "windows-driver-kit"
         ],
         "visibility": "public",
-        "forks": 522,
-        "open_issues": 214,
+        "forks": 524,
+        "open_issues": 215,
         "watchers": 2783,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1002,
+        "forks_count": 1001,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "javascript"
         ],
         "visibility": "public",
-        "forks": 1002,
+        "forks": 1001,
         "open_issues": 29,
         "watchers": 18755,
         "default_branch": "master",

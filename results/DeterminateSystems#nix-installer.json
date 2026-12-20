@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/DeterminateSystems/nix-installer/deployments",
         "created_at": "2022-09-02T19:10:48Z",
         "updated_at": "2026-12-16T06:44:14Z",
-        "pushed_at": "2026-12-13T00:03:12Z",
+        "pushed_at": "2026-12-20T00:02:37Z",
         "git_url": "git://github.com/DeterminateSystems/nix-installer.git",
         "ssh_url": "git@github.com:DeterminateSystems/nix-installer.git",
         "clone_url": "https://github.com/DeterminateSystems/nix-installer.git",
