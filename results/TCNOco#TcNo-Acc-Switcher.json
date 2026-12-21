@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 170,
+        "forks_count": 169,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,7 +123,7 @@
             "valorant"
         ],
         "visibility": "public",
-        "forks": 170,
+        "forks": 169,
         "open_issues": 55,
         "watchers": 2426,
         "default_branch": "master",

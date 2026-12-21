@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 24,
+        "open_issues_count": 25,
         "license": {
             "key": "mpl-2.0",
             "name": "Mozilla Public License 2.0",
@@ -114,7 +114,7 @@
         ],
         "visibility": "public",
         "forks": 171,
-        "open_issues": 24,
+        "open_issues": 25,
         "watchers": 4097,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1199,
+        "forks_count": 1198,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "geocoding-requests"
         ],
         "visibility": "public",
-        "forks": 1199,
+        "forks": 1198,
         "open_issues": 53,
         "watchers": 6449,
         "default_branch": "master",

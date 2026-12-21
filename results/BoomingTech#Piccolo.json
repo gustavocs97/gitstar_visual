@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1974,
+        "forks_count": 1973,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "vulkan"
         ],
         "visibility": "public",
-        "forks": 1974,
+        "forks": 1973,
         "open_issues": 94,
         "watchers": 6772,
         "default_branch": "main",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hak5/usbrubberducky-payloads/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hak5/usbrubberducky-payloads/deployments",
         "created_at": "2021-07-13T22:03:56Z",
-        "updated_at": "2026-12-20T03:43:11Z",
+        "updated_at": "2026-12-21T11:36:28Z",
         "pushed_at": "2026-09-01T00:57:22Z",
         "git_url": "git://github.com/hak5/usbrubberducky-payloads.git",
         "ssh_url": "git@github.com:hak5/usbrubberducky-payloads.git",

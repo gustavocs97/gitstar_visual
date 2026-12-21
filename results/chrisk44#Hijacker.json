@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/chrisk44/Hijacker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/chrisk44/Hijacker/deployments",
         "created_at": "2016-11-25T01:39:07Z",
-        "updated_at": "2026-12-19T08:23:24Z",
+        "updated_at": "2026-12-21T09:37:52Z",
         "pushed_at": "2020-08-26T19:01:31Z",
         "git_url": "git://github.com/chrisk44/Hijacker.git",
         "ssh_url": "git@github.com:chrisk44/Hijacker.git",

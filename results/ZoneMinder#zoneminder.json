@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 120,
+        "open_issues_count": 137,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -115,7 +115,7 @@
         ],
         "visibility": "public",
         "forks": 1317,
-        "open_issues": 120,
+        "open_issues": 137,
         "watchers": 6004,
         "default_branch": "master",
         "permissions": {

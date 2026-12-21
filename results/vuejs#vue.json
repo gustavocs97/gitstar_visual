@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vuejs/vue/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vuejs/vue/deployments",
         "created_at": "2013-07-29T03:24:51Z",
-        "updated_at": "2026-12-20T10:08:50Z",
+        "updated_at": "2026-12-21T13:40:31Z",
         "pushed_at": "2024-10-10T07:24:15Z",
         "git_url": "git://github.com/vuejs/vue.git",
         "ssh_url": "git@github.com:vuejs/vue.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 33561,
+        "forks_count": 33584,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 641,
+        "open_issues_count": 640,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "vue"
         ],
         "visibility": "public",
-        "forks": 33561,
-        "open_issues": 641,
+        "forks": 33584,
+        "open_issues": 640,
         "watchers": 210602,
         "default_branch": "main",
         "permissions": {

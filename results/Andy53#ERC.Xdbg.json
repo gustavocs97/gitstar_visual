@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 23,
+        "forks_count": 22,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "x64dbg-plugin"
         ],
         "visibility": "public",
-        "forks": 23,
+        "forks": 22,
         "open_issues": 0,
         "watchers": 190,
         "default_branch": "master",

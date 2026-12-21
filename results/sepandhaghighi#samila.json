@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sepandhaghighi/samila/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sepandhaghighi/samila/deployments",
         "created_at": "2021-09-20T11:15:56Z",
-        "updated_at": "2026-12-13T21:28:18Z",
+        "updated_at": "2026-12-21T13:25:15Z",
         "pushed_at": "2026-11-23T01:32:37Z",
         "git_url": "git://github.com/sepandhaghighi/samila.git",
         "ssh_url": "git@github.com:sepandhaghighi/samila.git",

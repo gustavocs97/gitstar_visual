@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 290,
+        "forks_count": 289,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,7 +106,7 @@
             "homelab"
         ],
         "visibility": "public",
-        "forks": 290,
+        "forks": 289,
         "open_issues": 22,
         "watchers": 2154,
         "default_branch": "main",

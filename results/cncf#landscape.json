@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2277,
+        "forks_count": 2276,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "wasm"
         ],
         "visibility": "public",
-        "forks": 2277,
+        "forks": 2276,
         "open_issues": 115,
         "watchers": 10051,
         "default_branch": "master",

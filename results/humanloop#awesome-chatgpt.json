@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 589,
+        "forks_count": 588,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,7 +103,7 @@
             "openai"
         ],
         "visibility": "public",
-        "forks": 589,
+        "forks": 588,
         "open_issues": 181,
         "watchers": 8198,
         "default_branch": "main",

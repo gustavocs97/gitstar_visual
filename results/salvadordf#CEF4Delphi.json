@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/salvadordf/CEF4Delphi/releases{/id}",
         "deployments_url": "https://api.github.com/repos/salvadordf/CEF4Delphi/deployments",
         "created_at": "2017-01-27T14:27:23Z",
-        "updated_at": "2026-12-03T20:50:40Z",
+        "updated_at": "2026-12-21T11:12:14Z",
         "pushed_at": "2026-12-04T09:47:48Z",
         "git_url": "git://github.com/salvadordf/CEF4Delphi.git",
         "ssh_url": "git@github.com:salvadordf/CEF4Delphi.git",

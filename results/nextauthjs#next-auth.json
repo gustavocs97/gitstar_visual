@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nextauthjs/next-auth/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nextauthjs/next-auth/deployments",
         "created_at": "2018-01-27T12:28:16Z",
-        "updated_at": "2026-12-20T08:30:52Z",
+        "updated_at": "2026-12-21T05:51:21Z",
         "pushed_at": "2026-07-22T19:42:19Z",
         "git_url": "git://github.com/nextauthjs/next-auth.git",
         "ssh_url": "git@github.com:nextauthjs/next-auth.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 618,
+        "open_issues_count": 619,
         "license": {
             "key": "isc",
             "name": "ISC License",
@@ -124,7 +124,7 @@
         ],
         "visibility": "public",
         "forks": 4028,
-        "open_issues": 618,
+        "open_issues": 619,
         "watchers": 28386,
         "default_branch": "main",
         "permissions": {

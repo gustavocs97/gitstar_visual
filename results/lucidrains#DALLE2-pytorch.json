@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1061,
+        "forks_count": 1060,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "text-to-image"
         ],
         "visibility": "public",
-        "forks": 1061,
+        "forks": 1060,
         "open_issues": 73,
         "watchers": 11296,
         "default_branch": "main",

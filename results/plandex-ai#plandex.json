@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/plandex-ai/plandex/releases{/id}",
         "deployments_url": "https://api.github.com/repos/plandex-ai/plandex/deployments",
         "created_at": "2023-10-24T22:11:43Z",
-        "updated_at": "2026-12-20T10:38:18Z",
+        "updated_at": "2026-12-21T10:50:36Z",
         "pushed_at": "2025-10-03T21:49:58Z",
         "git_url": "git://github.com/plandex-ai/plandex.git",
         "ssh_url": "git@github.com:plandex-ai/plandex.git",

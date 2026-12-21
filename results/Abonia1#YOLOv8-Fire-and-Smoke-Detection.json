@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Abonia1/YOLOv8-Fire-and-Smoke-Detection/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Abonia1/YOLOv8-Fire-and-Smoke-Detection/deployments",
         "created_at": "2023-02-02T16:46:41Z",
-        "updated_at": "2026-12-09T10:20:08Z",
+        "updated_at": "2026-12-21T11:32:51Z",
         "pushed_at": "2023-04-17T11:41:59Z",
         "git_url": "git://github.com/Abonia1/YOLOv8-Fire-and-Smoke-Detection.git",
         "ssh_url": "git@github.com:Abonia1/YOLOv8-Fire-and-Smoke-Detection.git",
