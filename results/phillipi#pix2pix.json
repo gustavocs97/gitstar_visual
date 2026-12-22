@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1726,
+        "forks_count": 1725,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "pix2pix"
         ],
         "visibility": "public",
-        "forks": 1726,
+        "forks": 1725,
         "open_issues": 93,
         "watchers": 10669,
         "default_branch": "master",

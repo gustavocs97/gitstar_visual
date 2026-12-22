@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 37924,
+        "forks_count": 37920,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,7 +109,7 @@
             "ruby"
         ],
         "visibility": "public",
-        "forks": 37924,
+        "forks": 37920,
         "open_issues": 0,
         "watchers": 1185,
         "default_branch": "master",

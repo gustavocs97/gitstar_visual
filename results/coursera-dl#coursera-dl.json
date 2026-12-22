@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 2232,
+        "forks_count": 2233,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "video-downloader"
         ],
         "visibility": "public",
-        "forks": 2232,
+        "forks": 2233,
         "open_issues": 218,
         "watchers": 9661,
         "default_branch": "master",

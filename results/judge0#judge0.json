@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 943,
+        "forks_count": 944,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "onlinejudge-solution"
         ],
         "visibility": "public",
-        "forks": 943,
+        "forks": 944,
         "open_issues": 199,
         "watchers": 4543,
         "default_branch": "master",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 388,
+        "forks_count": 389,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "threatintel"
         ],
         "visibility": "public",
-        "forks": 388,
+        "forks": 389,
         "open_issues": 1,
         "watchers": 2905,
         "default_branch": "main",

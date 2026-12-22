@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 404,
+        "forks_count": 403,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "ui-builder"
         ],
         "visibility": "public",
-        "forks": 404,
+        "forks": 403,
         "open_issues": 129,
         "watchers": 6245,
         "default_branch": "develop",

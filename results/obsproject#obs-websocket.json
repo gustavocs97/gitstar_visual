@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/obsproject/obs-websocket/releases{/id}",
         "deployments_url": "https://api.github.com/repos/obsproject/obs-websocket/deployments",
         "created_at": "2016-10-09T22:34:28Z",
-        "updated_at": "2026-12-20T17:22:44Z",
+        "updated_at": "2026-12-22T07:18:05Z",
         "pushed_at": "2026-12-15T21:39:12Z",
         "git_url": "git://github.com/obsproject/obs-websocket.git",
         "ssh_url": "git@github.com:obsproject/obs-websocket.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 159,
+        "open_issues_count": 160,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -110,7 +110,7 @@
         ],
         "visibility": "public",
         "forks": 762,
-        "open_issues": 159,
+        "open_issues": 160,
         "watchers": 4414,
         "default_branch": "master",
         "permissions": {

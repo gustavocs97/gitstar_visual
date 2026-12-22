@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 338,
+        "forks_count": 337,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "jit"
         ],
         "visibility": "public",
-        "forks": 338,
+        "forks": 337,
         "open_issues": 50,
         "watchers": 1664,
         "default_branch": "master",

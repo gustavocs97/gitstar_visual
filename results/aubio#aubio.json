@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/aubio/aubio/releases{/id}",
         "deployments_url": "https://api.github.com/repos/aubio/aubio/deployments",
         "created_at": "2009-12-04T21:07:44Z",
-        "updated_at": "2026-12-19T03:45:55Z",
+        "updated_at": "2026-12-21T21:41:02Z",
         "pushed_at": "2026-04-10T16:42:19Z",
         "git_url": "git://github.com/aubio/aubio.git",
         "ssh_url": "git@github.com:aubio/aubio.git",

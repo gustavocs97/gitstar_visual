@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hahwul/dalfox/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hahwul/dalfox/deployments",
         "created_at": "2020-04-12T07:04:10Z",
-        "updated_at": "2026-12-21T08:19:41Z",
+        "updated_at": "2026-12-22T10:03:36Z",
         "pushed_at": "2026-12-20T14:34:31Z",
         "git_url": "git://github.com/hahwul/dalfox.git",
         "ssh_url": "git@github.com:hahwul/dalfox.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/kuchin/awesome-cto/releases{/id}",
         "deployments_url": "https://api.github.com/repos/kuchin/awesome-cto/deployments",
         "created_at": "2016-12-16T19:22:18Z",
-        "updated_at": "2026-12-21T11:03:50Z",
+        "updated_at": "2026-12-22T12:03:31Z",
         "pushed_at": "2026-03-02T12:50:21Z",
         "git_url": "git://github.com/kuchin/awesome-cto.git",
         "ssh_url": "git@github.com:kuchin/awesome-cto.git",

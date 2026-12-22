@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 304,
+        "forks_count": 303,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "tabula-java"
         ],
         "visibility": "public",
-        "forks": 304,
+        "forks": 303,
         "open_issues": 0,
         "watchers": 2311,
         "default_branch": "master",
