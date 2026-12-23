@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 275,
+        "forks_count": 276,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 72,
+        "open_issues_count": 73,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -124,8 +124,8 @@
             "vuejs2"
         ],
         "visibility": "public",
-        "forks": 275,
-        "open_issues": 72,
+        "forks": 276,
+        "open_issues": 73,
         "watchers": 2223,
         "default_branch": "main",
         "permissions": {

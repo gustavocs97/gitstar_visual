@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 762,
+        "forks_count": 761,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "tutorial"
         ],
         "visibility": "public",
-        "forks": 762,
+        "forks": 761,
         "open_issues": 73,
         "watchers": 7113,
         "default_branch": "master",

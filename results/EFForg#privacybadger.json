@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/EFForg/privacybadger/releases{/id}",
         "deployments_url": "https://api.github.com/repos/EFForg/privacybadger/deployments",
         "created_at": "2013-07-10T18:59:11Z",
-        "updated_at": "2026-12-21T16:00:22Z",
+        "updated_at": "2026-12-23T06:25:00Z",
         "pushed_at": "2026-12-21T22:13:52Z",
         "git_url": "git://github.com/EFForg/privacybadger.git",
         "ssh_url": "git@github.com:EFForg/privacybadger.git",

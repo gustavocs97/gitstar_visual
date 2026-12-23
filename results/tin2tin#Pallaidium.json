@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 164,
+        "forks_count": 163,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,7 +123,7 @@
             "z-image"
         ],
         "visibility": "public",
-        "forks": 164,
+        "forks": 163,
         "open_issues": 7,
         "watchers": 1574,
         "default_branch": "main",

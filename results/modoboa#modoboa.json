@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/modoboa/modoboa.git",
         "svn_url": "https://github.com/modoboa/modoboa",
         "homepage": "https://modoboa.org",
-        "size": 47446,
+        "size": 47503,
         "stargazers_count": 3548,
         "watchers_count": 3548,
         "language": "Python",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 488,
+        "forks_count": 487,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 41,
+        "open_issues_count": 42,
         "license": {
             "key": "isc",
             "name": "ISC License",
@@ -120,8 +120,8 @@
             "vuetify"
         ],
         "visibility": "public",
-        "forks": 488,
-        "open_issues": 41,
+        "forks": 487,
+        "open_issues": 42,
         "watchers": 3548,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 342,
+        "forks_count": 341,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "wavedrom"
         ],
         "visibility": "public",
-        "forks": 342,
+        "forks": 341,
         "open_issues": 129,
         "watchers": 4443,
         "default_branch": "main",

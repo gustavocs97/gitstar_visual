@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 528,
+        "forks_count": 530,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 427,
+        "open_issues_count": 434,
         "license": {
             "key": "other",
             "name": "Other",
@@ -111,8 +111,8 @@
             "uglifyjs"
         ],
         "visibility": "public",
-        "forks": 528,
-        "open_issues": 427,
+        "forks": 530,
+        "open_issues": 434,
         "watchers": 9380,
         "default_branch": "master",
         "permissions": {

@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 5,
+        "open_issues_count": 4,
         "license": {
             "key": "unlicense",
             "name": "The Unlicense",
@@ -121,7 +121,7 @@
         ],
         "visibility": "public",
         "forks": 50,
-        "open_issues": 5,
+        "open_issues": 4,
         "watchers": 483,
         "default_branch": "master",
         "permissions": {

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2275,
+        "forks_count": 2274,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 115,
+        "open_issues_count": 117,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -113,8 +113,8 @@
             "wasm"
         ],
         "visibility": "public",
-        "forks": 2275,
-        "open_issues": 115,
+        "forks": 2274,
+        "open_issues": 117,
         "watchers": 10052,
         "default_branch": "master",
         "permissions": {

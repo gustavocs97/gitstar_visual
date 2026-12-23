@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 123,
+        "forks_count": 122,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "terminal-ui"
         ],
         "visibility": "public",
-        "forks": 123,
+        "forks": 122,
         "open_issues": 3,
         "watchers": 572,
         "default_branch": "main",

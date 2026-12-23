@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 386,
+        "forks_count": 385,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "municipalities"
         ],
         "visibility": "public",
-        "forks": 386,
+        "forks": 385,
         "open_issues": 21,
         "watchers": 917,
         "default_branch": "master",

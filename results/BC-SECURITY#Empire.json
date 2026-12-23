@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 711,
+        "forks_count": 710,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "redteam-infrastructure"
         ],
         "visibility": "public",
-        "forks": 711,
+        "forks": 710,
         "open_issues": 19,
         "watchers": 5390,
         "default_branch": "main",

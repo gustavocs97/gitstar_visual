@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1919,
+        "forks_count": 1920,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2343,
+        "open_issues_count": 2345,
         "license": {
             "key": "mpl-2.0",
             "name": "Mozilla Public License 2.0",
@@ -108,8 +108,8 @@
             "terraform-provider"
         ],
         "visibility": "public",
-        "forks": 1919,
-        "open_issues": 2343,
+        "forks": 1920,
+        "open_issues": 2345,
         "watchers": 2682,
         "default_branch": "main",
         "permissions": {

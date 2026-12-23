@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 39,
+        "forks_count": 40,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "tailsitter"
         ],
         "visibility": "public",
-        "forks": 39,
+        "forks": 40,
         "open_issues": 2,
         "watchers": 184,
         "default_branch": "main",

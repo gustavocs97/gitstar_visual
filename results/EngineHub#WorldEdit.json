@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/EngineHub/WorldEdit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/EngineHub/WorldEdit/deployments",
         "created_at": "2010-09-28T08:11:57Z",
-        "updated_at": "2026-12-22T02:07:43Z",
+        "updated_at": "2026-12-23T08:39:49Z",
         "pushed_at": "2026-12-18T10:48:43Z",
         "git_url": "git://github.com/EngineHub/WorldEdit.git",
         "ssh_url": "git@github.com:EngineHub/WorldEdit.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 981,
+        "forks_count": 982,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 172,
+        "open_issues_count": 173,
         "license": {
             "key": "other",
             "name": "Other",
@@ -114,8 +114,8 @@
             "worldedit"
         ],
         "visibility": "public",
-        "forks": 981,
-        "open_issues": 172,
+        "forks": 982,
+        "open_issues": 173,
         "watchers": 3560,
         "default_branch": "version/7.4.x",
         "permissions": {

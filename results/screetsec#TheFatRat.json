@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2565,
+        "forks_count": 2564,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "trojan"
         ],
         "visibility": "public",
-        "forks": 2565,
+        "forks": 2564,
         "open_issues": 151,
         "watchers": 11704,
         "default_branch": "master",

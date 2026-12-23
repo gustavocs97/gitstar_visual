@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jina-ai/serve/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jina-ai/serve/deployments",
         "created_at": "2020-02-13T17:04:44Z",
-        "updated_at": "2026-12-21T19:23:09Z",
+        "updated_at": "2026-12-22T17:08:21Z",
         "pushed_at": "2025-03-24T13:59:54Z",
         "git_url": "git://github.com/jina-ai/serve.git",
         "ssh_url": "git@github.com:jina-ai/serve.git",

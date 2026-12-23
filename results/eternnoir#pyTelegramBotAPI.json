@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2147,
+        "forks_count": 2148,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -110,8 +110,8 @@
             "telegram-bot-api"
         ],
         "visibility": "public",
-        "forks": 2147,
-        "open_issues": 2,
+        "forks": 2148,
+        "open_issues": 3,
         "watchers": 8803,
         "default_branch": "master",
         "permissions": {

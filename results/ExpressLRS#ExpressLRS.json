@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1643,
+        "forks_count": 1644,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 61,
+        "open_issues_count": 62,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -116,8 +116,8 @@
             "sx1280"
         ],
         "visibility": "public",
-        "forks": 1643,
-        "open_issues": 61,
+        "forks": 1644,
+        "open_issues": 62,
         "watchers": 5584,
         "default_branch": "master",
         "permissions": {

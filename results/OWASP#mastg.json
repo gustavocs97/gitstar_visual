@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2880,
+        "forks_count": 2881,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "testing-cryptography"
         ],
         "visibility": "public",
-        "forks": 2880,
+        "forks": 2881,
         "open_issues": 270,
         "watchers": 13415,
         "default_branch": "master",

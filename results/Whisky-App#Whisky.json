@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 656,
+        "forks_count": 657,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -112,7 +112,7 @@
             "wine"
         ],
         "visibility": "public",
-        "forks": 656,
+        "forks": 657,
         "open_issues": 440,
         "watchers": 15021,
         "default_branch": "main",
