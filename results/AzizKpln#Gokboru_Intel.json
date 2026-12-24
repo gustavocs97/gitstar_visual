@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 319,
+        "forks_count": 318,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "sms"
         ],
         "visibility": "public",
-        "forks": 319,
+        "forks": 318,
         "open_issues": 4,
         "watchers": 2174,
         "default_branch": "master",

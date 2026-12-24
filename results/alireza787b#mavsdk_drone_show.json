@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/alireza787b/mavsdk_drone_show/releases{/id}",
         "deployments_url": "https://api.github.com/repos/alireza787b/mavsdk_drone_show/deployments",
         "created_at": "2023-05-12T09:58:22Z",
-        "updated_at": "2026-12-19T19:21:36Z",
+        "updated_at": "2026-12-24T01:10:54Z",
         "pushed_at": "2026-12-23T08:57:47Z",
         "git_url": "git://github.com/alireza787b/mavsdk_drone_show.git",
         "ssh_url": "git@github.com:alireza787b/mavsdk_drone_show.git",

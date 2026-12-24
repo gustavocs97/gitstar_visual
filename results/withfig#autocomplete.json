@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/withfig/autocomplete/releases{/id}",
         "deployments_url": "https://api.github.com/repos/withfig/autocomplete/deployments",
         "created_at": "2020-09-29T02:21:06Z",
-        "updated_at": "2026-12-23T04:53:43Z",
+        "updated_at": "2026-12-24T07:58:34Z",
         "pushed_at": "2025-05-05T17:15:31Z",
         "git_url": "git://github.com/withfig/autocomplete.git",
         "ssh_url": "git@github.com:withfig/autocomplete.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 5379,
+        "forks_count": 5380,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 255,
+        "open_issues_count": 256,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -117,8 +117,8 @@
             "zsh"
         ],
         "visibility": "public",
-        "forks": 5379,
-        "open_issues": 255,
+        "forks": 5380,
+        "open_issues": 256,
         "watchers": 25205,
         "default_branch": "master",
         "permissions": {

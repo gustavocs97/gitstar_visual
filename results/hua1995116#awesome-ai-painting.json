@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 956,
+        "forks_count": 955,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "stable-diffusion-webui"
         ],
         "visibility": "public",
-        "forks": 956,
+        "forks": 955,
         "open_issues": 38,
         "watchers": 11760,
         "default_branch": "master",

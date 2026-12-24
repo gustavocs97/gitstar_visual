@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mwaskom/seaborn/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mwaskom/seaborn/deployments",
         "created_at": "2012-06-18T18:41:19Z",
-        "updated_at": "2026-12-23T11:13:19Z",
+        "updated_at": "2026-12-24T06:57:17Z",
         "pushed_at": "2026-10-08T01:29:20Z",
         "git_url": "git://github.com/mwaskom/seaborn.git",
         "ssh_url": "git@github.com:mwaskom/seaborn.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 309,
+        "open_issues_count": 310,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -111,7 +111,7 @@
         ],
         "visibility": "public",
         "forks": 2210,
-        "open_issues": 309,
+        "open_issues": 310,
         "watchers": 14161,
         "default_branch": "master",
         "permissions": {

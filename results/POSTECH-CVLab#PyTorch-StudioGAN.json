@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 343,
+        "forks_count": 342,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "stylegan3"
         ],
         "visibility": "public",
-        "forks": 343,
+        "forks": 342,
         "open_issues": 40,
         "watchers": 3493,
         "default_branch": "master",

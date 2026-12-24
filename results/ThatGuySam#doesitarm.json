@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 264,
+        "forks_count": 263,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "wwdc"
         ],
         "visibility": "public",
-        "forks": 264,
+        "forks": 263,
         "open_issues": 212,
         "watchers": 3800,
         "default_branch": "master",

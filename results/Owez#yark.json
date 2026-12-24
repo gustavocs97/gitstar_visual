@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 73,
+        "forks_count": 72,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "youtube-dl"
         ],
         "visibility": "public",
-        "forks": 73,
+        "forks": 72,
         "open_issues": 22,
         "watchers": 2194,
         "default_branch": "main",

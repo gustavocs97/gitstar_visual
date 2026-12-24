@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/FlaxEngine/FlaxEngine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/FlaxEngine/FlaxEngine/deployments",
         "created_at": "2020-12-09T15:02:33Z",
-        "updated_at": "2026-12-23T03:21:37Z",
+        "updated_at": "2026-12-23T13:43:46Z",
         "pushed_at": "2026-12-22T13:39:54Z",
         "git_url": "git://github.com/FlaxEngine/FlaxEngine.git",
         "ssh_url": "git@github.com:FlaxEngine/FlaxEngine.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 746,
+        "forks_count": 747,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 787,
+        "open_issues_count": 790,
         "license": {
             "key": "other",
             "name": "Other",
@@ -115,8 +115,8 @@
             "multi-platform"
         ],
         "visibility": "public",
-        "forks": 746,
-        "open_issues": 787,
+        "forks": 747,
+        "open_issues": 790,
         "watchers": 7170,
         "default_branch": "master",
         "permissions": {

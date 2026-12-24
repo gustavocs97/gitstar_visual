@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/sequelize/sequelize/releases{/id}",
         "deployments_url": "https://api.github.com/repos/sequelize/sequelize/deployments",
         "created_at": "2010-07-22T07:11:11Z",
-        "updated_at": "2026-12-23T04:28:14Z",
+        "updated_at": "2026-12-24T10:23:36Z",
         "pushed_at": "2026-12-21T13:41:05Z",
         "git_url": "git://github.com/sequelize/sequelize.git",
         "ssh_url": "git@github.com:sequelize/sequelize.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4422,
+        "forks_count": 4416,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1171,
+        "open_issues_count": 1172,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -123,8 +123,8 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 4422,
-        "open_issues": 1171,
+        "forks": 4416,
+        "open_issues": 1172,
         "watchers": 30391,
         "default_branch": "main",
         "permissions": {

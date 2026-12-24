@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 4586,
+        "forks_count": 4585,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "docker"
         ],
         "visibility": "public",
-        "forks": 4586,
+        "forks": 4585,
         "open_issues": 7,
         "watchers": 22550,
         "default_branch": "master",

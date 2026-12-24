@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 644,
+        "forks_count": 643,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "wireguard-web"
         ],
         "visibility": "public",
-        "forks": 644,
+        "forks": 643,
         "open_issues": 209,
         "watchers": 5162,
         "default_branch": "master",

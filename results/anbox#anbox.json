@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1147,
+        "forks_count": 1146,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -109,7 +109,7 @@
             "snap"
         ],
         "visibility": "public",
-        "forks": 1147,
+        "forks": 1146,
         "open_issues": 381,
         "watchers": 9005,
         "default_branch": "master",

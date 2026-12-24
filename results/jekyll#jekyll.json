@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jekyll/jekyll/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jekyll/jekyll/deployments",
         "created_at": "2008-10-20T06:29:03Z",
-        "updated_at": "2026-12-23T10:53:28Z",
+        "updated_at": "2026-12-24T10:55:15Z",
         "pushed_at": "2026-10-13T18:44:40Z",
         "git_url": "git://github.com/jekyll/jekyll.git",
         "ssh_url": "git@github.com:jekyll/jekyll.git",

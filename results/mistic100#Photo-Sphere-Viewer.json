@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 806,
+        "forks_count": 807,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "threejs"
         ],
         "visibility": "public",
-        "forks": 806,
+        "forks": 807,
         "open_issues": 16,
         "watchers": 2428,
         "default_branch": "main",

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1399,
+        "forks_count": 1400,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 285,
+        "open_issues_count": 286,
         "license": {
             "key": "other",
             "name": "Other",
@@ -110,8 +110,8 @@
             "voip"
         ],
         "visibility": "public",
-        "forks": 1399,
-        "open_issues": 285,
+        "forks": 1400,
+        "open_issues": 286,
         "watchers": 3779,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1312,
+        "forks_count": 1311,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "vocoder"
         ],
         "visibility": "public",
-        "forks": 1312,
+        "forks": 1311,
         "open_issues": 37,
         "watchers": 10184,
         "default_branch": "master",

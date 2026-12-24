@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 430,
+        "forks_count": 428,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -120,7 +120,7 @@
             "time-series"
         ],
         "visibility": "public",
-        "forks": 430,
+        "forks": 428,
         "open_issues": 153,
         "watchers": 3621,
         "default_branch": "main",

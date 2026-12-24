@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 469,
+        "forks_count": 467,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -124,7 +124,7 @@
             "tailwindcss"
         ],
         "visibility": "public",
-        "forks": 469,
+        "forks": 467,
         "open_issues": 18,
         "watchers": 2374,
         "default_branch": "main",

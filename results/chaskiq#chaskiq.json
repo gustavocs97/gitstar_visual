@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/chaskiq/chaskiq/deployments",
         "created_at": "2018-05-29T06:26:06Z",
         "updated_at": "2026-12-22T19:11:42Z",
-        "pushed_at": "2026-06-30T17:20:11Z",
+        "pushed_at": "2026-12-24T12:33:57Z",
         "git_url": "git://github.com/chaskiq/chaskiq.git",
         "ssh_url": "git@github.com:chaskiq/chaskiq.git",
         "clone_url": "https://github.com/chaskiq/chaskiq.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 84,
+        "open_issues_count": 85,
         "license": {
             "key": "other",
             "name": "Other",
@@ -124,7 +124,7 @@
         ],
         "visibility": "public",
         "forks": 510,
-        "open_issues": 84,
+        "open_issues": 85,
         "watchers": 3588,
         "default_branch": "main",
         "permissions": {

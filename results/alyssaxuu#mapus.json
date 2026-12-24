@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 230,
+        "forks_count": 229,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,7 +119,7 @@
             "trip"
         ],
         "visibility": "public",
-        "forks": 230,
+        "forks": 229,
         "open_issues": 12,
         "watchers": 3543,
         "default_branch": "master",

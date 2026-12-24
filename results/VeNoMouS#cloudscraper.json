@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 635,
+        "forks_count": 633,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "sneakerbot"
         ],
         "visibility": "public",
-        "forks": 635,
+        "forks": 633,
         "open_issues": 37,
         "watchers": 6846,
         "default_branch": "master",
