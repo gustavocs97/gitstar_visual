@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 195,
+        "forks_count": 197,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "supabase"
         ],
         "visibility": "public",
-        "forks": 195,
+        "forks": 197,
         "open_issues": 5,
         "watchers": 205,
         "default_branch": "main",

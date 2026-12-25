@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 90,
+        "forks_count": 91,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 115,
+        "open_issues_count": 116,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -114,8 +114,8 @@
             "whatsapp-web"
         ],
         "visibility": "public",
-        "forks": 90,
-        "open_issues": 115,
+        "forks": 91,
+        "open_issues": 116,
         "watchers": 720,
         "default_branch": "master",
         "permissions": {

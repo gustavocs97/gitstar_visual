@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/projectdiscovery/uncover/releases{/id}",
         "deployments_url": "https://api.github.com/repos/projectdiscovery/uncover/deployments",
         "created_at": "2022-03-02T14:40:44Z",
-        "updated_at": "2026-12-24T12:31:25Z",
+        "updated_at": "2026-12-25T10:23:05Z",
         "pushed_at": "2026-12-23T16:54:01Z",
         "git_url": "git://github.com/projectdiscovery/uncover.git",
         "ssh_url": "git@github.com:projectdiscovery/uncover.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 290,
+        "forks_count": 291,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 13,
+        "open_issues_count": 14,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -113,8 +113,8 @@
             "reconnaissance"
         ],
         "visibility": "public",
-        "forks": 290,
-        "open_issues": 13,
+        "forks": 291,
+        "open_issues": 14,
         "watchers": 3143,
         "default_branch": "dev",
         "permissions": {

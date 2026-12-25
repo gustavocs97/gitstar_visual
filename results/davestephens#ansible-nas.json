@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 508,
+        "forks_count": 507,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "ubuntu-server"
         ],
         "visibility": "public",
-        "forks": 508,
+        "forks": 507,
         "open_issues": 103,
         "watchers": 3819,
         "default_branch": "main",

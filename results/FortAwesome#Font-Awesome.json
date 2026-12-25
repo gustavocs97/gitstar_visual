@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/FortAwesome/Font-Awesome/releases{/id}",
         "deployments_url": "https://api.github.com/repos/FortAwesome/Font-Awesome/deployments",
         "created_at": "2012-02-17T14:19:43Z",
-        "updated_at": "2026-12-24T10:35:34Z",
+        "updated_at": "2026-12-25T10:53:35Z",
         "pushed_at": "2026-07-15T18:15:53Z",
         "git_url": "git://github.com/FortAwesome/Font-Awesome.git",
         "ssh_url": "git@github.com:FortAwesome/Font-Awesome.git",

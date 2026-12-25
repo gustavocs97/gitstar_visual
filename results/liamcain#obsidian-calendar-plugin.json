@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 268,
+        "forks_count": 270,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 191,
+        "open_issues_count": 192,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -107,8 +107,8 @@
             "obsidian-plugin"
         ],
         "visibility": "public",
-        "forks": 268,
-        "open_issues": 191,
+        "forks": 270,
+        "open_issues": 192,
         "watchers": 2308,
         "default_branch": "master",
         "permissions": {

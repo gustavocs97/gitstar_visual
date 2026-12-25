@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 256,
+        "forks_count": 255,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "uav"
         ],
         "visibility": "public",
-        "forks": 256,
+        "forks": 255,
         "open_issues": 67,
         "watchers": 1758,
         "default_branch": "master",

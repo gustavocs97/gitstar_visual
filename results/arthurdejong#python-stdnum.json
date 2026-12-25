@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 139,
+        "open_issues_count": 140,
         "license": {
             "key": "lgpl-2.1",
             "name": "GNU Lesser General Public License v2.1",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 254,
-        "open_issues": 139,
+        "open_issues": 140,
         "watchers": 618,
         "default_branch": "master",
         "permissions": {

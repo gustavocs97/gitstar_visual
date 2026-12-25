@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/J2TEAM/idm-trial-reset/releases{/id}",
         "deployments_url": "https://api.github.com/repos/J2TEAM/idm-trial-reset/deployments",
         "created_at": "2016-09-05T21:21:15Z",
-        "updated_at": "2026-12-24T01:34:31Z",
+        "updated_at": "2026-12-25T10:01:17Z",
         "pushed_at": "2023-06-17T10:48:24Z",
         "git_url": "git://github.com/J2TEAM/idm-trial-reset.git",
         "ssh_url": "git@github.com:J2TEAM/idm-trial-reset.git",

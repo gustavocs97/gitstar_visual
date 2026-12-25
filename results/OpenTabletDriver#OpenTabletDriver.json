@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 602,
+        "forks_count": 603,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 540,
+        "open_issues_count": 541,
         "license": {
             "key": "lgpl-3.0",
             "name": "GNU Lesser General Public License v3.0",
@@ -110,8 +110,8 @@
             "userspace-driver"
         ],
         "visibility": "public",
-        "forks": 602,
-        "open_issues": 540,
+        "forks": 603,
+        "open_issues": 541,
         "watchers": 4357,
         "default_branch": "0.6.x",
         "permissions": {

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 4798,
+        "forks_count": 4799,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 131,
+        "open_issues_count": 134,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -106,8 +106,8 @@
             "hacktoberfest"
         ],
         "visibility": "public",
-        "forks": 4798,
-        "open_issues": 131,
+        "forks": 4799,
+        "open_issues": 134,
         "watchers": 31316,
         "default_branch": "master",
         "permissions": {

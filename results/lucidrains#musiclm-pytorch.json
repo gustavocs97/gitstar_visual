@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 261,
+        "forks_count": 260,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "transformers"
         ],
         "visibility": "public",
-        "forks": 261,
+        "forks": 260,
         "open_issues": 26,
         "watchers": 3290,
         "default_branch": "main",

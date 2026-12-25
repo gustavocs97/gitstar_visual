@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1578,
+        "forks_count": 1585,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1180,
+        "open_issues_count": 1200,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -112,8 +112,8 @@
             "static-code-analysis"
         ],
         "visibility": "public",
-        "forks": 1578,
-        "open_issues": 1180,
+        "forks": 1585,
+        "open_issues": 1200,
         "watchers": 5757,
         "default_branch": "main",
         "permissions": {

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/MicrosoftDocs/azure-docs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/MicrosoftDocs/azure-docs/deployments",
         "created_at": "2016-11-02T22:00:37Z",
-        "updated_at": "2026-12-22T10:33:52Z",
+        "updated_at": "2026-12-25T08:55:54Z",
         "pushed_at": "2026-12-24T07:10:15Z",
         "git_url": "git://github.com/MicrosoftDocs/azure-docs.git",
         "ssh_url": "git@github.com:MicrosoftDocs/azure-docs.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 21683,
+        "forks_count": 21681,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1824,
+        "open_issues_count": 1825,
         "license": {
             "key": "cc-by-4.0",
             "name": "Creative Commons Attribution 4.0 International",
@@ -106,8 +106,8 @@
             "skilling"
         ],
         "visibility": "public",
-        "forks": 21683,
-        "open_issues": 1824,
+        "forks": 21681,
+        "open_issues": 1825,
         "watchers": 11031,
         "default_branch": "main",
         "permissions": {

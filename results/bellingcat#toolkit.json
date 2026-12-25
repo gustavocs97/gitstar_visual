@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/bellingcat/toolkit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/bellingcat/toolkit/deployments",
         "created_at": "2024-01-25T19:42:47Z",
-        "updated_at": "2026-12-23T20:47:08Z",
+        "updated_at": "2026-12-24T20:35:46Z",
         "pushed_at": "2026-12-24T05:27:58Z",
         "git_url": "git://github.com/bellingcat/toolkit.git",
         "ssh_url": "git@github.com:bellingcat/toolkit.git",

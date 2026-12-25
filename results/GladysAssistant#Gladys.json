@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 344,
+        "forks_count": 345,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 58,
+        "open_issues_count": 59,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -114,8 +114,8 @@
             "smarthome"
         ],
         "visibility": "public",
-        "forks": 344,
-        "open_issues": 58,
+        "forks": 345,
+        "open_issues": 59,
         "watchers": 3300,
         "default_branch": "master",
         "permissions": {

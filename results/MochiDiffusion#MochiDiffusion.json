@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 362,
+        "forks_count": 363,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "swiftui"
         ],
         "visibility": "public",
-        "forks": 362,
+        "forks": 363,
         "open_issues": 9,
         "watchers": 7982,
         "default_branch": "main",

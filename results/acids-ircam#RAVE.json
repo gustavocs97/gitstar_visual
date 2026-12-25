@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/acids-ircam/RAVE/releases{/id}",
         "deployments_url": "https://api.github.com/repos/acids-ircam/RAVE/deployments",
         "created_at": "2021-06-25T08:46:22Z",
-        "updated_at": "2026-12-15T04:34:26Z",
+        "updated_at": "2026-12-24T15:57:04Z",
         "pushed_at": "2026-12-16T16:17:39Z",
         "git_url": "git://github.com/acids-ircam/RAVE.git",
         "ssh_url": "git@github.com:acids-ircam/RAVE.git",

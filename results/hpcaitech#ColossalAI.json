@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hpcaitech/ColossalAI/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hpcaitech/ColossalAI/deployments",
         "created_at": "2021-10-28T16:19:44Z",
-        "updated_at": "2026-12-24T07:33:28Z",
+        "updated_at": "2026-12-25T11:45:31Z",
         "pushed_at": "2026-12-24T02:58:22Z",
         "git_url": "git://github.com/hpcaitech/ColossalAI.git",
         "ssh_url": "git@github.com:hpcaitech/ColossalAI.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4490,
+        "forks_count": 4491,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 399,
+        "open_issues_count": 397,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -117,8 +117,8 @@
             "pipeline-parallelism"
         ],
         "visibility": "public",
-        "forks": 4490,
-        "open_issues": 399,
+        "forks": 4491,
+        "open_issues": 397,
         "watchers": 41425,
         "default_branch": "main",
         "permissions": {

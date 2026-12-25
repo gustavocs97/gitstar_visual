@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3109,
+        "forks_count": 3107,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -119,7 +119,7 @@
             "v2ray"
         ],
         "visibility": "public",
-        "forks": 3109,
+        "forks": 3107,
         "open_issues": 49,
         "watchers": 16861,
         "default_branch": "dev",

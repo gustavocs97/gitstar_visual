@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 74,
+        "open_issues_count": 75,
         "license": {
             "key": "isc",
             "name": "ISC License",
@@ -109,7 +109,7 @@
         ],
         "visibility": "public",
         "forks": 128,
-        "open_issues": 74,
+        "open_issues": 75,
         "watchers": 2110,
         "default_branch": "main",
         "permissions": {

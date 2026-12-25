@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/Security-Onion-Solutions/securityonion/deployments",
         "created_at": "2018-02-05T17:30:31Z",
         "updated_at": "2026-12-24T09:19:16Z",
-        "pushed_at": "2026-12-23T16:34:29Z",
+        "pushed_at": "2026-12-24T15:31:59Z",
         "git_url": "git://github.com/Security-Onion-Solutions/securityonion.git",
         "ssh_url": "git@github.com:Security-Onion-Solutions/securityonion.git",
         "clone_url": "https://github.com/Security-Onion-Solutions/securityonion.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 695,
+        "forks_count": 697,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 52,
+        "open_issues_count": 51,
         "license": {
             "key": "other",
             "name": "Other",
@@ -115,8 +115,8 @@
             "threat-hunting"
         ],
         "visibility": "public",
-        "forks": 695,
-        "open_issues": 52,
+        "forks": 697,
+        "open_issues": 51,
         "watchers": 5079,
         "default_branch": "3/main",
         "permissions": {

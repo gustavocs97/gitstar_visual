@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 927,
+        "forks_count": 926,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "swap"
         ],
         "visibility": "public",
-        "forks": 927,
+        "forks": 926,
         "open_issues": 170,
         "watchers": 5025,
         "default_branch": "master",

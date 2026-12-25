@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/pinojs/pino/releases{/id}",
         "deployments_url": "https://api.github.com/repos/pinojs/pino/deployments",
         "created_at": "2016-02-16T14:14:29Z",
-        "updated_at": "2026-12-24T10:23:01Z",
+        "updated_at": "2026-12-25T11:08:22Z",
         "pushed_at": "2026-12-21T20:19:51Z",
         "git_url": "git://github.com/pinojs/pino.git",
         "ssh_url": "git@github.com:pinojs/pino.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1058,
+        "forks_count": 1059,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 191,
+        "open_issues_count": 193,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,8 +110,8 @@
             "pino"
         ],
         "visibility": "public",
-        "forks": 1058,
-        "open_issues": 191,
+        "forks": 1059,
+        "open_issues": 193,
         "watchers": 18340,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1538,
+        "forks_count": 1539,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "react-native-generator"
         ],
         "visibility": "public",
-        "forks": 1538,
+        "forks": 1539,
         "open_issues": 43,
         "watchers": 19962,
         "default_branch": "master",

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 990,
+        "forks_count": 991,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "table-extraction"
         ],
         "visibility": "public",
-        "forks": 990,
+        "forks": 991,
         "open_issues": 182,
         "watchers": 10995,
         "default_branch": "stable",

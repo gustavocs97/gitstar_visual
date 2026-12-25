@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/dorssel/usbipd-win/deployments",
         "created_at": "2020-10-18T21:44:11Z",
         "updated_at": "2026-12-24T08:21:11Z",
-        "pushed_at": "2026-12-21T18:36:04Z",
+        "pushed_at": "2026-12-25T12:12:53Z",
         "git_url": "git://github.com/dorssel/usbipd-win.git",
         "ssh_url": "git@github.com:dorssel/usbipd-win.git",
         "clone_url": "https://github.com/dorssel/usbipd-win.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 98,
+        "open_issues_count": 99,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -114,7 +114,7 @@
         ],
         "visibility": "public",
         "forks": 390,
-        "open_issues": 98,
+        "open_issues": 99,
         "watchers": 6403,
         "default_branch": "master",
         "permissions": {

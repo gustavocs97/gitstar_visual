@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/getomni-ai/zerox/releases{/id}",
         "deployments_url": "https://api.github.com/repos/getomni-ai/zerox/deployments",
         "created_at": "2024-07-21T21:25:49Z",
-        "updated_at": "2026-12-24T12:41:19Z",
+        "updated_at": "2026-12-25T05:35:23Z",
         "pushed_at": "2025-05-20T00:39:18Z",
         "git_url": "git://github.com/getomni-ai/zerox.git",
         "ssh_url": "git@github.com:getomni-ai/zerox.git",

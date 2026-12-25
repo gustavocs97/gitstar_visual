@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mouredev/Hello-Python/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mouredev/Hello-Python/deployments",
         "created_at": "2022-08-03T17:14:53Z",
-        "updated_at": "2026-12-24T11:01:18Z",
+        "updated_at": "2026-12-25T02:04:29Z",
         "pushed_at": "2025-08-11T12:00:01Z",
         "git_url": "git://github.com/mouredev/Hello-Python.git",
         "ssh_url": "git@github.com:mouredev/Hello-Python.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 27,
+        "open_issues_count": 28,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -120,7 +120,7 @@
         ],
         "visibility": "public",
         "forks": 2352,
-        "open_issues": 27,
+        "open_issues": 28,
         "watchers": 38320,
         "default_branch": "main",
         "permissions": {

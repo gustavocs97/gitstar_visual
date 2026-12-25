@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 248,
+        "forks_count": 247,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "sso"
         ],
         "visibility": "public",
-        "forks": 248,
+        "forks": 247,
         "open_issues": 222,
         "watchers": 6217,
         "default_branch": "master",

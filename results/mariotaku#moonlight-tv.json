@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 128,
+        "forks_count": 130,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "webos-tv"
         ],
         "visibility": "public",
-        "forks": 128,
+        "forks": 130,
         "open_issues": 86,
         "watchers": 1583,
         "default_branch": "main",

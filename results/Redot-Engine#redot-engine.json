@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 365,
+        "forks_count": 364,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "redotengine"
         ],
         "visibility": "public",
-        "forks": 365,
+        "forks": 364,
         "open_issues": 82,
         "watchers": 6221,
         "default_branch": "master",
