@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/fortra/impacket/releases{/id}",
         "deployments_url": "https://api.github.com/repos/fortra/impacket/deployments",
         "created_at": "2015-04-15T14:04:07Z",
-        "updated_at": "2026-12-25T12:39:10Z",
+        "updated_at": "2026-12-26T07:22:35Z",
         "pushed_at": "2026-12-23T04:42:48Z",
         "git_url": "git://github.com/fortra/impacket.git",
         "ssh_url": "git@github.com:fortra/impacket.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4024,
+        "forks_count": 4025,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 322,
+        "open_issues_count": 323,
         "license": {
             "key": "other",
             "name": "Other",
@@ -115,8 +115,8 @@
             "wmi"
         ],
         "visibility": "public",
-        "forks": 4024,
-        "open_issues": 322,
+        "forks": 4025,
+        "open_issues": 323,
         "watchers": 16407,
         "default_branch": "master",
         "permissions": {

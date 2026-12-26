@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3230,
+        "forks_count": 3231,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 580,
+        "open_issues_count": 581,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -106,8 +106,8 @@
             "slam-algorithms"
         ],
         "visibility": "public",
-        "forks": 3230,
-        "open_issues": 580,
+        "forks": 3231,
+        "open_issues": 581,
         "watchers": 9332,
         "default_branch": "master",
         "permissions": {

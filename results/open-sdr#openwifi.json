@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 835,
+        "forks_count": 836,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "zynq"
         ],
         "visibility": "public",
-        "forks": 835,
+        "forks": 836,
         "open_issues": 98,
         "watchers": 4920,
         "default_branch": "master",

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 176,
+        "forks_count": 177,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 29,
+        "open_issues_count": 30,
         "license": {
             "key": "mpl-2.0",
             "name": "Mozilla Public License 2.0",
@@ -113,8 +113,8 @@
             "webdav"
         ],
         "visibility": "public",
-        "forks": 176,
-        "open_issues": 29,
+        "forks": 177,
+        "open_issues": 30,
         "watchers": 4102,
         "default_branch": "main",
         "permissions": {

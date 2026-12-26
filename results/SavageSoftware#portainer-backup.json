@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 31,
+        "forks_count": 32,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "portainer-ce"
         ],
         "visibility": "public",
-        "forks": 31,
+        "forks": 32,
         "open_issues": 22,
         "watchers": 265,
         "default_branch": "master",

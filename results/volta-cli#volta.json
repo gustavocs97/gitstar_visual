@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/volta-cli/volta/releases{/id}",
         "deployments_url": "https://api.github.com/repos/volta-cli/volta/deployments",
         "created_at": "2017-09-25T20:06:43Z",
-        "updated_at": "2026-12-25T08:04:50Z",
+        "updated_at": "2026-12-26T06:02:10Z",
         "pushed_at": "2025-11-15T16:00:15Z",
         "git_url": "git://github.com/volta-cli/volta.git",
         "ssh_url": "git@github.com:volta-cli/volta.git",

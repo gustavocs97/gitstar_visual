@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/qpdf/qpdf.git",
         "svn_url": "https://github.com/qpdf/qpdf",
         "homepage": "https://qpdf.sourceforge.io/",
-        "size": 44032,
+        "size": 44033,
         "stargazers_count": 5707,
         "watchers_count": 5707,
         "language": "C++",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 440,
+        "forks_count": 441,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 218,
+        "open_issues_count": 220,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -107,8 +107,8 @@
             "pdf-document-processor"
         ],
         "visibility": "public",
-        "forks": 440,
-        "open_issues": 218,
+        "forks": 441,
+        "open_issues": 220,
         "watchers": 5707,
         "default_branch": "main",
         "permissions": {

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 3077,
+        "forks_count": 3078,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 206,
+        "open_issues_count": 207,
         "license": {
             "key": "gpl-2.0",
             "name": "GNU General Public License v2.0",
@@ -110,8 +110,8 @@
             "owncloud-android"
         ],
         "visibility": "public",
-        "forks": 3077,
-        "open_issues": 206,
+        "forks": 3078,
+        "open_issues": 207,
         "watchers": 4189,
         "default_branch": "master",
         "permissions": {

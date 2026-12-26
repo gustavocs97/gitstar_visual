@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/svpcom/wfb-ng.git",
         "svn_url": "https://github.com/svpcom/wfb-ng",
         "homepage": "https://docs.px4.io/main/en/companion_computer/video_streaming_wfb_ng_wifi.html",
-        "size": 4415,
+        "size": 4417,
         "stargazers_count": 1606,
         "watchers_count": 1606,
         "language": "Python",

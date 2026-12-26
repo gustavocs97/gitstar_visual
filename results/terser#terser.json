@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/terser/terser/releases{/id}",
         "deployments_url": "https://api.github.com/repos/terser/terser/deployments",
         "created_at": "2015-01-11T16:06:46Z",
-        "updated_at": "2026-12-23T18:22:24Z",
+        "updated_at": "2026-12-26T09:31:11Z",
         "pushed_at": "2026-12-11T21:17:01Z",
         "git_url": "git://github.com/terser/terser.git",
         "ssh_url": "git@github.com:terser/terser.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 532,
+        "forks_count": 533,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 436,
+        "open_issues_count": 437,
         "license": {
             "key": "other",
             "name": "Other",
@@ -111,8 +111,8 @@
             "uglifyjs"
         ],
         "visibility": "public",
-        "forks": 532,
-        "open_issues": 436,
+        "forks": 533,
+        "open_issues": 437,
         "watchers": 9377,
         "default_branch": "master",
         "permissions": {

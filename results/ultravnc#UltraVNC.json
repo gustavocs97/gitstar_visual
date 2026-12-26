@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 111,
+        "open_issues_count": 115,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 319,
-        "open_issues": 111,
+        "open_issues": 115,
         "watchers": 1584,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 121,
+        "forks_count": 120,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -111,7 +111,7 @@
             "wlan"
         ],
         "visibility": "public",
-        "forks": 121,
+        "forks": 120,
         "open_issues": 47,
         "watchers": 1575,
         "default_branch": "master",

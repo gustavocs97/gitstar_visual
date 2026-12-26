@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/keycastr/keycastr/releases{/id}",
         "deployments_url": "https://api.github.com/repos/keycastr/keycastr/deployments",
         "created_at": "2009-02-19T23:59:41Z",
-        "updated_at": "2026-12-24T14:21:13Z",
+        "updated_at": "2026-12-26T07:52:57Z",
         "pushed_at": "2026-09-07T01:54:48Z",
         "git_url": "git://github.com/keycastr/keycastr.git",
         "ssh_url": "git@github.com:keycastr/keycastr.git",

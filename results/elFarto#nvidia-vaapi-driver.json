@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 109,
+        "forks_count": 108,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -108,7 +108,7 @@
             "vaapi"
         ],
         "visibility": "public",
-        "forks": 109,
+        "forks": 108,
         "open_issues": 46,
         "watchers": 1743,
         "default_branch": "master",

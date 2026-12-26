@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/photonixapp/photonix/deployments",
         "created_at": "2017-03-07T22:30:32Z",
         "updated_at": "2026-12-14T23:55:26Z",
-        "pushed_at": "2026-12-22T06:31:45Z",
+        "pushed_at": "2026-12-26T11:31:13Z",
         "git_url": "git://github.com/photonixapp/photonix.git",
         "ssh_url": "git@github.com:photonixapp/photonix.git",
         "clone_url": "https://github.com/photonixapp/photonix.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 127,
+        "open_issues_count": 153,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 133,
-        "open_issues": 127,
+        "open_issues": 153,
         "watchers": 1952,
         "default_branch": "master",
         "permissions": {

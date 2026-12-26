@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1613,
+        "forks_count": 1615,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 186,
+        "open_issues_count": 188,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -124,8 +124,8 @@
             "xai-api"
         ],
         "visibility": "public",
-        "forks": 1613,
-        "open_issues": 186,
+        "forks": 1615,
+        "open_issues": 188,
         "watchers": 7191,
         "default_branch": "main",
         "permissions": {

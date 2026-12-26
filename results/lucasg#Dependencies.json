@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 959,
+        "forks_count": 958,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "wpf"
         ],
         "visibility": "public",
-        "forks": 959,
+        "forks": 958,
         "open_issues": 141,
         "watchers": 12005,
         "default_branch": "master",

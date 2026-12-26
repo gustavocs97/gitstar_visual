@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 904,
+        "forks_count": 905,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 70,
+        "open_issues_count": 71,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "vscode"
         ],
         "visibility": "public",
-        "forks": 904,
-        "open_issues": 70,
+        "forks": 905,
+        "open_issues": 71,
         "watchers": 23322,
         "default_branch": "master",
         "permissions": {

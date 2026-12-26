@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nemesida-waf/waf-bypass/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nemesida-waf/waf-bypass/deployments",
         "created_at": "2020-06-20T20:39:36Z",
-        "updated_at": "2026-12-24T12:08:53Z",
+        "updated_at": "2026-12-25T22:29:12Z",
         "pushed_at": "2026-07-20T20:29:28Z",
         "git_url": "git://github.com/nemesida-waf/waf-bypass.git",
         "ssh_url": "git@github.com:nemesida-waf/waf-bypass.git",

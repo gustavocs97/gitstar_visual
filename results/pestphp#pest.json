@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/pestphp/pest.git",
         "svn_url": "https://github.com/pestphp/pest",
         "homepage": "https://pestphp.com",
-        "size": 4553,
+        "size": 4589,
         "stargazers_count": 11812,
         "watchers_count": 11812,
         "language": "PHP",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 52,
+        "open_issues_count": 53,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,7 +110,7 @@
         ],
         "visibility": "public",
         "forks": 576,
-        "open_issues": 52,
+        "open_issues": 53,
         "watchers": 11812,
         "default_branch": "5.x",
         "permissions": {

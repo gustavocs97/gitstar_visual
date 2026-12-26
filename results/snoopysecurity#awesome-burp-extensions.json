@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/snoopysecurity/awesome-burp-extensions/releases{/id}",
         "deployments_url": "https://api.github.com/repos/snoopysecurity/awesome-burp-extensions/deployments",
         "created_at": "2018-11-11T16:07:54Z",
-        "updated_at": "2026-12-24T22:05:28Z",
+        "updated_at": "2026-12-26T04:51:48Z",
         "pushed_at": "2026-11-18T14:53:59Z",
         "git_url": "git://github.com/snoopysecurity/awesome-burp-extensions.git",
         "ssh_url": "git@github.com:snoopysecurity/awesome-burp-extensions.git",

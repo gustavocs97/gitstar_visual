@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 729,
+        "forks_count": 730,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 222,
+        "open_issues_count": 219,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -124,8 +124,8 @@
             "ycombinator"
         ],
         "visibility": "public",
-        "forks": 729,
-        "open_issues": 222,
+        "forks": 730,
+        "open_issues": 219,
         "watchers": 6334,
         "default_branch": "main",
         "permissions": {

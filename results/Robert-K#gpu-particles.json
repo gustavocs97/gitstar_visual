@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/Robert-K/gpu-particles/releases{/id}",
         "deployments_url": "https://api.github.com/repos/Robert-K/gpu-particles/deployments",
         "created_at": "2017-12-18T19:49:05Z",
-        "updated_at": "2026-12-25T09:36:13Z",
+        "updated_at": "2026-12-25T16:13:29Z",
         "pushed_at": "2018-11-07T18:28:22Z",
         "git_url": "git://github.com/Robert-K/gpu-particles.git",
         "ssh_url": "git@github.com:Robert-K/gpu-particles.git",

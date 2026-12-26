@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/h5bp/html5-boilerplate/releases{/id}",
         "deployments_url": "https://api.github.com/repos/h5bp/html5-boilerplate/deployments",
         "created_at": "2010-01-24T18:03:24Z",
-        "updated_at": "2026-12-25T10:51:56Z",
+        "updated_at": "2026-12-26T10:08:38Z",
         "pushed_at": "2026-12-02T18:06:27Z",
         "git_url": "git://github.com/h5bp/html5-boilerplate.git",
         "ssh_url": "git@github.com:h5bp/html5-boilerplate.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 12191,
+        "forks_count": 12189,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 17,
+        "open_issues_count": 18,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -112,8 +112,8 @@
             "robust"
         ],
         "visibility": "public",
-        "forks": 12191,
-        "open_issues": 17,
+        "forks": 12189,
+        "open_issues": 18,
         "watchers": 57727,
         "default_branch": "main",
         "permissions": {

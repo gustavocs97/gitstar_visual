@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 646,
+        "forks_count": 647,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "steam"
         ],
         "visibility": "public",
-        "forks": 646,
+        "forks": 647,
         "open_issues": 26,
         "watchers": 6742,
         "default_branch": "master",

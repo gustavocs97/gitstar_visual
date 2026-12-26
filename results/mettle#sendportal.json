@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mettle/sendportal/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mettle/sendportal/deployments",
         "created_at": "2020-06-04T10:09:21Z",
-        "updated_at": "2026-12-24T11:22:39Z",
+        "updated_at": "2026-12-26T11:32:52Z",
         "pushed_at": "2026-10-22T10:32:50Z",
         "git_url": "git://github.com/mettle/sendportal.git",
         "ssh_url": "git@github.com:mettle/sendportal.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 472,
+        "forks_count": 473,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 52,
+        "open_issues_count": 53,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,8 +108,8 @@
             "marketing-automation"
         ],
         "visibility": "public",
-        "forks": 472,
-        "open_issues": 52,
+        "forks": 473,
+        "open_issues": 53,
         "watchers": 2197,
         "default_branch": "master",
         "permissions": {

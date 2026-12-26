@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/logancyang/obsidian-copilot/releases{/id}",
         "deployments_url": "https://api.github.com/repos/logancyang/obsidian-copilot/deployments",
         "created_at": "2023-03-31T00:15:29Z",
-        "updated_at": "2026-12-25T10:15:20Z",
+        "updated_at": "2026-12-26T08:15:55Z",
         "pushed_at": "2026-12-23T08:33:28Z",
         "git_url": "git://github.com/logancyang/obsidian-copilot.git",
         "ssh_url": "git@github.com:logancyang/obsidian-copilot.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 376,
+        "open_issues_count": 379,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -111,7 +111,7 @@
         ],
         "visibility": "public",
         "forks": 799,
-        "open_issues": 376,
+        "open_issues": 379,
         "watchers": 8155,
         "default_branch": "master",
         "permissions": {
