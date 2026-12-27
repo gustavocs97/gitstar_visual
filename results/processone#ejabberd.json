@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1552,
+        "forks_count": 1551,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -121,7 +121,7 @@
             "xmpp"
         ],
         "visibility": "public",
-        "forks": 1552,
+        "forks": 1551,
         "open_issues": 257,
         "watchers": 6768,
         "default_branch": "master",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1424,
+        "forks_count": 1422,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "neural-radiance-fields"
         ],
         "visibility": "public",
-        "forks": 1424,
+        "forks": 1422,
         "open_issues": 124,
         "watchers": 10965,
         "default_branch": "master",

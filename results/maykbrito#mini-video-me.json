@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 165,
+        "forks_count": 164,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "webcam-player"
         ],
         "visibility": "public",
-        "forks": 165,
+        "forks": 164,
         "open_issues": 25,
         "watchers": 1643,
         "default_branch": "master",

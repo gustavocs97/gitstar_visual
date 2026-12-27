@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/dwisiswant0/apkleaks/releases{/id}",
         "deployments_url": "https://api.github.com/repos/dwisiswant0/apkleaks/deployments",
         "created_at": "2020-05-29T21:26:13Z",
-        "updated_at": "2026-12-25T15:35:51Z",
+        "updated_at": "2026-12-27T08:21:31Z",
         "pushed_at": "2025-08-20T21:55:15Z",
         "git_url": "git://github.com/dwisiswant0/apkleaks.git",
         "ssh_url": "git@github.com:dwisiswant0/apkleaks.git",

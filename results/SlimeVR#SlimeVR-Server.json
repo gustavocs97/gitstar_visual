@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 98,
+        "open_issues_count": 99,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -111,7 +111,7 @@
         ],
         "visibility": "public",
         "forks": 271,
-        "open_issues": 98,
+        "open_issues": 99,
         "watchers": 1067,
         "default_branch": "main",
         "permissions": {

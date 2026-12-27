@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 666,
+        "forks_count": 667,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "infosec"
         ],
         "visibility": "public",
-        "forks": 666,
+        "forks": 667,
         "open_issues": 53,
         "watchers": 4490,
         "default_branch": "master",

@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1432,
+        "forks_count": 1433,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 41,
+        "open_issues_count": 42,
         "license": {
             "key": "wtfpl",
             "name": "Do What The F*ck You Want To Public License",
@@ -110,8 +110,8 @@
             "vim-plugins"
         ],
         "visibility": "public",
-        "forks": 1432,
-        "open_issues": 41,
+        "forks": 1433,
+        "open_issues": 42,
         "watchers": 20089,
         "default_branch": "master",
         "permissions": {

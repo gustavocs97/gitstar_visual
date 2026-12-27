@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zer0yu/Awesome-CobaltStrike/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zer0yu/Awesome-CobaltStrike/deployments",
         "created_at": "2020-08-15T09:10:13Z",
-        "updated_at": "2026-12-24T14:16:50Z",
+        "updated_at": "2026-12-27T05:09:39Z",
         "pushed_at": "2023-09-20T12:55:32Z",
         "git_url": "git://github.com/zer0yu/Awesome-CobaltStrike.git",
         "ssh_url": "git@github.com:zer0yu/Awesome-CobaltStrike.git",

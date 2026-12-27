@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 322,
+        "forks_count": 321,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "webgl2"
         ],
         "visibility": "public",
-        "forks": 322,
+        "forks": 321,
         "open_issues": 78,
         "watchers": 5387,
         "default_branch": "master",

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 294,
+        "forks_count": 295,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "postman-alternative"
         ],
         "visibility": "public",
-        "forks": 294,
+        "forks": 295,
         "open_issues": 3,
         "watchers": 7141,
         "default_branch": "main",

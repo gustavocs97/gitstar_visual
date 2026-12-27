@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 778,
+        "forks_count": 779,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "xss-payloads"
         ],
         "visibility": "public",
-        "forks": 778,
+        "forks": 779,
         "open_issues": 1,
         "watchers": 5171,
         "default_branch": "master",

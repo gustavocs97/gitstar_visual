@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/simonw/llm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/simonw/llm/deployments",
         "created_at": "2023-04-01T21:16:57Z",
-        "updated_at": "2026-12-26T03:16:38Z",
+        "updated_at": "2026-12-27T11:58:36Z",
         "pushed_at": "2026-12-14T15:48:15Z",
         "git_url": "git://github.com/simonw/llm.git",
         "ssh_url": "git@github.com:simonw/llm.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1220,
+        "forks_count": 1225,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 977,
+        "open_issues_count": 984,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -108,8 +108,8 @@
             "openai"
         ],
         "visibility": "public",
-        "forks": 1220,
-        "open_issues": 977,
+        "forks": 1225,
+        "open_issues": 984,
         "watchers": 12989,
         "default_branch": "main",
         "permissions": {

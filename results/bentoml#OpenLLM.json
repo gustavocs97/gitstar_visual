@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 854,
+        "forks_count": 855,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 27,
+        "open_issues_count": 26,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -123,8 +123,8 @@
             "vicuna"
         ],
         "visibility": "public",
-        "forks": 854,
-        "open_issues": 27,
+        "forks": 855,
+        "open_issues": 26,
         "watchers": 12638,
         "default_branch": "main",
         "permissions": {

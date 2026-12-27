@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/oss-review-toolkit/ort/deployments",
         "created_at": "2017-10-19T11:59:49Z",
         "updated_at": "2026-12-26T11:14:54Z",
-        "pushed_at": "2026-12-25T16:20:06Z",
+        "pushed_at": "2026-12-26T16:22:15Z",
         "git_url": "git://github.com/oss-review-toolkit/ort.git",
         "ssh_url": "git@github.com:oss-review-toolkit/ort.git",
         "clone_url": "https://github.com/oss-review-toolkit/ort.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 322,
+        "open_issues_count": 323,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -124,7 +124,7 @@
         ],
         "visibility": "public",
         "forks": 401,
-        "open_issues": 322,
+        "open_issues": 323,
         "watchers": 2132,
         "default_branch": "main",
         "permissions": {

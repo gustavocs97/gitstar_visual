@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/postmanlabs/newman/releases{/id}",
         "deployments_url": "https://api.github.com/repos/postmanlabs/newman/deployments",
         "created_at": "2014-03-05T17:52:17Z",
-        "updated_at": "2026-12-25T14:38:18Z",
+        "updated_at": "2026-12-26T18:58:53Z",
         "pushed_at": "2026-10-09T10:51:48Z",
         "git_url": "git://github.com/postmanlabs/newman.git",
         "ssh_url": "git@github.com:postmanlabs/newman.git",

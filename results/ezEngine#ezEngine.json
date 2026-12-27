@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 267,
+        "forks_count": 266,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "gamedev"
         ],
         "visibility": "public",
-        "forks": 267,
+        "forks": 266,
         "open_issues": 36,
         "watchers": 2057,
         "default_branch": "dev",

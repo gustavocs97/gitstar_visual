@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 7599,
+        "forks_count": 7594,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "tui"
         ],
         "visibility": "public",
-        "forks": 7599,
+        "forks": 7594,
         "open_issues": 47,
         "watchers": 10379,
         "default_branch": "main",

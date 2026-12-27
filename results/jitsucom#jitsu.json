@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 414,
+        "forks_count": 415,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 77,
+        "open_issues_count": 78,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -114,8 +114,8 @@
             "snowflake"
         ],
         "visibility": "public",
-        "forks": 414,
-        "open_issues": 77,
+        "forks": 415,
+        "open_issues": 78,
         "watchers": 5170,
         "default_branch": "newjitsu",
         "permissions": {

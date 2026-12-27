@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hasura/graphql-engine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hasura/graphql-engine/deployments",
         "created_at": "2018-06-18T07:57:36Z",
-        "updated_at": "2026-12-26T09:28:38Z",
+        "updated_at": "2026-12-27T08:17:17Z",
         "pushed_at": "2026-12-24T03:53:03Z",
         "git_url": "git://github.com/hasura/graphql-engine.git",
         "ssh_url": "git@github.com:hasura/graphql-engine.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2182,
+        "open_issues_count": 1969,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -121,7 +121,7 @@
         ],
         "visibility": "public",
         "forks": 2889,
-        "open_issues": 2182,
+        "open_issues": 1969,
         "watchers": 32128,
         "default_branch": "master",
         "permissions": {

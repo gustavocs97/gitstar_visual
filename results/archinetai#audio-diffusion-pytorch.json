@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 167,
+        "forks_count": 168,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "denoising-diffusion"
         ],
         "visibility": "public",
-        "forks": 167,
+        "forks": 168,
         "open_issues": 16,
         "watchers": 2097,
         "default_branch": "main",
