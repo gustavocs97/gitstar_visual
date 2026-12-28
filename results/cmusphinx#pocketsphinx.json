@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 731,
+        "forks_count": 732,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 52,
+        "open_issues_count": 53,
         "license": {
             "key": "other",
             "name": "Other",
@@ -108,8 +108,8 @@
             "speech-recognition"
         ],
         "visibility": "public",
-        "forks": 731,
-        "open_issues": 52,
+        "forks": 732,
+        "open_issues": 53,
         "watchers": 4357,
         "default_branch": "main",
         "permissions": {

@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 718,
+        "forks_count": 717,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 585,
+        "open_issues_count": 587,
         "license": {
             "key": "other",
             "name": "Other",
@@ -116,8 +116,8 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 718,
-        "open_issues": 585,
+        "forks": 717,
+        "open_issues": 587,
         "watchers": 9405,
         "default_branch": "main",
         "permissions": {

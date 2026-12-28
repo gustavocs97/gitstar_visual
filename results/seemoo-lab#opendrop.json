@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 322,
+        "forks_count": 323,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "macos"
         ],
         "visibility": "public",
-        "forks": 322,
+        "forks": 323,
         "open_issues": 61,
         "watchers": 10004,
         "default_branch": "master",

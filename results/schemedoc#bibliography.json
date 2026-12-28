@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 24,
+        "forks_count": 25,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,7 +103,7 @@
             "scheme-programming-language"
         ],
         "visibility": "public",
-        "forks": 24,
+        "forks": 25,
         "open_issues": 15,
         "watchers": 167,
         "default_branch": "master",

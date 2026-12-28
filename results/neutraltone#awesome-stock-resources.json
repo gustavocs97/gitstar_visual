@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/neutraltone/awesome-stock-resources/releases{/id}",
         "deployments_url": "https://api.github.com/repos/neutraltone/awesome-stock-resources/deployments",
         "created_at": "2015-10-31T15:45:23Z",
-        "updated_at": "2026-12-27T01:25:57Z",
+        "updated_at": "2026-12-28T01:30:01Z",
         "pushed_at": "2026-02-11T22:01:53Z",
         "git_url": "git://github.com/neutraltone/awesome-stock-resources.git",
         "ssh_url": "git@github.com:neutraltone/awesome-stock-resources.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 866,
+        "forks_count": 868,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 172,
+        "open_issues_count": 174,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -119,8 +119,8 @@
             "weather-icons"
         ],
         "visibility": "public",
-        "forks": 866,
-        "open_issues": 172,
+        "forks": 868,
+        "open_issues": 174,
         "watchers": 14960,
         "default_branch": "master",
         "permissions": {

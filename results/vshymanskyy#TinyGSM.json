@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 793,
+        "forks_count": 794,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 354,
+        "open_issues_count": 355,
         "license": {
             "key": "lgpl-3.0",
             "name": "GNU Lesser General Public License v3.0",
@@ -124,8 +124,8 @@
             "xbee"
         ],
         "visibility": "public",
-        "forks": 793,
-        "open_issues": 354,
+        "forks": 794,
+        "open_issues": 355,
         "watchers": 2239,
         "default_branch": "master",
         "permissions": {

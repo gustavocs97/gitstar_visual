@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 165,
+        "forks_count": 166,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 329,
+        "open_issues_count": 331,
         "license": {
             "key": "agpl-3.0",
             "name": "GNU Affero General Public License v3.0",
@@ -108,8 +108,8 @@
             "snapmaker"
         ],
         "visibility": "public",
-        "forks": 165,
-        "open_issues": 329,
+        "forks": 166,
+        "open_issues": 331,
         "watchers": 520,
         "default_branch": "main",
         "permissions": {

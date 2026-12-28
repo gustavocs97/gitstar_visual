@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/zardus/ctf-tools/releases{/id}",
         "deployments_url": "https://api.github.com/repos/zardus/ctf-tools/deployments",
         "created_at": "2015-05-07T11:02:26Z",
-        "updated_at": "2026-12-26T16:26:35Z",
+        "updated_at": "2026-12-28T07:42:38Z",
         "pushed_at": "2026-12-04T08:04:34Z",
         "git_url": "git://github.com/zardus/ctf-tools.git",
         "ssh_url": "git@github.com:zardus/ctf-tools.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/vitejs/awesome-vite/releases{/id}",
         "deployments_url": "https://api.github.com/repos/vitejs/awesome-vite/deployments",
         "created_at": "2020-08-21T06:05:43Z",
-        "updated_at": "2026-12-27T01:25:31Z",
+        "updated_at": "2026-12-28T13:07:33Z",
         "pushed_at": "2026-02-04T13:10:54Z",
         "git_url": "git://github.com/vitejs/awesome-vite.git",
         "ssh_url": "git@github.com:vitejs/awesome-vite.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1355,
+        "forks_count": 1356,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 167,
+        "open_issues_count": 170,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "vitejs"
         ],
         "visibility": "public",
-        "forks": 1355,
-        "open_issues": 167,
+        "forks": 1356,
+        "open_issues": 170,
         "watchers": 17314,
         "default_branch": "master",
         "permissions": {

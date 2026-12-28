@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OpenIntelWireless/itlwm/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OpenIntelWireless/itlwm/deployments",
         "created_at": "2020-02-19T16:04:41Z",
-        "updated_at": "2026-12-27T10:38:56Z",
+        "updated_at": "2026-12-28T07:44:41Z",
         "pushed_at": "2024-07-12T06:17:00Z",
         "git_url": "git://github.com/OpenIntelWireless/itlwm.git",
         "ssh_url": "git@github.com:OpenIntelWireless/itlwm.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/EtienneLescot/n8n-as-code/releases{/id}",
         "deployments_url": "https://api.github.com/repos/EtienneLescot/n8n-as-code/deployments",
         "created_at": "2026-01-03T14:56:08Z",
-        "updated_at": "2026-12-26T12:16:03Z",
+        "updated_at": "2026-12-28T12:43:23Z",
         "pushed_at": "2026-12-25T03:15:23Z",
         "git_url": "git://github.com/EtienneLescot/n8n-as-code.git",
         "ssh_url": "git@github.com:EtienneLescot/n8n-as-code.git",

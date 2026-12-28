@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 278,
+        "forks_count": 277,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -117,7 +117,7 @@
             "x-kpsdk-ct"
         ],
         "visibility": "public",
-        "forks": 278,
+        "forks": 277,
         "open_issues": 17,
         "watchers": 5190,
         "default_branch": "main",

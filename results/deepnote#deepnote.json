@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/deepnote/deepnote/deployments",
         "created_at": "2025-09-29T15:24:25Z",
         "updated_at": "2026-12-27T11:48:46Z",
-        "pushed_at": "2026-12-25T00:12:38Z",
+        "pushed_at": "2026-12-27T23:48:28Z",
         "git_url": "git://github.com/deepnote/deepnote.git",
         "ssh_url": "git@github.com:deepnote/deepnote.git",
         "clone_url": "https://github.com/deepnote/deepnote.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 41,
+        "open_issues_count": 42,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -121,7 +121,7 @@
         ],
         "visibility": "public",
         "forks": 210,
-        "open_issues": 41,
+        "open_issues": 42,
         "watchers": 3038,
         "default_branch": "main",
         "permissions": {

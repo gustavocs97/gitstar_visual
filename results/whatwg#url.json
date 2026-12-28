@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/whatwg/url/releases{/id}",
         "deployments_url": "https://api.github.com/repos/whatwg/url/deployments",
         "created_at": "2012-09-19T12:44:40Z",
-        "updated_at": "2026-12-15T00:58:51Z",
+        "updated_at": "2026-12-27T14:29:12Z",
         "pushed_at": "2026-12-08T12:35:20Z",
         "git_url": "git://github.com/whatwg/url.git",
         "ssh_url": "git@github.com:whatwg/url.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 70,
+        "open_issues_count": 71,
         "license": {
             "key": "other",
             "name": "Other",
@@ -109,7 +109,7 @@
         ],
         "visibility": "public",
         "forks": 173,
-        "open_issues": 70,
+        "open_issues": 71,
         "watchers": 644,
         "default_branch": "main",
         "permissions": {

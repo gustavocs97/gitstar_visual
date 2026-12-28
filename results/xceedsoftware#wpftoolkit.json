@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/xceedsoftware/wpftoolkit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/xceedsoftware/wpftoolkit/deployments",
         "created_at": "2017-06-13T17:58:53Z",
-        "updated_at": "2026-12-18T12:49:09Z",
+        "updated_at": "2026-12-27T21:20:50Z",
         "pushed_at": "2026-06-11T14:37:13Z",
         "git_url": "git://github.com/xceedsoftware/wpftoolkit.git",
         "ssh_url": "git@github.com:xceedsoftware/wpftoolkit.git",

@@ -69,7 +69,7 @@
         "deployments_url": "https://api.github.com/repos/openframeworks/openFrameworks/deployments",
         "created_at": "2009-10-21T21:55:54Z",
         "updated_at": "2026-12-25T17:19:23Z",
-        "pushed_at": "2026-12-27T06:43:42Z",
+        "pushed_at": "2026-12-28T06:59:31Z",
         "git_url": "git://github.com/openframeworks/openFrameworks.git",
         "ssh_url": "git@github.com:openframeworks/openFrameworks.git",
         "clone_url": "https://github.com/openframeworks/openFrameworks.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2568,
+        "forks_count": 2569,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1042,
+        "open_issues_count": 1044,
         "license": {
             "key": "other",
             "name": "Other",
@@ -120,8 +120,8 @@
             "windows"
         ],
         "visibility": "public",
-        "forks": 2568,
-        "open_issues": 1042,
+        "forks": 2569,
+        "open_issues": 1044,
         "watchers": 10484,
         "default_branch": "master",
         "permissions": {

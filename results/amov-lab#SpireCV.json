@@ -28,7 +28,7 @@
             "site_admin": false
         },
         "html_url": "https://github.com/amov-lab/SpireCV",
-        "description": "https://github.com/amov-lab/SpireCV",
+        "description": "An edge vision SDK for camera and gimbal control, video streaming, object detection and tracking.",
         "fork": false,
         "url": "https://api.github.com/repos/amov-lab/SpireCV",
         "forks_url": "https://api.github.com/repos/amov-lab/SpireCV/forks",
@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/amov-lab/SpireCV/releases{/id}",
         "deployments_url": "https://api.github.com/repos/amov-lab/SpireCV/deployments",
         "created_at": "2023-08-21T06:19:43Z",
-        "updated_at": "2026-12-12T16:33:28Z",
+        "updated_at": "2026-12-28T11:09:20Z",
         "pushed_at": "2024-11-22T14:54:25Z",
         "git_url": "git://github.com/amov-lab/SpireCV.git",
         "ssh_url": "git@github.com:amov-lab/SpireCV.git",

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 50,
+        "forks_count": 51,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "vue"
         ],
         "visibility": "public",
-        "forks": 50,
+        "forks": 51,
         "open_issues": 35,
         "watchers": 1100,
         "default_branch": "main",

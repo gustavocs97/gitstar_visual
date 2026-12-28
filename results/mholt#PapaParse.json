@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mholt/PapaParse/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mholt/PapaParse/deployments",
         "created_at": "2013-10-07T20:33:21Z",
-        "updated_at": "2026-12-27T09:34:17Z",
+        "updated_at": "2026-12-28T14:26:31Z",
         "pushed_at": "2026-12-24T10:15:16Z",
         "git_url": "git://github.com/mholt/PapaParse.git",
         "ssh_url": "git@github.com:mholt/PapaParse.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1280,
+        "forks_count": 1282,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 267,
+        "open_issues_count": 270,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,8 +108,8 @@
             "javascript"
         ],
         "visibility": "public",
-        "forks": 1280,
-        "open_issues": 267,
+        "forks": 1282,
+        "open_issues": 270,
         "watchers": 13623,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 495,
+        "forks_count": 496,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -116,7 +116,7 @@
             "z3"
         ],
         "visibility": "public",
-        "forks": 495,
+        "forks": 496,
         "open_issues": 261,
         "watchers": 3857,
         "default_branch": "master",

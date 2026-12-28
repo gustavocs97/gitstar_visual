@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 816,
+        "forks_count": 815,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "zerossl"
         ],
         "visibility": "public",
-        "forks": 816,
+        "forks": 815,
         "open_issues": 45,
         "watchers": 7733,
         "default_branch": "main",
