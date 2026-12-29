@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/APIJSON/APIJSON/releases{/id}",
         "deployments_url": "https://api.github.com/repos/APIJSON/APIJSON/deployments",
         "created_at": "2016-11-21T12:03:29Z",
-        "updated_at": "2026-12-28T07:51:58Z",
+        "updated_at": "2026-12-29T07:28:44Z",
         "pushed_at": "2026-12-27T12:40:51Z",
         "git_url": "git://github.com/APIJSON/APIJSON.git",
         "ssh_url": "git@github.com:APIJSON/APIJSON.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 236,
+        "open_issues_count": 238,
         "license": {
             "key": "other",
             "name": "Other",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 2278,
-        "open_issues": 236,
+        "open_issues": 238,
         "watchers": 18382,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 612,
+        "forks_count": 611,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "twisted"
         ],
         "visibility": "public",
-        "forks": 612,
+        "forks": 611,
         "open_issues": 43,
         "watchers": 1221,
         "default_branch": "master",

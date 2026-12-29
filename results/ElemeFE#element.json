@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 14312,
+        "forks_count": 14311,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -112,7 +112,7 @@
             "vuejs"
         ],
         "visibility": "public",
-        "forks": 14312,
+        "forks": 14311,
         "open_issues": 2975,
         "watchers": 53933,
         "default_branch": "dev",

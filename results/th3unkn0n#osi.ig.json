@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 250,
+        "forks_count": 249,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "termux-tool"
         ],
         "visibility": "public",
-        "forks": 250,
+        "forks": 249,
         "open_issues": 53,
         "watchers": 1613,
         "default_branch": "master",

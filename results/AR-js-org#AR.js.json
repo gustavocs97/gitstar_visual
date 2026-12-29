@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/AR-js-org/AR.js/releases{/id}",
         "deployments_url": "https://api.github.com/repos/AR-js-org/AR.js/deployments",
         "created_at": "2020-02-28T09:03:36Z",
-        "updated_at": "2026-12-27T07:53:37Z",
+        "updated_at": "2026-12-28T19:57:01Z",
         "pushed_at": "2026-06-21T16:09:10Z",
         "git_url": "git://github.com/AR-js-org/AR.js.git",
         "ssh_url": "git@github.com:AR-js-org/AR.js.git",

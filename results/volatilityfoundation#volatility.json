@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 1343,
+        "forks_count": 1342,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -110,7 +110,7 @@
             "volatility-framework"
         ],
         "visibility": "public",
-        "forks": 1343,
+        "forks": 1342,
         "open_issues": 221,
         "watchers": 8060,
         "default_branch": "master",

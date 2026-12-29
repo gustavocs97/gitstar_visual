@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/psf/requests-html/releases{/id}",
         "deployments_url": "https://api.github.com/repos/psf/requests-html/deployments",
         "created_at": "2018-02-24T20:11:02Z",
-        "updated_at": "2026-12-27T23:51:33Z",
+        "updated_at": "2026-12-29T04:33:04Z",
         "pushed_at": "2024-04-16T18:50:38Z",
         "git_url": "git://github.com/psf/requests-html.git",
         "ssh_url": "git@github.com:psf/requests-html.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 992,
+        "forks_count": 993,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 242,
+        "open_issues_count": 243,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,8 +115,8 @@
             "scraping"
         ],
         "visibility": "public",
-        "forks": 992,
-        "open_issues": 242,
+        "forks": 993,
+        "open_issues": 243,
         "watchers": 13787,
         "default_branch": "master",
         "permissions": {

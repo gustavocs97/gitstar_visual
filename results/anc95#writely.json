@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 109,
+        "forks_count": 110,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "writing"
         ],
         "visibility": "public",
-        "forks": 109,
+        "forks": 110,
         "open_issues": 22,
         "watchers": 1294,
         "default_branch": "main",

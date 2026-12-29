@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 243,
+        "forks_count": 242,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "roadmap"
         ],
         "visibility": "public",
-        "forks": 243,
+        "forks": 242,
         "open_issues": 3,
         "watchers": 2449,
         "default_branch": "main",

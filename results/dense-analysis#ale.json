@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1496,
+        "forks_count": 1497,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 579,
+        "open_issues_count": 581,
         "license": {
             "key": "bsd-2-clause",
             "name": "BSD 2-Clause \"Simplified\" License",
@@ -117,8 +117,8 @@
             "vim-plugins"
         ],
         "visibility": "public",
-        "forks": 1496,
-        "open_issues": 579,
+        "forks": 1497,
+        "open_issues": 581,
         "watchers": 14026,
         "default_branch": "master",
         "permissions": {

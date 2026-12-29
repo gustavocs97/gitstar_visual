@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 323,
+        "forks_count": 324,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 8,
+        "open_issues_count": 9,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -106,8 +106,8 @@
             "hacktoberfest"
         ],
         "visibility": "public",
-        "forks": 323,
-        "open_issues": 8,
+        "forks": 324,
+        "open_issues": 9,
         "watchers": 1627,
         "default_branch": "master",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 191,
+        "forks_count": 190,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "subdomain-bruteforcing"
         ],
         "visibility": "public",
-        "forks": 191,
+        "forks": 190,
         "open_issues": 16,
         "watchers": 2277,
         "default_branch": "master",

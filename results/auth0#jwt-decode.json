@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 341,
+        "forks_count": 340,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "jwt"
         ],
         "visibility": "public",
-        "forks": 341,
+        "forks": 340,
         "open_issues": 20,
         "watchers": 3400,
         "default_branch": "main",

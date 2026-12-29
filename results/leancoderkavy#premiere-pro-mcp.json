@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 117,
+        "forks_count": 118,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -125,7 +125,7 @@
             "video-editing-automation"
         ],
         "visibility": "public",
-        "forks": 117,
+        "forks": 118,
         "open_issues": 68,
         "watchers": 715,
         "default_branch": "main",
