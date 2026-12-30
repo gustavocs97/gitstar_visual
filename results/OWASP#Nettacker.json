@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/OWASP/Nettacker/releases{/id}",
         "deployments_url": "https://api.github.com/repos/OWASP/Nettacker/deployments",
         "created_at": "2017-04-21T12:14:35Z",
-        "updated_at": "2026-12-28T22:35:08Z",
+        "updated_at": "2026-12-30T09:55:22Z",
         "pushed_at": "2026-12-25T22:42:07Z",
         "git_url": "git://github.com/OWASP/Nettacker.git",
         "ssh_url": "git@github.com:OWASP/Nettacker.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1347,
+        "forks_count": 1349,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 429,
+        "open_issues_count": 437,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -125,8 +125,8 @@
             "vulnerability-scanners"
         ],
         "visibility": "public",
-        "forks": 1347,
-        "open_issues": 429,
+        "forks": 1349,
+        "open_issues": 437,
         "watchers": 5854,
         "default_branch": "master",
         "permissions": {

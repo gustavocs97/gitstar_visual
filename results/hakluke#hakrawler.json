@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hakluke/hakrawler/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hakluke/hakrawler/deployments",
         "created_at": "2019-12-15T13:54:43Z",
-        "updated_at": "2026-12-29T13:14:03Z",
+        "updated_at": "2026-12-30T05:38:26Z",
         "pushed_at": "2026-12-27T12:32:43Z",
         "git_url": "git://github.com/hakluke/hakrawler.git",
         "ssh_url": "git@github.com:hakluke/hakrawler.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 541,
+        "forks_count": 542,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 9,
+        "open_issues_count": 10,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -112,8 +112,8 @@
             "reconnaissance"
         ],
         "visibility": "public",
-        "forks": 541,
-        "open_issues": 9,
+        "forks": 542,
+        "open_issues": 10,
         "watchers": 5186,
         "default_branch": "master",
         "permissions": {

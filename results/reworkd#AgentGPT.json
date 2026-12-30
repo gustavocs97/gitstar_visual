@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 9117,
+        "forks_count": 9116,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -120,7 +120,7 @@
             "t3-stack"
         ],
         "visibility": "public",
-        "forks": 9117,
+        "forks": 9116,
         "open_issues": 219,
         "watchers": 36259,
         "default_branch": "main",

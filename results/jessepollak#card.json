@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1471,
+        "forks_count": 1469,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "payments"
         ],
         "visibility": "public",
-        "forks": 1471,
+        "forks": 1469,
         "open_issues": 68,
         "watchers": 11712,
         "default_branch": "master",

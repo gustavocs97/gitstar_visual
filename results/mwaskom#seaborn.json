@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2223,
+        "forks_count": 2227,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 331,
+        "open_issues_count": 342,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -110,8 +110,8 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 2223,
-        "open_issues": 331,
+        "forks": 2227,
+        "open_issues": 342,
         "watchers": 14171,
         "default_branch": "master",
         "permissions": {

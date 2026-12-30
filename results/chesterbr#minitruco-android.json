@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 37,
+        "forks_count": 38,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "truco"
         ],
         "visibility": "public",
-        "forks": 37,
+        "forks": 38,
         "open_issues": 56,
         "watchers": 106,
         "default_branch": "main",

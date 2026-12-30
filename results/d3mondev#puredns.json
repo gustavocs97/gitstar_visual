@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/d3mondev/puredns/releases{/id}",
         "deployments_url": "https://api.github.com/repos/d3mondev/puredns/deployments",
         "created_at": "2020-07-29T23:02:14Z",
-        "updated_at": "2026-12-24T10:55:34Z",
+        "updated_at": "2026-12-30T05:38:29Z",
         "pushed_at": "2026-02-23T16:29:40Z",
         "git_url": "git://github.com/d3mondev/puredns.git",
         "ssh_url": "git@github.com:d3mondev/puredns.git",

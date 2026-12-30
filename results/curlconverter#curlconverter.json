@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1021,
+        "forks_count": 1020,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "tree-sitter"
         ],
         "visibility": "public",
-        "forks": 1021,
+        "forks": 1020,
         "open_issues": 45,
         "watchers": 8179,
         "default_branch": "master",

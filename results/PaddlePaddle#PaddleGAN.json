@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1212,
+        "forks_count": 1211,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -123,7 +123,7 @@
             "wav2lip"
         ],
         "visibility": "public",
-        "forks": 1212,
+        "forks": 1211,
         "open_issues": 131,
         "watchers": 8041,
         "default_branch": "develop",

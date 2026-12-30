@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/grab/cursor-talk-to-figma-mcp/releases{/id}",
         "deployments_url": "https://api.github.com/repos/grab/cursor-talk-to-figma-mcp/deployments",
         "created_at": "2025-03-16T16:45:37Z",
-        "updated_at": "2026-12-29T08:08:51Z",
+        "updated_at": "2026-12-30T10:00:34Z",
         "pushed_at": "2026-07-26T07:14:26Z",
         "git_url": "git://github.com/grab/cursor-talk-to-figma-mcp.git",
         "ssh_url": "git@github.com:grab/cursor-talk-to-figma-mcp.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 815,
+        "forks_count": 814,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 104,
+        "open_issues_count": 106,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -121,8 +121,8 @@
             "model-context-protocol"
         ],
         "visibility": "public",
-        "forks": 815,
-        "open_issues": 104,
+        "forks": 814,
+        "open_issues": 106,
         "watchers": 7189,
         "default_branch": "main",
         "permissions": {

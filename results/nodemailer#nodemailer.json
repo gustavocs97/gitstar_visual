@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1470,
+        "forks_count": 1471,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1,
+        "open_issues_count": 3,
         "license": {
             "key": "other",
             "name": "Other",
@@ -109,8 +109,8 @@
             "rfc822"
         ],
         "visibility": "public",
-        "forks": 1470,
-        "open_issues": 1,
+        "forks": 1471,
+        "open_issues": 3,
         "watchers": 17727,
         "default_branch": "master",
         "permissions": {

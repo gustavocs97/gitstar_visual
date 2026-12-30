@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 231,
+        "forks_count": 230,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "stego"
         ],
         "visibility": "public",
-        "forks": 231,
+        "forks": 230,
         "open_issues": 8,
         "watchers": 1692,
         "default_branch": "master",

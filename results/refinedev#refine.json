@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/refinedev/refine/releases{/id}",
         "deployments_url": "https://api.github.com/repos/refinedev/refine/deployments",
         "created_at": "2021-01-20T12:01:32Z",
-        "updated_at": "2026-12-29T13:58:17Z",
+        "updated_at": "2026-12-30T09:58:12Z",
         "pushed_at": "2026-09-10T12:56:35Z",
         "git_url": "git://github.com/refinedev/refine.git",
         "ssh_url": "git@github.com:refinedev/refine.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 90,
+        "open_issues_count": 89,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -126,7 +126,7 @@
         ],
         "visibility": "public",
         "forks": 3321,
-        "open_issues": 90,
+        "open_issues": 89,
         "watchers": 36180,
         "default_branch": "main",
         "permissions": {

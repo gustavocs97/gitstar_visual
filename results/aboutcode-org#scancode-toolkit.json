@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/aboutcode-org/scancode-toolkit/releases{/id}",
         "deployments_url": "https://api.github.com/repos/aboutcode-org/scancode-toolkit/deployments",
         "created_at": "2015-07-01T13:43:06Z",
-        "updated_at": "2026-12-29T13:42:46Z",
+        "updated_at": "2026-12-30T09:54:00Z",
         "pushed_at": "2026-12-29T04:32:41Z",
         "git_url": "git://github.com/aboutcode-org/scancode-toolkit.git",
         "ssh_url": "git@github.com:aboutcode-org/scancode-toolkit.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 980,
+        "forks_count": 983,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1991,
+        "open_issues_count": 1994,
         "license": {
             "key": "other",
             "name": "Other",
@@ -125,8 +125,8 @@
             "spdx-licenses"
         ],
         "visibility": "public",
-        "forks": 980,
-        "open_issues": 1991,
+        "forks": 983,
+        "open_issues": 1994,
         "watchers": 2716,
         "default_branch": "develop",
         "permissions": {

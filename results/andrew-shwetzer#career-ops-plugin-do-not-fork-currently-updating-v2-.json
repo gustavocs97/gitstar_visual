@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 107,
+        "forks_count": 106,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "resume-builder"
         ],
         "visibility": "public",
-        "forks": 107,
+        "forks": 106,
         "open_issues": 4,
         "watchers": 523,
         "default_branch": "main",

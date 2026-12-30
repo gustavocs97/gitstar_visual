@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/dompdf/dompdf.git",
         "svn_url": "https://github.com/dompdf/dompdf",
         "homepage": "",
-        "size": 19327,
+        "size": 19306,
         "stargazers_count": 11225,
         "watchers_count": 11225,
         "language": "PHP",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1878,
+        "forks_count": 1879,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 588,
+        "open_issues_count": 589,
         "license": {
             "key": "lgpl-2.1",
             "name": "GNU Lesser General Public License v2.1",
@@ -111,8 +111,8 @@
             "php"
         ],
         "visibility": "public",
-        "forks": 1878,
-        "open_issues": 588,
+        "forks": 1879,
+        "open_issues": 589,
         "watchers": 11225,
         "default_branch": "master",
         "permissions": {

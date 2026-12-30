@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/nisrulz/app-privacy-policy-generator/releases{/id}",
         "deployments_url": "https://api.github.com/repos/nisrulz/app-privacy-policy-generator/deployments",
         "created_at": "2017-02-21T17:38:38Z",
-        "updated_at": "2026-12-26T10:46:50Z",
+        "updated_at": "2026-12-30T09:55:14Z",
         "pushed_at": "2026-12-17T09:51:15Z",
         "git_url": "git://github.com/nisrulz/app-privacy-policy-generator.git",
         "ssh_url": "git@github.com:nisrulz/app-privacy-policy-generator.git",

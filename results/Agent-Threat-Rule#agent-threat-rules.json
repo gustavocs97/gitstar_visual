@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/Agent-Threat-Rule/agent-threat-rules.git",
         "svn_url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
         "homepage": "https://agentthreatrule.org",
-        "size": 109530,
+        "size": 109533,
         "stargazers_count": 460,
         "watchers_count": 460,
         "language": "TypeScript",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 79,
+        "forks_count": 80,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 60,
+        "open_issues_count": 61,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -116,8 +116,8 @@
             "threat-detection"
         ],
         "visibility": "public",
-        "forks": 79,
-        "open_issues": 60,
+        "forks": 80,
+        "open_issues": 61,
         "watchers": 460,
         "default_branch": "main",
         "permissions": {

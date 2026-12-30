@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/intel/media-driver.git",
         "svn_url": "https://github.com/intel/media-driver",
         "homepage": "https://github.com/intel/media-driver/wiki",
-        "size": 167320,
+        "size": 167323,
         "stargazers_count": 1265,
         "watchers_count": 1265,
         "language": "C",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 329,
+        "open_issues_count": 331,
         "license": {
             "key": "other",
             "name": "Other",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 410,
-        "open_issues": 329,
+        "open_issues": 331,
         "watchers": 1265,
         "default_branch": "master",
         "permissions": {

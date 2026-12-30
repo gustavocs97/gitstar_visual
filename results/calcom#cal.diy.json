@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/calcom/cal.diy/releases{/id}",
         "deployments_url": "https://api.github.com/repos/calcom/cal.diy/deployments",
         "created_at": "2021-03-22T13:47:42Z",
-        "updated_at": "2026-12-29T13:45:50Z",
+        "updated_at": "2026-12-30T13:07:34Z",
         "pushed_at": "2026-12-25T12:21:41Z",
         "git_url": "git://github.com/calcom/cal.diy.git",
         "ssh_url": "git@github.com:calcom/cal.diy.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 16044,
+        "forks_count": 16039,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 1795,
+        "open_issues_count": 1793,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -116,8 +116,8 @@
             "zod"
         ],
         "visibility": "public",
-        "forks": 16044,
-        "open_issues": 1795,
+        "forks": 16039,
+        "open_issues": 1793,
         "watchers": 51180,
         "default_branch": "main",
         "permissions": {

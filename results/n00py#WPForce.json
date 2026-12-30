@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 222,
+        "forks_count": 221,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -114,7 +114,7 @@
             "xss-exploitation"
         ],
         "visibility": "public",
-        "forks": 222,
+        "forks": 221,
         "open_issues": 12,
         "watchers": 987,
         "default_branch": "master",
