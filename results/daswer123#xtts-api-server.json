@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 151,
+        "forks_count": 150,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -111,7 +111,7 @@
             "xttsv2"
         ],
         "visibility": "public",
-        "forks": 151,
+        "forks": 150,
         "open_issues": 44,
         "watchers": 595,
         "default_branch": "main",

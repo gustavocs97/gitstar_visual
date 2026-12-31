@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 1051,
+        "forks_count": 1050,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "probot"
         ],
         "visibility": "public",
-        "forks": 1051,
+        "forks": 1050,
         "open_issues": 58,
         "watchers": 9655,
         "default_branch": "master",

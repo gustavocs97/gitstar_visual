@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/danielmiessler/Fabric/releases{/id}",
         "deployments_url": "https://api.github.com/repos/danielmiessler/Fabric/deployments",
         "created_at": "2024-01-03T23:18:31Z",
-        "updated_at": "2026-12-30T12:24:44Z",
+        "updated_at": "2026-12-31T12:59:46Z",
         "pushed_at": "2026-12-29T07:31:21Z",
         "git_url": "git://github.com/danielmiessler/Fabric.git",
         "ssh_url": "git@github.com:danielmiessler/Fabric.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 4473,
+        "forks_count": 4479,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 30,
+        "open_issues_count": 37,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,8 +110,8 @@
             "work"
         ],
         "visibility": "public",
-        "forks": 4473,
-        "open_issues": 30,
+        "forks": 4479,
+        "open_issues": 37,
         "watchers": 45049,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 5134,
+        "forks_count": 5135,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -125,7 +125,7 @@
             "yt-dlp"
         ],
         "visibility": "public",
-        "forks": 5134,
+        "forks": 5135,
         "open_issues": 12,
         "watchers": 4394,
         "default_branch": "master",

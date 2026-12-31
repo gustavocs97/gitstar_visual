@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 788,
+        "forks_count": 786,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "stock"
         ],
         "visibility": "public",
-        "forks": 788,
+        "forks": 786,
         "open_issues": 4,
         "watchers": 4951,
         "default_branch": "develop",

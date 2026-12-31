@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 263,
+        "forks_count": 262,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -121,7 +121,7 @@
             "yaml"
         ],
         "visibility": "public",
-        "forks": 263,
+        "forks": 262,
         "open_issues": 10,
         "watchers": 2200,
         "default_branch": "master",

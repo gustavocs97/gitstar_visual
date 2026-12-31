@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2461,
+        "forks_count": 2463,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -122,7 +122,7 @@
             "workflow"
         ],
         "visibility": "public",
-        "forks": 2461,
+        "forks": 2463,
         "open_issues": 1373,
         "watchers": 5941,
         "default_branch": "hotfix",

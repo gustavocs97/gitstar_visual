@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/leancoderkavy/premiere-pro-mcp/releases{/id}",
         "deployments_url": "https://api.github.com/repos/leancoderkavy/premiere-pro-mcp/deployments",
         "created_at": "2026-02-27T06:31:32Z",
-        "updated_at": "2026-12-29T21:15:04Z",
+        "updated_at": "2026-12-30T21:44:13Z",
         "pushed_at": "2026-12-27T11:14:41Z",
         "git_url": "git://github.com/leancoderkavy/premiere-pro-mcp.git",
         "ssh_url": "git@github.com:leancoderkavy/premiere-pro-mcp.git",

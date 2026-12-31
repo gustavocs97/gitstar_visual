@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1206,
+        "forks_count": 1210,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 738,
+        "open_issues_count": 748,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -123,8 +123,8 @@
             "tensor"
         ],
         "visibility": "public",
-        "forks": 1206,
-        "open_issues": 738,
+        "forks": 1210,
+        "open_issues": 748,
         "watchers": 12484,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 440,
+        "forks_count": 439,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -103,7 +103,7 @@
             "tpm2"
         ],
         "visibility": "public",
-        "forks": 440,
+        "forks": 439,
         "open_issues": 360,
         "watchers": 892,
         "default_branch": "master",

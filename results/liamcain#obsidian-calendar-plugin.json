@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 270,
+        "forks_count": 271,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "obsidian-plugin"
         ],
         "visibility": "public",
-        "forks": 270,
+        "forks": 271,
         "open_issues": 192,
         "watchers": 2311,
         "default_branch": "master",

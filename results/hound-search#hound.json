@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/hound-search/hound.git",
         "svn_url": "https://github.com/hound-search/hound",
         "homepage": "",
-        "size": 3934,
+        "size": 4019,
         "stargazers_count": 5923,
         "watchers_count": 5923,
         "language": "Go",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 610,
+        "forks_count": 611,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 77,
+        "open_issues_count": 78,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -106,8 +106,8 @@
             "hacktoberfest"
         ],
         "visibility": "public",
-        "forks": 610,
-        "open_issues": 77,
+        "forks": 611,
+        "open_issues": 78,
         "watchers": 5923,
         "default_branch": "main",
         "permissions": {

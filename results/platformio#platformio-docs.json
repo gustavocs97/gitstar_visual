@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 366,
+        "forks_count": 365,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -106,7 +106,7 @@
             "platformio"
         ],
         "visibility": "public",
-        "forks": 366,
+        "forks": 365,
         "open_issues": 67,
         "watchers": 289,
         "default_branch": "develop",

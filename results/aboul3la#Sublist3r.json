@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/aboul3la/Sublist3r/releases{/id}",
         "deployments_url": "https://api.github.com/repos/aboul3la/Sublist3r/deployments",
         "created_at": "2015-12-15T00:55:25Z",
-        "updated_at": "2026-12-30T01:59:56Z",
+        "updated_at": "2026-12-31T08:06:10Z",
         "pushed_at": "2024-08-02T00:00:30Z",
         "git_url": "git://github.com/aboul3la/Sublist3r.git",
         "ssh_url": "git@github.com:aboul3la/Sublist3r.git",

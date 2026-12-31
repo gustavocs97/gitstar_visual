@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/HowToFind-bot/osint-tools/releases{/id}",
         "deployments_url": "https://api.github.com/repos/HowToFind-bot/osint-tools/deployments",
         "created_at": "2020-08-04T14:31:17Z",
-        "updated_at": "2026-12-30T09:57:53Z",
+        "updated_at": "2026-12-31T09:04:44Z",
         "pushed_at": "2023-05-10T23:04:13Z",
         "git_url": "git://github.com/HowToFind-bot/osint-tools.git",
         "ssh_url": "git@github.com:HowToFind-bot/osint-tools.git",

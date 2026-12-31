@@ -75,7 +75,7 @@
         "clone_url": "https://github.com/google/bumble.git",
         "svn_url": "https://github.com/google/bumble",
         "homepage": "https://google.github.io/bumble/",
-        "size": 8971,
+        "size": 9003,
         "stargazers_count": 613,
         "watchers_count": 613,
         "language": "Python",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 82,
+        "open_issues_count": 85,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 177,
-        "open_issues": 82,
+        "open_issues": 85,
         "watchers": 613,
         "default_branch": "main",
         "permissions": {

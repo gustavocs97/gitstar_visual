@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 407,
+        "forks_count": 408,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "retroarch"
         ],
         "visibility": "public",
-        "forks": 407,
+        "forks": 408,
         "open_issues": 159,
         "watchers": 4333,
         "default_branch": "main",
