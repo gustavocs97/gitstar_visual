@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/react/create-react-app/releases{/id}",
         "deployments_url": "https://api.github.com/repos/react/create-react-app/deployments",
         "created_at": "2016-07-17T14:55:11Z",
-        "updated_at": "2026-12-31T11:54:11Z",
+        "updated_at": "2027-01-01T11:03:57Z",
         "pushed_at": "2025-02-15T01:32:11Z",
         "git_url": "git://github.com/react/create-react-app.git",
         "ssh_url": "git@github.com:react/create-react-app.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 26737,
+        "forks_count": 26733,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2404,
+        "open_issues_count": 2403,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,8 +108,8 @@
             "zero-configuration"
         ],
         "visibility": "public",
-        "forks": 26737,
-        "open_issues": 2404,
+        "forks": 26733,
+        "open_issues": 2403,
         "watchers": 103172,
         "default_branch": "main",
         "permissions": {

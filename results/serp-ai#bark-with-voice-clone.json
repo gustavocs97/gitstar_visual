@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 436,
+        "forks_count": 435,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "voice-ai-platform"
         ],
         "visibility": "public",
-        "forks": 436,
+        "forks": 435,
         "open_issues": 65,
         "watchers": 3329,
         "default_branch": "main",

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 696,
+        "forks_count": 697,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "redteam-tools"
         ],
         "visibility": "public",
-        "forks": 696,
+        "forks": 697,
         "open_issues": 7,
         "watchers": 7274,
         "default_branch": "main",

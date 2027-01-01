@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 480,
+        "forks_count": 481,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -115,7 +115,7 @@
             "rust-lang"
         ],
         "visibility": "public",
-        "forks": 480,
+        "forks": 481,
         "open_issues": 69,
         "watchers": 9820,
         "default_branch": "master",

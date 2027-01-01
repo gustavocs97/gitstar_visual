@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/shieldfy/API-Security-Checklist/releases{/id}",
         "deployments_url": "https://api.github.com/repos/shieldfy/API-Security-Checklist/deployments",
         "created_at": "2017-07-08T20:01:38Z",
-        "updated_at": "2026-12-30T13:38:21Z",
+        "updated_at": "2027-01-01T08:06:54Z",
         "pushed_at": "2026-12-28T12:21:50Z",
         "git_url": "git://github.com/shieldfy/API-Security-Checklist.git",
         "ssh_url": "git@github.com:shieldfy/API-Security-Checklist.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 2646,
+        "forks_count": 2645,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 3,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -109,8 +109,8 @@
             "security"
         ],
         "visibility": "public",
-        "forks": 2646,
-        "open_issues": 2,
+        "forks": 2645,
+        "open_issues": 3,
         "watchers": 23399,
         "default_branch": "master",
         "permissions": {

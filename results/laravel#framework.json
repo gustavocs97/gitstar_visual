@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/laravel/framework/releases{/id}",
         "deployments_url": "https://api.github.com/repos/laravel/framework/deployments",
         "created_at": "2013-01-10T21:27:28Z",
-        "updated_at": "2026-12-31T07:46:57Z",
+        "updated_at": "2027-01-01T13:21:36Z",
         "pushed_at": "2026-12-30T22:12:11Z",
         "git_url": "git://github.com/laravel/framework.git",
         "ssh_url": "git@github.com:laravel/framework.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 12138,
+        "forks_count": 12141,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 85,
+        "open_issues_count": 92,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -108,8 +108,8 @@
             "php"
         ],
         "visibility": "public",
-        "forks": 12138,
-        "open_issues": 85,
+        "forks": 12141,
+        "open_issues": 92,
         "watchers": 35435,
         "default_branch": "13.x",
         "permissions": {

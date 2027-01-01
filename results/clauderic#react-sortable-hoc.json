@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 289,
+        "open_issues_count": 288,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -115,7 +115,7 @@
         ],
         "visibility": "public",
         "forks": 952,
-        "open_issues": 289,
+        "open_issues": 288,
         "watchers": 10872,
         "default_branch": "master",
         "permissions": {

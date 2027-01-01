@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/CTFd/CTFd/releases{/id}",
         "deployments_url": "https://api.github.com/repos/CTFd/CTFd/deployments",
         "created_at": "2015-01-01T05:36:55Z",
-        "updated_at": "2026-12-31T11:30:11Z",
+        "updated_at": "2027-01-01T05:46:11Z",
         "pushed_at": "2026-12-25T05:56:32Z",
         "git_url": "git://github.com/CTFd/CTFd.git",
         "ssh_url": "git@github.com:CTFd/CTFd.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2816,
+        "forks_count": 2817,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 447,
+        "open_issues_count": 448,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -110,8 +110,8 @@
             "security"
         ],
         "visibility": "public",
-        "forks": 2816,
-        "open_issues": 447,
+        "forks": 2817,
+        "open_issues": 448,
         "watchers": 6961,
         "default_branch": "master",
         "permissions": {

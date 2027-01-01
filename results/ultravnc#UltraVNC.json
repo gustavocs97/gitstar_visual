@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 323,
+        "forks_count": 324,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 113,
+        "open_issues_count": 115,
         "license": {
             "key": "gpl-3.0",
             "name": "GNU General Public License v3.0",
@@ -125,8 +125,8 @@
             "winvnc-sc"
         ],
         "visibility": "public",
-        "forks": 323,
-        "open_issues": 113,
+        "forks": 324,
+        "open_issues": 115,
         "watchers": 1590,
         "default_branch": "main",
         "permissions": {

@@ -85,7 +85,7 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": false,
-        "forks_count": 14856,
+        "forks_count": 14857,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "webcontainers-api"
         ],
         "visibility": "public",
-        "forks": 14856,
+        "forks": 14857,
         "open_issues": 8179,
         "watchers": 16636,
         "default_branch": "main",

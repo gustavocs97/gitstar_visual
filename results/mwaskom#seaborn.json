@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/mwaskom/seaborn/releases{/id}",
         "deployments_url": "https://api.github.com/repos/mwaskom/seaborn/deployments",
         "created_at": "2012-06-18T18:41:19Z",
-        "updated_at": "2026-12-31T11:02:07Z",
+        "updated_at": "2027-01-01T04:55:02Z",
         "pushed_at": "2026-12-28T23:51:06Z",
         "git_url": "git://github.com/mwaskom/seaborn.git",
         "ssh_url": "git@github.com:mwaskom/seaborn.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 2231,
+        "forks_count": 2232,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 348,
+        "open_issues_count": 352,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -110,8 +110,8 @@
             "python"
         ],
         "visibility": "public",
-        "forks": 2231,
-        "open_issues": 348,
+        "forks": 2232,
+        "open_issues": 352,
         "watchers": 14173,
         "default_branch": "master",
         "permissions": {

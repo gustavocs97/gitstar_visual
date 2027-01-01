@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 218,
+        "forks_count": 219,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 21,
+        "open_issues_count": 22,
         "license": {
             "key": "cc0-1.0",
             "name": "Creative Commons Zero v1.0 Universal",
@@ -115,8 +115,8 @@
             "resources"
         ],
         "visibility": "public",
-        "forks": 218,
-        "open_issues": 21,
+        "forks": 219,
+        "open_issues": 22,
         "watchers": 1961,
         "default_branch": "main",
         "permissions": {

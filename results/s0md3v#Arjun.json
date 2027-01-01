@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/s0md3v/Arjun/releases{/id}",
         "deployments_url": "https://api.github.com/repos/s0md3v/Arjun/deployments",
         "created_at": "2018-03-01T13:44:06Z",
-        "updated_at": "2026-12-31T08:06:16Z",
+        "updated_at": "2026-12-31T13:49:37Z",
         "pushed_at": "2025-02-20T10:52:16Z",
         "git_url": "git://github.com/s0md3v/Arjun.git",
         "ssh_url": "git@github.com:s0md3v/Arjun.git",

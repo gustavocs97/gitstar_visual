@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/spite/ccapture.js/releases{/id}",
         "deployments_url": "https://api.github.com/repos/spite/ccapture.js/deployments",
         "created_at": "2012-09-03T11:00:40Z",
-        "updated_at": "2026-12-30T22:05:23Z",
+        "updated_at": "2026-12-31T17:23:29Z",
         "pushed_at": "2026-10-13T01:36:07Z",
         "git_url": "git://github.com/spite/ccapture.js.git",
         "ssh_url": "git@github.com:spite/ccapture.js.git",

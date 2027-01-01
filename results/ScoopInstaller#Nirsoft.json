@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 31,
+        "forks_count": 30,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -109,7 +109,7 @@
             "scoop-bucket"
         ],
         "visibility": "public",
-        "forks": 31,
+        "forks": 30,
         "open_issues": 7,
         "watchers": 177,
         "default_branch": "master",
