@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/hankcs/HanLP/releases{/id}",
         "deployments_url": "https://api.github.com/repos/hankcs/HanLP/deployments",
         "created_at": "2014-10-09T06:36:16Z",
-        "updated_at": "2027-01-01T04:55:09Z",
+        "updated_at": "2027-01-02T00:00:02Z",
         "pushed_at": "2026-12-28T01:07:42Z",
         "git_url": "git://github.com/hankcs/HanLP.git",
         "ssh_url": "git@github.com:hankcs/HanLP.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 19,
+        "open_issues_count": 20,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -114,7 +114,7 @@
         ],
         "visibility": "public",
         "forks": 10839,
-        "open_issues": 19,
+        "open_issues": 20,
         "watchers": 36563,
         "default_branch": "doc-zh",
         "permissions": {

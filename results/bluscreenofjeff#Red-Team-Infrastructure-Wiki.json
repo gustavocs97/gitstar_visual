@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 902,
+        "forks_count": 900,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 2,
+        "open_issues_count": 1,
         "license": {
             "key": "bsd-3-clause",
             "name": "BSD 3-Clause \"New\" or \"Revised\" License",
@@ -111,8 +111,8 @@
             "redirector"
         ],
         "visibility": "public",
-        "forks": 902,
-        "open_issues": 2,
+        "forks": 900,
+        "open_issues": 1,
         "watchers": 4575,
         "default_branch": "master",
         "permissions": {

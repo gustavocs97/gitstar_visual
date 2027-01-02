@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/ChristosChristofidis/awesome-deep-learning/releases{/id}",
         "deployments_url": "https://api.github.com/repos/ChristosChristofidis/awesome-deep-learning/deployments",
         "created_at": "2015-01-02T19:28:35Z",
-        "updated_at": "2027-01-01T12:05:46Z",
+        "updated_at": "2027-01-02T09:44:18Z",
         "pushed_at": "2025-05-26T12:28:00Z",
         "git_url": "git://github.com/ChristosChristofidis/awesome-deep-learning.git",
         "ssh_url": "git@github.com:ChristosChristofidis/awesome-deep-learning.git",

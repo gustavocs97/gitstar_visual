@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 551,
+        "forks_count": 552,
         "mirror_url": null,
         "archived": true,
         "disabled": false,
@@ -116,7 +116,7 @@
             "yagooglesearch"
         ],
         "visibility": "public",
-        "forks": 551,
+        "forks": 552,
         "open_issues": 0,
         "watchers": 3415,
         "default_branch": "master",

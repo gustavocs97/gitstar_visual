@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 381,
+        "forks_count": 382,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -113,7 +113,7 @@
             "verilog"
         ],
         "visibility": "public",
-        "forks": 381,
+        "forks": 382,
         "open_issues": 89,
         "watchers": 2253,
         "default_branch": "master",

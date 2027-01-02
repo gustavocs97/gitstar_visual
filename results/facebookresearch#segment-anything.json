@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/facebookresearch/segment-anything/releases{/id}",
         "deployments_url": "https://api.github.com/repos/facebookresearch/segment-anything/deployments",
         "created_at": "2023-03-23T17:03:03Z",
-        "updated_at": "2027-01-01T12:09:36Z",
+        "updated_at": "2027-01-02T03:32:30Z",
         "pushed_at": "2024-09-18T17:46:55Z",
         "git_url": "git://github.com/facebookresearch/segment-anything.git",
         "ssh_url": "org-16943930@github.com:facebookresearch/segment-anything.git",
@@ -89,7 +89,7 @@
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 609,
+        "open_issues_count": 610,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -105,7 +105,7 @@
         "topics": [],
         "visibility": "public",
         "forks": 6431,
-        "open_issues": 609,
+        "open_issues": 610,
         "watchers": 55332,
         "default_branch": "main",
         "permissions": {

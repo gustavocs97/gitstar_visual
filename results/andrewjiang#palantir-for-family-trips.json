@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/andrewjiang/palantir-for-family-trips/releases{/id}",
         "deployments_url": "https://api.github.com/repos/andrewjiang/palantir-for-family-trips/deployments",
         "created_at": "2026-04-13T07:45:24Z",
-        "updated_at": "2026-12-27T00:19:18Z",
+        "updated_at": "2027-01-01T23:47:26Z",
         "pushed_at": "2026-04-13T07:46:07Z",
         "git_url": "git://github.com/andrewjiang/palantir-for-family-trips.git",
         "ssh_url": "git@github.com:andrewjiang/palantir-for-family-trips.git",

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/aframevr/aframe/releases{/id}",
         "deployments_url": "https://api.github.com/repos/aframevr/aframe/deployments",
         "created_at": "2015-09-15T02:04:40Z",
-        "updated_at": "2027-01-01T13:08:18Z",
+        "updated_at": "2027-01-02T06:38:34Z",
         "pushed_at": "2026-07-13T15:27:11Z",
         "git_url": "git://github.com/aframevr/aframe.git",
         "ssh_url": "git@github.com:aframevr/aframe.git",

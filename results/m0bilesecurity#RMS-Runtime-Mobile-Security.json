@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 420,
+        "forks_count": 419,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -110,7 +110,7 @@
             "reverse-engineering"
         ],
         "visibility": "public",
-        "forks": 420,
+        "forks": 419,
         "open_issues": 12,
         "watchers": 3166,
         "default_branch": "master",

@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": true,
-        "forks_count": 776,
+        "forks_count": 778,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 505,
+        "open_issues_count": 507,
         "license": {
             "key": "apache-2.0",
             "name": "Apache License 2.0",
@@ -114,8 +114,8 @@
             "typescript"
         ],
         "visibility": "public",
-        "forks": 776,
-        "open_issues": 505,
+        "forks": 778,
+        "open_issues": 507,
         "watchers": 13918,
         "default_branch": "main",
         "permissions": {

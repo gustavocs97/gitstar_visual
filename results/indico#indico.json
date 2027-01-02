@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 585,
+        "forks_count": 584,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 936,
+        "open_issues_count": 934,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -110,8 +110,8 @@
             "sqlalchemy"
         ],
         "visibility": "public",
-        "forks": 585,
-        "open_issues": 936,
+        "forks": 584,
+        "open_issues": 934,
         "watchers": 2146,
         "default_branch": "master",
         "permissions": {

@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/GrapesJS/grapesjs/releases{/id}",
         "deployments_url": "https://api.github.com/repos/GrapesJS/grapesjs/deployments",
         "created_at": "2016-01-22T00:23:19Z",
-        "updated_at": "2027-01-01T05:21:32Z",
+        "updated_at": "2027-01-02T10:10:40Z",
         "pushed_at": "2026-12-23T15:11:52Z",
         "git_url": "git://github.com/GrapesJS/grapesjs.git",
         "ssh_url": "git@github.com:GrapesJS/grapesjs.git",
@@ -85,11 +85,11 @@
         "has_wiki": false,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 4676,
+        "forks_count": 4677,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 50,
+        "open_issues_count": 51,
         "license": {
             "key": "other",
             "name": "Other",
@@ -117,8 +117,8 @@
             "website-builder"
         ],
         "visibility": "public",
-        "forks": 4676,
-        "open_issues": 50,
+        "forks": 4677,
+        "open_issues": 51,
         "watchers": 26551,
         "default_branch": "dev",
         "permissions": {

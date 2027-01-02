@@ -68,7 +68,7 @@
         "releases_url": "https://api.github.com/repos/jekyll/jekyll/releases{/id}",
         "deployments_url": "https://api.github.com/repos/jekyll/jekyll/deployments",
         "created_at": "2008-10-20T06:29:03Z",
-        "updated_at": "2027-01-01T06:23:12Z",
+        "updated_at": "2027-01-02T10:37:53Z",
         "pushed_at": "2026-10-13T18:44:40Z",
         "git_url": "git://github.com/jekyll/jekyll.git",
         "ssh_url": "git@github.com:jekyll/jekyll.git",
@@ -85,11 +85,11 @@
         "has_wiki": true,
         "has_pages": true,
         "has_discussions": true,
-        "forks_count": 10322,
+        "forks_count": 10324,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
-        "open_issues_count": 333,
+        "open_issues_count": 334,
         "license": {
             "key": "mit",
             "name": "MIT License",
@@ -111,8 +111,8 @@
             "static-site-generator"
         ],
         "visibility": "public",
-        "forks": 10322,
-        "open_issues": 333,
+        "forks": 10324,
+        "open_issues": 334,
         "watchers": 51853,
         "default_branch": "master",
         "permissions": {

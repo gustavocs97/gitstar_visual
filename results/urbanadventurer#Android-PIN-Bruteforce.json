@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 865,
+        "forks_count": 864,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -107,7 +107,7 @@
             "usb-hid"
         ],
         "visibility": "public",
-        "forks": 865,
+        "forks": 864,
         "open_issues": 29,
         "watchers": 4956,
         "default_branch": "master",

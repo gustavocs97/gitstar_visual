@@ -85,7 +85,7 @@
         "has_wiki": true,
         "has_pages": false,
         "has_discussions": false,
-        "forks_count": 1941,
+        "forks_count": 1940,
         "mirror_url": null,
         "archived": false,
         "disabled": false,
@@ -116,7 +116,7 @@
             "torch"
         ],
         "visibility": "public",
-        "forks": 1941,
+        "forks": 1940,
         "open_issues": 59,
         "watchers": 12873,
         "default_branch": "master",
